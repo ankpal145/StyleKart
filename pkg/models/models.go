@@ -2,7 +2,6 @@ package models
 
 import "time"
 
-// MappingStatus indicates how completely a canonical SKU is linked to external systems.
 type MappingStatus string
 
 const (
@@ -11,7 +10,6 @@ const (
 	MappingStatusUnmapped MappingStatus = "unmapped"
 )
 
-// IssueSeverity ranks reconciliation problems.
 type IssueSeverity string
 
 const (
@@ -21,7 +19,6 @@ const (
 	SeverityLow      IssueSeverity = "low"
 )
 
-// IssueType classifies a reconciliation finding.
 type IssueType string
 
 const (
@@ -33,7 +30,6 @@ const (
 	IssueUnmappedSKU         IssueType = "UNMAPPED_SKU"
 )
 
-// Channel represents a sales channel.
 type Channel string
 
 const (
@@ -42,9 +38,6 @@ const (
 	ChannelAjio    Channel = "ajio"
 )
 
-var AllChannels = []Channel{ChannelShopify, ChannelMyntra, ChannelAjio}
-
-// Product is the canonical catalog entry from Product_Master.
 type Product struct {
 	SKCode       string  `json:"sk_code"`
 	Name         string  `json:"name"`
@@ -61,7 +54,6 @@ type Product struct {
 	Weight       float64 `json:"weight"`
 }
 
-// SKUMapping links a canonical SK-code to external identifiers.
 type SKUMapping struct {
 	SKCode      string        `json:"sk_code"`
 	WHCode      string        `json:"wh_code"`
@@ -71,14 +63,12 @@ type SKUMapping struct {
 	LastUpdated time.Time     `json:"last_updated"`
 }
 
-// ChannelStock holds listed quantity and sync timestamp for one channel.
 type ChannelStock struct {
 	Channel  Channel   `json:"channel"`
 	Quantity int       `json:"quantity"`
 	LastSync time.Time `json:"last_sync"`
 }
 
-// InventorySnapshot is a point-in-time view of stock for a single canonical SKU.
 type InventorySnapshot struct {
 	SKCode        string         `json:"sk_code"`
 	WarehouseQty  int            `json:"warehouse_qty"`
@@ -88,7 +78,6 @@ type InventorySnapshot struct {
 	SnapshotTime  time.Time      `json:"snapshot_time"`
 }
 
-// ReconciliationIssue is a single flagged problem discovered during reconciliation.
 type ReconciliationIssue struct {
 	ID          string        `json:"id"`
 	SKCode      string        `json:"sk_code"`
@@ -102,18 +91,6 @@ type ReconciliationIssue struct {
 	DetectedAt  time.Time     `json:"detected_at"`
 }
 
-// ReturnRecord represents a single return event.
-type ReturnRecord struct {
-	OrderID      string    `json:"order_id"`
-	SKCode       string    `json:"sk_code"`
-	Platform     Channel   `json:"platform"`
-	ReturnReason string    `json:"return_reason"`
-	Condition    string    `json:"condition"`
-	RefundAmount float64   `json:"refund_amount"`
-	ReturnDate   time.Time `json:"return_date"`
-}
-
-// MappingCoverage summarises the state of the SKU mapping table.
 type MappingCoverage struct {
 	Total    int          `json:"total"`
 	Mapped   int          `json:"mapped"`
@@ -122,13 +99,11 @@ type MappingCoverage struct {
 	Gaps     []MappingGap `json:"gaps"`
 }
 
-// MappingGap identifies a specific missing link.
 type MappingGap struct {
 	SKCode         string    `json:"sk_code"`
 	MissingChannel []Channel `json:"missing_channels"`
 }
 
-// UnifiedInventoryView is the API-facing aggregate for a single SKU.
 type UnifiedInventoryView struct {
 	SKCode        string          `json:"sk_code"`
 	ProductName   string          `json:"product_name"`
@@ -142,7 +117,6 @@ type UnifiedInventoryView struct {
 	Issues        []IssueType     `json:"issues,omitempty"`
 }
 
-// ValidationIssue is a data-quality problem found in the catalog or mapping data.
 type ValidationIssue struct {
 	SKCode      string `json:"sk_code"`
 	Field       string `json:"field"`
@@ -150,7 +124,6 @@ type ValidationIssue struct {
 	Description string `json:"description"`
 }
 
-// ReconciliationReport is the aggregate output of a reconciliation run.
 type ReconciliationReport struct {
 	RunID            string                `json:"run_id"`
 	RunAt            time.Time             `json:"run_at"`
@@ -160,7 +133,6 @@ type ReconciliationReport struct {
 	Summary          ReportSummary         `json:"summary"`
 }
 
-// ReportSummary provides high-level stats.
 type ReportSummary struct {
 	OversellCount      int `json:"oversell_count"`
 	OOSListedCount     int `json:"oos_listed_count"`

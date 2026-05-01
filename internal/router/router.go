@@ -1,18 +1,17 @@
 package router
 
 import (
-	"log"
+	"log/slog"
 	"net/http"
-	"time"
 
-	httphandler "github.com/stylekart/inventory-system/internal/handler/http-handler"
+	"github.com/stylekart/inventory-system/internal/handler"
+	"github.com/stylekart/inventory-system/pkg/middleware"
 )
 
-// NewRouter wires up all HTTP routes and returns a ready-to-serve mux.
-func NewRouter(deps *httphandler.Deps) http.Handler {
+func NewRouter(handlers *handler.Handlers, logger *slog.Logger) http.Handler {
 	mux := http.NewServeMux()
 
-	h := &httphandler.Handlers{Deps: deps}
+	h := handlers.HTTP
 
 	mux.HandleFunc("GET /health", h.Health)
 	mux.HandleFunc("GET /v1/inventory", h.ListInventory)
@@ -20,13 +19,10 @@ func NewRouter(deps *httphandler.Deps) http.Handler {
 	mux.HandleFunc("GET /v1/mappings/coverage", h.MappingCoverage)
 	mux.HandleFunc("POST /v1/reconciliation/run", h.RunReconciliation)
 
-	return withLogging(mux)
-}
-
-func withLogging(next http.Handler) http.Handler {
-	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		start := time.Now()
-		next.ServeHTTP(w, r)
-		log.Printf("%s %s %s", r.Method, r.URL.Path, time.Since(start))
-	})
+	return middleware.Chain(mux,
+		middleware.Recovery(logger),
+		middleware.RequestID,
+		middleware.CORS,
+		middleware.Logging(logger),
+	)
 }

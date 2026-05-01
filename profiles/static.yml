@@ -1,0 +1,18 @@
+name: "stylekart"
+port: 8080
+log_level: "info"
+data_dir: "testdata"
+
+# Reconciliation thresholds
+stale_sync_days: 7
+critical_oversell_qty: 50
+
+# HTTP server timeouts (milliseconds)
+read_timeout_ms: 5000
+write_timeout_ms: 10000
+idle_timeout_ms: 120000
+shutdown_timeout_ms: 15000
+
+reconciler_interval_ms: 0
+alert_webhook_url: ""
+alert_min_severity: "critical"
