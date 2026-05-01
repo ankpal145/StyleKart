@@ -1,0 +1,21 @@
+order_id,sk_code,platform,return_reason,condition,refund_amount,return_date
+ORD-10001,SK-PAL-003,Shopify,Size too large,Sellable,999,2026-02-03
+ORD-10002,SK-PAL-003,Shopify,Damaged in transit,Non-sellable,999,2026-02-05
+ORD-10003,SK-PAL-003,Myntra,SIZE_ISSUE,Sellable,999,2026-02-07
+ORD-10004,SK-DUP-001,Myntra,QUALITY_DEFECT,Non-sellable,1599,2026-02-08
+ORD-10005,SK-TUN-018,Shopify,Doesn't match description,Sellable,799,2026-02-10
+ORD-10006,SK-TUN-018,Ajio,not same as picture,Sellable,799,2026-02-10
+ORD-10007,SK-TUN-018,Myntra,SIZE_ISSUE,Sellable,799,2026-02-12
+ORD-10008,,Myntra,SIZE_ISSUE,Sellable,2499,2026-02-13
+ORD-10009,SK-LEH-015,Shopify,Size too small,Sellable,2699,2026-02-14
+ORD-10010,SK-ANA-019,Myntra,Quality issue,Non-sellable,2499,2026-02-15
+MYN-67052,,Myntra,fabric not good,Non-sellable,2499,2026-02-16
+ORD-10012,SK-DUP-002,Ajio,husband didn't like it,Sellable,799,2026-02-17
+ORD-10013,SK-KUR-010,Shopify,too tight,Sellable,1299,2026-02-18
+ORD-10014,SK-SHA-039,Myntra,better price on myntra,Sellable,4099,2026-02-19
+ORD-10015,SK-CRO-013,Shopify,material is cheap,Non-sellable,499,2026-02-20
+ORD-10016,SK-SHR-008,Myntra,defective product received,Non-sellable,599,2026-02-21
+ORD-10017,SK-KUR-006,Ajio,Size too large,Sellable,,2026-02-22
+ORD-10018,SK-TUN-034,Shopify,Color different from image,Sellable,899,2026-02-23
+ORD-10019,SK-SAR-004,Myntra,QUALITY_DEFECT,Non-sellable,3499,2026-02-24
+ORD-10020,SK-PAL-028,Shopify,free size issue,Sellable,999,2026-02-25

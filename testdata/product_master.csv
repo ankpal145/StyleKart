@@ -1,0 +1,22 @@
+sk_code,name,category,fabric,color,size,mrp,selling_price,cost_price,status,description,hsn,weight
+SK-DUP-001,Navy Silk Dupatta,Dupatta,Silk,Navy,Free Size,1599,1599,,Active,Elegant navy silk dupatta with golden border,6214,0.15
+SK-DUP-002,Maroon Crepe Dupatta,Dupatta,Crepe,Maroon,Free Size,899,799,320,Active,Lightweight maroon crepe dupatta,6214,0.10
+SK-DUP-005,Ivory Chiffon Dupatta,Dupatta,Chiffon,Ivory,Free Size,699,599,250,Active,,6214,0.08
+SK-DUP-035,Maroon Crepe Dupatta,Dupatta,Crepe,Maroon,Free Size,899,799,320,Active,Lightweight maroon crepe dupatta - duplicate?,6214,0.10
+SK-KUR-006,Indigo Cotton Kurta Set,Kurta Set,Cotton,Indigo,"S,M,L,XL",1499,1299,,Active,Comfortable cotton kurta set for casual wear,6211,0.45
+SK-KUR-010,Teal Rayon Kurta Set,Kurta Set,Rayon,Teal,"S,M,L,XL",1599,1299,450,Active,Rayon kurta set with block print,6211,0.40
+SK-PAL-003,Pink Cotton Palazzo Set,Palazzo Set,Cotton,Pink,"S,M,L",1199,999,380,Active,Cotton palazzo set with floral print,6204,0.35
+SK-PAL-012,Beige Linen Palazzo Set,Palazzo Set,Linen,Beige,"M,L,XL",1399,1099,420,discontinued,Linen palazzo set,6204,0.38
+SK-PAL-028,White Cotton Palazzo Set,Palazzo Set,Cotton,White,"S,M,L,XL",1299,999,370,Active,Comfortable white palazzo set,6204,0.36
+SK-ANA-019,Coral Crepe Anarkali,Anarkali,Crepe,Coral,"36,38,40",2699,2499,900,Active,Gorgeous coral anarkali with dupatta,6211,0.55
+SK-TUN-018,Green Cotton Tunic,Tunic,Cotton,Green,"S,M,L",999,799,280,Active,Simple green tunic for daily wear,6211,0.25
+SK-TUN-029,Blue Rayon Tunic,Tunic,Rayon,Blue,"S,M,L,XL",899,699,,Active,,6211,0.22
+SK-TUN-034,Yellow Linen Tunic,Tunic,Linen,Yellow,"M,L",1099,899,350,Active,Linen tunic with embroidery,6211,0.28
+SK-LEH-015,Red Silk Lehenga,Lehenga,Silk,Red,"36,38,40",2399,2699,1100,Active,Bridal red silk lehenga set,6211,0.80
+SK-LEH-021,Green Velvet Lehenga,Lehenga,Velvet,Green,"36,38",5499,4999,,Active,Festive green lehenga,6211,0.90
+SK-LEH-022,Blue Georgette Lehenga,Lehenga,Georgette,Blue,"38,40",4999,4499,,Active,Reception lehenga in blue,6211,0.85
+SK-SAR-004,Chanderi Silk Saree,Saree,Chanderi Silk,Purple,Free Size,3799,3499,1400,Active,Purple chanderi silk saree with blouse,6214,0.50
+SK-SHA-039,Peach Georgette Sharara Set,Sharara Set,Georgette,Peach,"S,M,L",3799,4099,1500,Active,Sharara set for festive occasions,6211,0.60
+SK-SHR-008,Black Rayon Shrug,Shrug,Rayon,Black,"S,M,L,XL",699,599,200,Active,Basic layering shrug,6211,0.15
+SK-SHR-033,Grey Cotton Shrug,Shrug,Cotton,Grey,"M,L",599,499,180,Active,Casual grey shrug,,0.14
+SK-CRO-013,Red Crop Top,Crop Top,Cotton,Red,"S,M,L",599,499,170,Active,Trendy red crop top,6211,0.12
