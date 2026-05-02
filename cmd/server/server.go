@@ -8,24 +8,21 @@ import (
 	"syscall"
 
 	"github.com/stylekart/inventory-system/config"
-	"github.com/stylekart/inventory-system/internal/handler"
+	"github.com/stylekart/inventory-system/internal/api"
+	"github.com/stylekart/inventory-system/internal/app"
 	"github.com/stylekart/inventory-system/internal/repo"
-	"github.com/stylekart/inventory-system/internal/router"
 	"github.com/stylekart/inventory-system/internal/service"
-	alerter "github.com/stylekart/inventory-system/internal/service/alerter-service"
-	reconciliation "github.com/stylekart/inventory-system/internal/service/reconciliation-service"
-	reconciler "github.com/stylekart/inventory-system/internal/reconciler"
 	"github.com/stylekart/inventory-system/pkg/logger"
 	"github.com/stylekart/inventory-system/pkg/models"
 )
 
 func Start(cfg *config.Configuration, log *logger.Logger) error {
-	proc := reconciler.NewProcessor(log,
-		reconciliation.ReconcilerConfig{
+	proc := app.NewProcessor(log,
+		service.ReconcilerConfig{
 			StaleSyncThreshold:  cfg.StaleSyncThreshold(),
 			CriticalOversellQty: cfg.CriticalOversellQty,
 		},
-		alerter.Config{
+		service.AlertConfig{
 			WebhookURL:  cfg.AlertWebhookURL,
 			MinSeverity: models.IssueSeverity(cfg.AlertMinSeverity),
 		},
@@ -43,15 +40,14 @@ func Start(cfg *config.Configuration, log *logger.Logger) error {
 		"total_skus", report.TotalSKUs, "issues", len(report.Issues),
 		"validation_issues", len(report.ValidationIssues))
 
-	return serve(cfg, log, proc.Services(), proc.Repos())
+	return serve(cfg, log, proc.Services(), proc.Repos().Issue)
 }
 
-func serve(cfg *config.Configuration, log *logger.Logger, services *service.Services, repos *repo.Repos) error {
-	handlers := handler.NewHandlers(services, repos, log)
-	mux := router.NewRouter(handlers, log.GetLogger())
+func serve(cfg *config.Configuration, log *logger.Logger, services *service.Services, issues repo.IssueRepo) error {
+	handler := api.NewMux(services, issues, log)
 
 	srv := &http.Server{
-		Addr: cfg.Addr(), Handler: mux,
+		Addr: cfg.Addr(), Handler: handler,
 		ReadTimeout: cfg.ReadTimeout(), WriteTimeout: cfg.WriteTimeout(), IdleTimeout: cfg.IdleTimeout(),
 	}
 

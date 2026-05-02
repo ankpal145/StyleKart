@@ -1,6 +1,9 @@
 package models
 
-import "time"
+import (
+	"strings"
+	"time"
+)
 
 type MappingStatus string
 
@@ -130,6 +133,7 @@ type ReconciliationReport struct {
 	TotalSKUs        int                   `json:"total_skus"`
 	Issues           []ReconciliationIssue `json:"issues"`
 	ValidationIssues []ValidationIssue     `json:"validation_issues"`
+	Returns          *ReturnsInsights      `json:"returns,omitempty"`
 	Summary          ReportSummary         `json:"summary"`
 }
 
@@ -140,4 +144,43 @@ type ReportSummary struct {
 	StaleCount         int `json:"stale_count"`
 	MismatchCount      int `json:"mismatch_count"`
 	TotalOversellUnits int `json:"total_oversell_units"`
+}
+
+// ChannelReturn is one row from a channel returns CSV (e.g. returns_feb.csv).
+type ChannelReturn struct {
+	OrderID     string    `json:"order_id"`
+	PlatformRaw string    `json:"platform"`
+	Platform    Channel   `json:"platform_channel"` // inferred from PlatformRaw when recognised
+	SKCode      string    `json:"sk_code"`          // may be blank in source data
+	ProductName string    `json:"product_name"`
+	ReturnDate  time.Time `json:"return_date"`
+}
+
+// ReturnsInsights summarizes return rows vs product & mapping masters (fixes “unanalysable returns”).
+type ReturnsInsights struct {
+	TotalRows int `json:"total_rows"`
+
+	EmptySKCode    int `json:"empty_sk_code"`
+	UnknownProduct int `json:"unknown_product_sku"`
+
+	NoMappingRecord int `json:"no_mapping_row"`
+
+	MappedSKUInMaster   int `json:"mapped_returns"`
+	PartialSKUInMaster  int `json:"partial_mapping_returns"`
+	UnmappedStatusSheet int `json:"mapping_row_status_unmapped"`
+
+	ReturnsByPlatform map[string]int `json:"returns_by_platform"`
+}
+
+func NormalizeMappingStatusFromCSV(s string) (MappingStatus, bool) {
+	switch strings.ToLower(strings.TrimSpace(s)) {
+	case string(MappingStatusMapped):
+		return MappingStatusMapped, true
+	case string(MappingStatusPartial):
+		return MappingStatusPartial, true
+	case string(MappingStatusUnmapped):
+		return MappingStatusUnmapped, true
+	default:
+		return "", false
+	}
 }

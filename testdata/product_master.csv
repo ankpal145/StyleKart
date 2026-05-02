@@ -1,22 +1,621 @@
-sk_code,name,category,fabric,color,size,mrp,selling_price,cost_price,status,description,hsn,weight
-SK-DUP-001,Navy Silk Dupatta,Dupatta,Silk,Navy,Free Size,1599,1599,,Active,Elegant navy silk dupatta with golden border,6214,0.15
-SK-DUP-002,Maroon Crepe Dupatta,Dupatta,Crepe,Maroon,Free Size,899,799,320,Active,Lightweight maroon crepe dupatta,6214,0.10
-SK-DUP-005,Ivory Chiffon Dupatta,Dupatta,Chiffon,Ivory,Free Size,699,599,250,Active,,6214,0.08
-SK-DUP-035,Maroon Crepe Dupatta,Dupatta,Crepe,Maroon,Free Size,899,799,320,Active,Lightweight maroon crepe dupatta - duplicate?,6214,0.10
-SK-KUR-006,Indigo Cotton Kurta Set,Kurta Set,Cotton,Indigo,"S,M,L,XL",1499,1299,,Active,Comfortable cotton kurta set for casual wear,6211,0.45
-SK-KUR-010,Teal Rayon Kurta Set,Kurta Set,Rayon,Teal,"S,M,L,XL",1599,1299,450,Active,Rayon kurta set with block print,6211,0.40
-SK-PAL-003,Pink Cotton Palazzo Set,Palazzo Set,Cotton,Pink,"S,M,L",1199,999,380,Active,Cotton palazzo set with floral print,6204,0.35
-SK-PAL-012,Beige Linen Palazzo Set,Palazzo Set,Linen,Beige,"M,L,XL",1399,1099,420,discontinued,Linen palazzo set,6204,0.38
-SK-PAL-028,White Cotton Palazzo Set,Palazzo Set,Cotton,White,"S,M,L,XL",1299,999,370,Active,Comfortable white palazzo set,6204,0.36
-SK-ANA-019,Coral Crepe Anarkali,Anarkali,Crepe,Coral,"36,38,40",2699,2499,900,Active,Gorgeous coral anarkali with dupatta,6211,0.55
-SK-TUN-018,Green Cotton Tunic,Tunic,Cotton,Green,"S,M,L",999,799,280,Active,Simple green tunic for daily wear,6211,0.25
-SK-TUN-029,Blue Rayon Tunic,Tunic,Rayon,Blue,"S,M,L,XL",899,699,,Active,,6211,0.22
-SK-TUN-034,Yellow Linen Tunic,Tunic,Linen,Yellow,"M,L",1099,899,350,Active,Linen tunic with embroidery,6211,0.28
-SK-LEH-015,Red Silk Lehenga,Lehenga,Silk,Red,"36,38,40",2399,2699,1100,Active,Bridal red silk lehenga set,6211,0.80
-SK-LEH-021,Green Velvet Lehenga,Lehenga,Velvet,Green,"36,38",5499,4999,,Active,Festive green lehenga,6211,0.90
-SK-LEH-022,Blue Georgette Lehenga,Lehenga,Georgette,Blue,"38,40",4999,4499,,Active,Reception lehenga in blue,6211,0.85
-SK-SAR-004,Chanderi Silk Saree,Saree,Chanderi Silk,Purple,Free Size,3799,3499,1400,Active,Purple chanderi silk saree with blouse,6214,0.50
-SK-SHA-039,Peach Georgette Sharara Set,Sharara Set,Georgette,Peach,"S,M,L",3799,4099,1500,Active,Sharara set for festive occasions,6211,0.60
-SK-SHR-008,Black Rayon Shrug,Shrug,Rayon,Black,"S,M,L,XL",699,599,200,Active,Basic layering shrug,6211,0.15
-SK-SHR-033,Grey Cotton Shrug,Shrug,Cotton,Grey,"M,L",599,499,180,Active,Casual grey shrug,,0.14
-SK-CRO-013,Red Crop Top,Crop Top,Cotton,Red,"S,M,L",599,499,170,Active,Trendy red crop top,6211,0.12
+SK_Code,Product Name,Category,Fabric,Color,Size,MRP (Rs),Selling Price (Rs),Cost Price (Rs),Status,Date Added,Last Updated,Description,Size Chart Available,Weight (g),HSN Code
+SK-DUP-001,Coral Cotton Dupatta,Dupatta,Cotton,Coral,36,4199,3018,,discontinued,2024-04-23,2026-01-15,Cotton dupatta in coral. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,309,62041100
+SK-DUP-002,Maroon Crepe Dupatta,Dupatta,Crepe,Maroon,40,999,763,325,Active,2024-06-19,,Maroon Dupatta,,614,62043100
+SK-LEH-003,Navy Georgette Lehenga,Lehenga,Georgette,Navy,XL,4799,4039,1563,Active,2024-11-11,2026-01-27,,Yes,366,62043100
+SK-SAR-004,Sage Green Chiffon Saree,Saree,Chiffon,Sage Green,Free Size,1599,1238,586,Active,2024-03-17,2026-01-05,Sage Green Saree,Yes,629,62041100
+SK-DUP-005,Olive Khadi Dupatta,Dupatta,Khadi,Olive,Free Size,3499,1928,1378,Active,2024-02-28,2026-03-20,,No,693,62044200
+SK-KUR-006,Peach Silk Kurta Set,Kurta Set,Silk,Peach,S,1099,853,,Active,2024-09-25,2025-10-22,Silk kurta set in peach. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,702,62043100
+SK-SHR-007,Charcoal Linen Shrug,Shrug,Linen,Charcoal,Free Size,1199,941,352,Discontinued,2024-11-02,2026-02-03,Beautiful charcoal shrug,,734,62044200
+SK-SHR-008,Maroon Georgette Shrug,Shrug,Georgette,Maroon,L,1099,1037,363,Active,2024-04-18,2026-02-15,Maroon Shrug,,,62041100
+SK-SAR-009,Sage Green Chanderi Saree,Saree,Chanderi,Sage Green,42,1099,605,478,Active,2024-12-26,2026-01-07,Sage Green Saree,,,62045200
+SK-PAL-010,Rust Cotton Palazzo Set,Palazzo Set,Cotton,Rust,44,1199,772,513,Active,2024-07-22,2026-02-07,Cotton palazzo set in rust. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,618,62041100
+SK-KUR-011,Lavender Chiffon Kurta Set,Kurta Set,Chiffon,Lavender,Free Size,2099,1265,553,Active,2024-09-23,2026-03-17,,No,287,62045200
+SK-PAL-012,Mustard Rayon Palazzo Set,Palazzo Set,Rayon,Mustard,Free Size,4799,3609,2071,Discontinued,2024-11-14,,Beautiful mustard palazzo set,No,587,62042200
+SK-CRO-013,Wine Cotton Crop Top,Crop Top,Cotton,Wine,XS,2699,2491,696,Active,2024-06-25,2026-03-24,,,331,6204
+SK-LEH-014,Olive Crepe Lehenga,Lehenga,Crepe,Olive,Free Size,1799,1067,758,Active,2024-05-27,2026-01-22,,Yes,435,62045200
+SK-LEH-015,Maroon Cotton Lehenga,Lehenga,Cotton,Maroon,44,2399,2699,949,Active,2024-07-19,,Maroon Lehenga,,351,62043100
+SK-SHA-016,Navy Linen Sharara Set,Sharara Set,Linen,Navy,M,3399,2817,980,Active,2024-03-20,2026-01-10,Navy Sharara Set,,368,62042200
+SK-DUP-017,Rust Rayon Dupatta,Dupatta,Rayon,Rust,Free Size,2299,1471,585,Active,2024-02-15,2026-01-23,Rayon dupatta in rust. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,259,62045200
+SK-TUN-018,Rust Cotton Tunic,Tunic,Cotton,Rust,Free Size,3699,3496,1627,Active,2024-09-14,2026-01-24,Rust Tunic,No,646,62041100
+SK-ANA-019,Mustard Georgette Anarkali,Anarkali,Georgette,Mustard,Free Size,1699,1406,446,Active,2024-04-27,2026-03-23,,,510,62044200
+SK-CRO-020,Olive Khadi Crop Top,Crop Top,Khadi,Olive,38,2499,1403,964,Active,2024-03-20,2026-03-19,Beautiful olive crop top,,416,62043100
+SK-LEH-021,Mustard Crepe Lehenga,Lehenga,Crepe,Mustard,Free Size,1299,1103,,Active,2024-11-02,2026-01-27,,Yes,267,62043100
+SK-LEH-022,Lavender Chanderi Lehenga,Lehenga,Chanderi,Lavender,Free Size,1799,1067,,Active,2024-07-23,2026-03-08,,,273,62041100
+SK-LEH-023,Sage Green Khadi Lehenga,Lehenga,Khadi,Sage Green,40,799,702,353,Active,2024-07-06,2026-02-20,Sage Green Lehenga,,401,62044200
+SK-SAR-024,Lavender Chiffon Saree,Saree,Chiffon,Lavender,36,3899,2428,1596,Active,2024-05-18,2025-10-07,,,637,62041100
+SK-DUP-025,Ivory Rayon Dupatta,Dupatta,Rayon,Ivory,44,3099,2362,1237,Active,2024-05-08,2025-10-07,Ivory Dupatta,No,433,62045200
+SK-SHA-026,Maroon Rayon Sharara Set,Sharara Set,Rayon,Maroon,40,1899,1582,492,Discontinued,2024-05-23,2026-02-04,Maroon Sharara Set,No,,62041100
+SK-SHR-027,Maroon Chiffon Shrug,Shrug,Chiffon,Maroon,Free Size,4399,2569,1590,Active,2024-09-13,2026-03-14,Maroon Shrug,,366,62042200
+SK-PAL-028,Maroon Khadi Palazzo Set,Palazzo Set,Khadi,Maroon,L,2599,2799,1015,Active,2024-11-19,2026-02-04,Maroon Palazzo Set,No,464,62043100
+SK-TUN-029,Charcoal Silk Tunic,Tunic,Silk,Charcoal,XL,4199,2444,,Active,2024-02-08,2026-03-19,Charcoal Tunic,Yes,,62044200
+SK-ANA-030,Lavender Chanderi Anarkali,Anarkali,Chanderi,Lavender,L,2999,2034,846,Active,2024-07-27,,,Yes,563,62041100
+SK-CRO-031,Sage Green Chiffon Crop Top,Crop Top,Chiffon,Sage Green,L,4799,2738,1325,Active,2024-01-21,2026-01-10,Chiffon crop top in sage green. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,270,62043100
+SK-CRO-032,Sage Green Rayon Crop Top,Crop Top,Rayon,Sage Green,Free Size,4299,2692,1716,Active,2024-07-11,2026-01-10,Sage Green Crop Top,,645,62045200
+SK-SHR-033,Peach Chiffon Shrug,Shrug,Chiffon,Peach,38,4399,3925,1379,Active,2024-11-26,2026-02-02,,,600,
+SK-TUN-034,Coral Cotton Tunic,Tunic,Cotton,Coral,XS,3799,2492,1251,Discontinued,2024-06-28,2026-02-21,Coral Tunic,Yes,,62042200
+SK-DUP-035,Maroon Crepe Dupatta,Dupatta,Crepe,Maroon,Free Size,1799,1639,,Active,2024-03-08,2026-01-06,,,659,62044200
+SK-ANA-036,Mustard Chiffon Anarkali,Anarkali,Chiffon,Mustard,M,4199,3051,1543,Active,2024-05-07,2026-01-08,Chiffon anarkali in mustard. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,555,62041100
+SK-SHA-037,Wine Chiffon Sharara Set,Sharara Set,Chiffon,Wine,38,4599,2932,1380,Active,2024-03-21,2025-10-21,Wine Sharara Set,,,62042200
+SK-SAR-038,Olive Chanderi Saree,Saree,Chanderi,Olive,M,1799,1582,739,Active,2024-02-05,2026-03-24,Olive Saree,No,420,62043100
+SK-SHA-039,Wine Crepe Sharara Set,Sharara Set,Crepe,Wine,38,3799,4099,1413,Active,2024-12-10,2026-01-02,Crepe sharara set in wine. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,703,62042200
+SK-SHR-040,Wine Silk Shrug,Shrug,Silk,Wine,XS,3099,2255,999,Active,2024-11-12,2025-10-09,,Yes,615,
+SK-SAR-041,Indigo Viscose Saree,Saree,Viscose,Indigo,38,4399,3879,1615,Active,2024-10-01,2026-01-18,Beautiful indigo saree,No,,62043100
+SK-KUR-042,Mustard Chanderi Kurta Set,Kurta Set,Chanderi,Mustard,XXL,1199,1032,325,Active,2024-11-17,2026-01-02,Mustard Kurta Set,Yes,604,
+SK-DUP-043,Lavender Linen Dupatta,Dupatta,Linen,Lavender,44,4799,4006,1773,Active,2024-12-04,2026-03-24,Lavender Dupatta,,247,62043100
+SK-LEH-044,Navy Chanderi Lehenga,Lehenga,Chanderi,Navy,36,1299,1101,358,Discontinued,2024-09-18,2026-02-28,Navy Lehenga,,510,
+SK-CRO-045,Teal Georgette Crop Top,Crop Top,Georgette,Teal,36,2999,2090,1094,Active,2024-10-20,2026-03-22,Beautiful teal crop top,Yes,466,62042200
+SK-PAL-046,Navy Viscose Palazzo Set,Palazzo Set,Viscose,Navy,36,1299,826,413,Active,2024-10-20,2025-10-02,,No,,62045200
+SK-TUN-047,Mustard Crepe Tunic,Tunic,Crepe,Mustard,XS,2599,2046,810,Active,2024-04-10,2026-02-10,Beautiful mustard tunic,No,385,62043100
+SK-DUP-048,Wine Crepe Dupatta,Dupatta,Crepe,Wine,XS,2799,2181,933,Discontinued,2024-01-11,2026-02-27,Wine Dupatta,Yes,560,62043100
+SK-LEH-049,Blush Pink Georgette Lehenga,Lehenga,Georgette,Blush Pink,36,4099,3739,1621,Active,2024-03-09,2026-03-03,,,743,62045200
+SK-SHA-050,Wine Linen Sharara Set,Sharara Set,Linen,Wine,42,1199,962,441,Active,2024-01-02,2026-03-28,Beautiful wine sharara set,,192,62042200
+SK-LEH-051,Charcoal Viscose Lehenga,Lehenga,Viscose,Charcoal,Free Size,2899,1692,747,Active,2024-10-06,2026-02-14,Viscose lehenga in charcoal. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,721,62045200
+SK-PAL-052,Maroon Linen Palazzo Set,Palazzo Set,Linen,Maroon,40,2699,2238,995,Active,2024-06-27,2025-10-23,Maroon Palazzo Set,,520,
+SK-ANA-053,Ivory Chanderi Anarkali,Anarkali,Chanderi,Ivory,Free Size,1599,1068,562,Active,2024-11-11,2026-03-13,,Yes,789,62044200
+SK-KUR-054,Blush Pink Crepe Kurta Set,Kurta Set,Crepe,Blush Pink,42,4699,3991,1676,Active,2024-04-12,2026-02-15,Blush Pink Kurta Set,No,769,
+SK-ANA-055,Navy Cotton Anarkali,Anarkali,Cotton,Navy,36,4099,2721,1248,Active,2024-04-27,2026-01-14,,No,533,62041100
+SK-LEH-056,Teal Chanderi Lehenga,Lehenga,Chanderi,Teal,Free Size,1599,1179,689,Discontinued,2024-04-27,2025-10-24,Teal Lehenga,Yes,394,62044200
+SK-DUP-057,Wine Silk Dupatta,Dupatta,Silk,Wine,Free Size,3999,3348,1001,Active,2024-11-03,2026-03-18,Wine Dupatta,,532,6204
+SK-DUP-058,Ivory Linen Dupatta,Dupatta,Linen,Ivory,XXL,2899,2002,1097,Active,2024-08-21,2026-03-25,Beautiful ivory dupatta,Yes,192,62044200
+SK-CRO-059,Mustard Chiffon Crop Top,Crop Top,Chiffon,Mustard,Free Size,1099,750,355,Active,2024-07-11,2026-02-12,Mustard Crop Top,No,334,62041100
+SK-LEH-060,Mustard Rayon Lehenga,Lehenga,Rayon,Mustard,Free Size,3599,2040,1153,Active,2024-01-03,2026-03-26,Beautiful mustard lehenga,Yes,598,
+SK-DUP-061,Olive Georgette Dupatta,Dupatta,Georgette,Olive,44,999,820,324,Active,2024-07-11,2026-01-01,Olive Dupatta,No,606,62044200
+SK-SAR-062,Teal Silk Saree,Saree,Silk,Teal,L,1299,1217,498,Active,2024-05-28,2026-03-21,,No,292,62043100
+SK-CRO-063,Blush Pink Viscose Crop Top,Crop Top,Viscose,Blush Pink,Free Size,1299,921,449,Active,2024-03-11,2026-03-17,Blush Pink Crop Top,No,593,62041100
+SK-CRO-064,Mustard Chanderi Crop Top,Crop Top,Chanderi,Mustard,38,2999,2271,797,Active,2024-11-10,,Mustard Crop Top,Yes,769,62041100
+SK-KUR-065,Indigo Silk Kurta Set,Kurta Set,Silk,Indigo,Free Size,2099,1504,733,Active,2024-08-08,2026-02-15,,Yes,645,62042200
+SK-LEH-066,Coral Linen Lehenga,Lehenga,Linen,Coral,42,1599,1208,477,Active,2024-01-10,2026-02-08,Coral Lehenga,,313,62044200
+SK-ANA-067,Indigo Chiffon Anarkali,Anarkali,Chiffon,Indigo,42,2299,1588,,Active,2024-08-10,2026-02-05,Indigo Anarkali,,349,62044200
+SK-CRO-068,Olive Chiffon Crop Top,Crop Top,Chiffon,Olive,XL,1499,882,670,Active,2024-10-17,,,,302,62043100
+SK-SHA-069,Teal Linen Sharara Set,Sharara Set,Linen,Teal,XL,2899,2185,1051,,2024-06-22,2025-10-14,Teal Sharara Set,No,742,62045200
+SK-TUN-070,Rust Chanderi Tunic,Tunic,Chanderi,Rust,S,2299,2599,583,Active,2024-07-17,2026-03-24,,Yes,482,62044200
+SK-LEH-071,Charcoal Chanderi Lehenga,Lehenga,Chanderi,Charcoal,40,4899,3212,2162,Active,2024-05-25,2026-03-16,Charcoal Lehenga,No,706,62043100
+SK-PAL-072,Indigo Rayon Palazzo Set,Palazzo Set,Rayon,Indigo,L,4899,3633,1752,Active,2024-10-24,2026-03-17,Beautiful indigo palazzo set,Yes,633,
+SK-PAL-073,Rust Cotton Palazzo Set,Palazzo Set,Cotton,Rust,42,3799,3238,1166,Discontinued,2024-02-21,2026-03-28,Cotton palazzo set in rust. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,556,62043100
+SK-KUR-074,Mustard Cotton Kurta Set,Kurta Set,Cotton,Mustard,40,2599,2096,1111,Active,2024-02-11,2026-02-23,,,347,62044200
+SK-SHR-075,Blush Pink Khadi Shrug,Shrug,Khadi,Blush Pink,Free Size,1599,1478,,Active,2024-06-10,2026-02-21,Beautiful blush pink shrug,,664,62043100
+SK-DUP-076,Blush Pink Rayon Dupatta,Dupatta,Rayon,Blush Pink,38,3799,3225,1265,Active,2024-11-27,2026-03-28,Blush Pink Dupatta,,710,62045200
+SK-PAL-077,Blush Pink Chanderi Palazzo Set,Palazzo Set,Chanderi,Blush Pink,XXL,4499,4092,1174,Active,2024-09-15,2026-01-13,Beautiful blush pink palazzo set,Yes,,62045200
+SK-KUR-078,Peach Silk Kurta Set,Kurta Set,Silk,Peach,38,1599,1505,534,Active,2024-07-13,2025-10-22,Beautiful peach kurta set,No,552,62042200
+SK-KUR-079,Mustard Cotton Kurta Set,Kurta Set,Cotton,Mustard,L,2199,1513,962,Active,2024-07-20,2026-01-08,Beautiful mustard kurta set,Yes,199,6204
+SK-TUN-080,Rust Georgette Tunic,Tunic,Georgette,Rust,Free Size,3999,2574,1460,Active,2024-04-10,2026-03-08,Beautiful rust tunic,,329,62044200
+SK-KUR-081,Navy Linen Kurta Set,Kurta Set,Linen,Navy,L,3399,2381,1171,Active,2024-08-02,2026-03-17,,Yes,230,62041100
+SK-CRO-082,Indigo Georgette Crop Top,Crop Top,Georgette,Indigo,Free Size,1199,1024,433,Active,2024-01-07,2026-01-24,Georgette crop top in indigo. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,715,62044200
+SK-CRO-083,Mustard Linen Crop Top,Crop Top,Linen,Mustard,XS,3799,2576,1187,Discontinued,2024-04-24,2025-10-09,Mustard Crop Top,Yes,385,62044200
+SK-CRO-084,Mustard Linen Crop Top,Crop Top,Linen,Mustard,XXL,3899,3287,1083,Active,2024-11-02,2026-01-27,Mustard Crop Top,No,159,62041100
+SK-SHA-085,Peach Viscose Sharara Set,Sharara Set,Viscose,Peach,Free Size,4299,2393,1535,Active,2024-07-26,2026-01-17,,Yes,512,62043100
+SK-SHR-086,Lavender Chiffon Shrug,Shrug,Chiffon,Lavender,Free Size,1299,1160,349,Active,2024-01-23,2026-02-21,Lavender Shrug,Yes,193,62045200
+SK-TUN-087,Indigo Rayon Tunic,Tunic,Rayon,Indigo,Free Size,4199,2364,1313,Active,2024-12-27,,,Yes,548,62044200
+SK-PAL-088,Rust Silk Palazzo Set,Palazzo Set,Silk,Rust,36,3499,2030,1304,Active,2024-11-09,2026-01-12,Silk palazzo set in rust. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,452,62041100
+SK-ANA-089,Sage Green Chanderi Anarkali,Anarkali,Chanderi,Sage Green,M,3099,1710,997,Active,2024-08-18,2026-01-03,Beautiful sage green anarkali,,448,62045200
+SK-SAR-090,Rust Viscose Saree,Saree,Viscose,Rust,38,2499,1867,,Active,2024-02-12,2026-03-16,Beautiful rust saree,Yes,555,62043100
+SK-TUN-091,Sage Green Linen Tunic,Tunic,Linen,Sage Green,S,2699,2507,844,Active,2024-12-21,2026-01-11,Sage Green Tunic,Yes,756,62045200
+SK-KUR-092,Coral Chiffon Kurta Set,Kurta Set,Chiffon,Coral,XS,3399,2058,1021,Active,2024-08-20,2026-03-28,Coral Kurta Set,,237,
+SK-SAR-093,Teal Linen Saree,Saree,Linen,Teal,42,2899,2093,,Active,2024-10-23,2026-02-15,Teal Saree,Yes,,
+SK-SHR-094,Maroon Silk Shrug,Shrug,Silk,Maroon,M,3699,2805,996,Active,2024-01-26,,Beautiful maroon shrug,,678,62045200
+SK-SHR-095,Ivory Chiffon Shrug,Shrug,Chiffon,Ivory,Free Size,3499,2956,1189,,2024-04-07,2026-01-19,,No,618,
+SK-TUN-096,Navy Khadi Tunic,Tunic,Khadi,Navy,42,4499,3107,1279,Active,2024-10-03,2026-01-10,,No,760,
+SK-SHR-097,Teal Crepe Shrug,Shrug,Crepe,Teal,S,4299,2861,1798,Active,2024-08-05,2026-03-17,Teal Shrug,,728,
+SK-SAR-098,Indigo Rayon Saree,Saree,Rayon,Indigo,Free Size,3699,3177,1302,Active,2024-06-18,,Indigo Saree,Yes,403,62044200
+SK-ANA-099,Wine Linen Anarkali,Anarkali,Linen,Wine,Free Size,2299,1942,970,Active,2024-04-27,,Beautiful wine anarkali,,446,62045200
+SK-DUP-100,Olive Chanderi Dupatta,Dupatta,Chanderi,Olive,Free Size,4899,4391,1921,Active,2024-08-05,2026-02-13,Olive Dupatta,Yes,434,62044200
+,Lavender Linen Tunic,Tunic,Linen,Lavender,XXL,3699,3066,1513,Active,2024-08-09,2026-03-19,,,199,
+SK-TUN-102,Maroon Cotton Tunic,Tunic,Cotton,Maroon,42,799,576,345,Active,2024-05-03,2026-02-22,Beautiful maroon tunic,,389,62041100
+SK-KUR-103,Charcoal Georgette Kurta Set,Kurta Set,Georgette,Charcoal,L,799,999,357,Active,2024-07-03,2026-02-12,Beautiful charcoal kurta set,,296,
+SK-SHA-104,Lavender Cotton Sharara Set,Sharara Set,Cotton,Lavender,XXL,1699,1353,498,Active,2024-12-13,2026-01-08,Beautiful lavender sharara set,,177,62043100
+SK-SAR-105,Lavender Khadi Saree,Saree,Khadi,Lavender,Free Size,1099,953,359,Active,2024-01-12,2026-03-14,Lavender Saree,,,
+SK-ANA-106,Indigo Georgette Anarkali,Anarkali,Georgette,Indigo,M,4799,4111,1585,Active,2024-02-10,2025-10-07,Beautiful indigo anarkali,Yes,217,62042200
+SK-KUR-107,Maroon Georgette Kurta Set,Kurta Set,Georgette,Maroon,44,4599,3754,1311,Discontinued,2024-03-23,2025-10-16,Maroon Kurta Set,No,425,62041100
+SK-LEH-108,Mustard Crepe Lehenga,Lehenga,Crepe,Mustard,44,4799,3513,1679,Active,2024-02-19,2026-03-17,,No,,62042200
+SK-KUR-109,Olive Khadi Kurta Set,Kurta Set,Khadi,Olive,M,2299,1926,610,Active,2024-03-08,2026-02-03,Olive Kurta Set,Yes,,62043100
+SK-SHA-110,Coral Rayon Sharara Set,Sharara Set,Rayon,Coral,L,1999,1536,559,,2024-09-12,2026-01-11,,,256,62044200
+SK-TUN-111,Teal Cotton Tunic,Tunic,Cotton,Teal,38,4099,3722,1637,Active,2024-07-03,,Beautiful teal tunic,Yes,552,62043100
+SK-TUN-112,Ivory Rayon Tunic,Tunic,Rayon,Ivory,44,1399,861,463,Active,2024-05-15,2026-01-26,Ivory Tunic,Yes,485,
+SK-SAR-113,Sage Green Linen Saree,Saree,Linen,Sage Green,Free Size,1899,2099,685,Active,2024-03-04,2025-10-27,Beautiful sage green saree,Yes,795,62045200
+SK-ANA-114,Indigo Silk Anarkali,Anarkali,Silk,Indigo,42,1599,1421,438,Active,2024-07-27,2026-02-22,Indigo Anarkali,Yes,302,
+SK-SHA-115,Ivory Viscose Sharara Set,Sharara Set,Viscose,Ivory,L,1099,772,416,Active,2024-09-26,2025-10-13,Ivory Sharara Set,,547,6204
+SK-SHA-116,Indigo Georgette Sharara Set,Sharara Set,Georgette,Indigo,Free Size,3799,3254,1689,Discontinued,2024-11-08,2026-03-02,Indigo Sharara Set,,327,62043100
+SK-SHA-117,Coral Cotton Sharara Set,Sharara Set,Cotton,Coral,XL,1999,1747,716,,2024-01-08,,Coral Sharara Set,,481,
+SK-PAL-118,Coral Viscose Palazzo Set,Palazzo Set,Viscose,Coral,Free Size,3099,2167,1019,Discontinued,2024-05-11,2025-10-06,Coral Palazzo Set,,725,62043100
+SK-SAR-119,Wine Viscose Saree,Saree,Viscose,Wine,40,1599,880,582,Active,2024-03-20,2026-03-08,Beautiful wine saree,,,62041100
+SK-LEH-120,Indigo Chiffon Lehenga,Lehenga,Chiffon,Indigo,36,2999,1779,,Active,2024-07-16,2026-02-04,Indigo Lehenga,No,184,62041100
+SK-DUP-121,Teal Linen Dupatta,Dupatta,Linen,Teal,36,4299,4046,1921,Active,2024-11-06,2026-01-04,Teal Dupatta,,438,62044200
+SK-SHA-122,Wine Khadi Sharara Set,Sharara Set,Khadi,Wine,36,3499,3077,1210,Discontinued,2024-04-06,2026-02-28,,,421,
+SK-CRO-123,Teal Crepe Crop Top,Crop Top,Crepe,Teal,38,3599,3799,1062,Active,2024-11-04,2025-10-12,Teal Crop Top,Yes,,62045200
+SK-TUN-124,Peach Viscose Tunic,Tunic,Viscose,Peach,42,999,909,385,Active,2024-03-06,2026-01-02,Peach Tunic,,414,62041100
+SK-DUP-125,Rust Crepe Dupatta,Dupatta,Crepe,Rust,40,4099,3686,1535,Active,2024-03-19,2026-01-04,Beautiful rust dupatta,Yes,502,62044200
+SK-SHA-126,Charcoal Viscose Sharara Set,Sharara Set,Viscose,Charcoal,38,4699,3888,,Active,2024-12-16,2026-01-11,Viscose sharara set in charcoal. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,,62044200
+SK-LEH-127,Coral Rayon Lehenga,Lehenga,Rayon,Coral,Free Size,2099,1496,741,Active,2024-02-10,2026-03-19,,Yes,209,62043100
+SK-SAR-128,Blush Pink Rayon Saree,Saree,Rayon,Blush Pink,XS,899,670,397,Active,2024-05-24,,,Yes,369,62042200
+,Rust Crepe Anarkali,Anarkali,Crepe,Rust,XS,3799,3073,956,Active,2024-12-21,2026-02-15,Rust Anarkali,,673,62043100
+SK-CRO-130,Lavender Viscose Crop Top,Crop Top,Viscose,Lavender,M,2499,2235,980,Active,2024-04-02,2026-03-13,Lavender Crop Top,,578,62045200
+SK-SHA-131,Blush Pink Georgette Sharara Set,Sharara Set,Georgette,Blush Pink,44,4799,4379,1686,Active,2024-03-10,2025-10-05,Blush Pink Sharara Set,,241,62043100
+SK-SHR-132,Blush Pink Linen Shrug,Shrug,Linen,Blush Pink,36,3799,3053,1421,Active,2024-11-13,2026-01-05,Blush Pink Shrug,,334,62042200
+SK-LEH-133,Indigo Cotton Lehenga,Lehenga,Cotton,Indigo,38,4399,3280,1177,Active,2024-08-13,2025-10-18,,No,693,62042200
+SK-SAR-134,Mustard Linen Saree,Saree,Linen,Mustard,44,2699,2373,831,Active,2024-11-05,2026-02-25,,,383,62042200
+SK-KUR-135,Rust Viscose Kurta Set,Kurta Set,Viscose,Rust,36,3199,2086,830,Active,2024-01-02,2026-02-04,Viscose kurta set in rust. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,253,62045200
+SK-PAL-136,Wine Crepe Palazzo Set,Palazzo Set,Crepe,Wine,M,1499,1122,607,Active,2024-07-10,2026-01-23,Crepe palazzo set in wine. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,655,
+SK-DUP-137,Maroon Khadi Dupatta,Dupatta,Khadi,Maroon,40,4899,4631,1679,Discontinued,2024-03-28,2025-10-10,Maroon Dupatta,Yes,196,
+SK-PAL-138,Blush Pink Chanderi Palazzo Set,Palazzo Set,Chanderi,Blush Pink,XXL,1299,892,428,Active,2024-08-26,2026-01-04,,,256,62045200
+SK-TUN-139,Lavender Chanderi Tunic,Tunic,Chanderi,Lavender,36,1599,1191,540,Discontinued,2024-11-11,2025-10-28,Lavender Tunic,,496,62045200
+SK-DUP-140,Navy Crepe Dupatta,Dupatta,Crepe,Navy,XXL,3199,2816,1191,Discontinued,2024-03-17,2026-01-03,Navy Dupatta,Yes,713,62042200
+SK-DUP-141,Charcoal Chiffon Dupatta,Dupatta,Chiffon,Charcoal,L,2799,2096,757,discontinued,2024-02-26,2026-02-17,Charcoal Dupatta,Yes,378,62045200
+SK-SHA-142,Coral Chiffon Sharara Set,Sharara Set,Chiffon,Coral,Free Size,2199,2399,973,Active,2024-01-06,2026-03-24,Beautiful coral sharara set,Yes,552,62042200
+SK-LEH-143,Olive Silk Lehenga,Lehenga,Silk,Olive,XL,1499,1094,661,Active,2024-01-18,2026-02-17,Olive Lehenga,Yes,256,62043100
+SK-CRO-144,Sage Green Crepe Crop Top,Crop Top,Crepe,Sage Green,M,3299,3095,912,Active,2024-05-27,2026-03-24,Crepe crop top in sage green. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,285,62042200
+SK-CRO-145,Coral Khadi Crop Top,Crop Top,Khadi,Coral,XL,3799,3521,1462,Active,2024-07-26,2025-10-04,,Yes,354,62043100
+SK-ANA-146,Wine Chanderi Anarkali,Anarkali,Chanderi,Wine,Free Size,4199,4399,1778,Active,2024-09-13,2026-03-10,Beautiful wine anarkali,,470,62043100
+SK-SAR-147,Wine Viscose Saree,Saree,Viscose,Wine,XXL,4899,3847,1417,Active,2024-11-03,2026-03-04,Wine Saree,Yes,411,
+SK-TUN-148,Indigo Chanderi Tunic,Tunic,Chanderi,Indigo,36,4799,3910,1749,Active,2024-04-06,2026-01-14,Indigo Tunic,,450,62045200
+SK-TUN-149,Wine Khadi Tunic,Tunic,Khadi,Wine,Free Size,2999,2734,1122,Active,2024-02-13,2026-01-17,Wine Tunic,No,347,62041100
+,Rust Khadi Palazzo Set,Palazzo Set,Khadi,Rust,38,3499,2212,1489,Active,2024-02-24,,Beautiful rust palazzo set,Yes,407,62042200
+SK-ANA-151,Sage Green Crepe Anarkali,Anarkali,Crepe,Sage Green,L,1499,1209,601,Active,2024-09-04,2026-03-03,Sage Green Anarkali,No,375,
+SK-SHR-152,Mustard Khadi Shrug,Shrug,Khadi,Mustard,40,799,616,200,Active,2024-05-07,2026-02-07,Mustard Shrug,Yes,408,62045200
+SK-KUR-153,Charcoal Khadi Kurta Set,Kurta Set,Khadi,Charcoal,36,2399,2015,758,Active,2024-10-03,2026-02-11,Charcoal Kurta Set,,588,62042200
+SK-SHR-154,Wine Rayon Shrug,Shrug,Rayon,Wine,L,3699,3180,1005,Active,2024-03-18,2026-03-03,Wine Shrug,,754,6204
+SK-ANA-155,Peach Khadi Anarkali,Anarkali,Khadi,Peach,M,3299,2833,1016,Active,2024-09-01,2026-03-22,,,729,62044200
+SK-LEH-156,Ivory Cotton Lehenga,Lehenga,Cotton,Ivory,40,3099,2533,1265,Active,2024-01-21,2026-03-21,Cotton lehenga in ivory. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,524,62041100
+SK-CRO-157,Sage Green Rayon Crop Top,Crop Top,Rayon,Sage Green,42,2999,2063,1281,Discontinued,2024-03-15,,Beautiful sage green crop top,Yes,271,62043100
+SK-DUP-158,Navy Chiffon Dupatta,Dupatta,Chiffon,Navy,38,4899,2738,,Active,2024-01-19,2025-10-06,Beautiful navy dupatta,,169,62043100
+SK-DUP-159,Charcoal Georgette Dupatta,Dupatta,Georgette,Charcoal,S,3399,2949,973,Active,2024-06-15,,Beautiful charcoal dupatta,Yes,666,62045200
+SK-DUP-160,Charcoal Chanderi Dupatta,Dupatta,Chanderi,Charcoal,XL,3999,2348,1721,,2024-11-21,2026-01-23,Beautiful charcoal dupatta,,753,62045200
+SK-DUP-161,Teal Crepe Dupatta,Dupatta,Crepe,Teal,XS,2599,1994,652,,2024-09-04,2026-01-23,Crepe dupatta in teal. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,698,62043100
+SK-SHR-162,Sage Green Georgette Shrug,Shrug,Georgette,Sage Green,Free Size,4299,2800,1370,Active,2024-11-04,2026-03-06,,,778,62042200
+SK-SHR-163,Olive Cotton Shrug,Shrug,Cotton,Olive,44,3499,2292,1300,Active,2024-11-17,2026-01-25,Olive Shrug,Yes,680,6204
+SK-SHA-164,Rust Khadi Sharara Set,Sharara Set,Khadi,Rust,M,2299,2161,701,Active,2024-04-17,2025-10-23,,Yes,722,62043100
+SK-SAR-165,Ivory Viscose Saree,Saree,Viscose,Ivory,Free Size,1899,1125,,Active,2024-05-18,2026-03-15,Ivory Saree,,621,62044200
+SK-DUP-166,Maroon Rayon Dupatta,Dupatta,Rayon,Maroon,Free Size,2199,1572,785,Active,2024-07-22,2026-03-06,Maroon Dupatta,Yes,344,62042200
+SK-ANA-167,Ivory Georgette Anarkali,Anarkali,Georgette,Ivory,44,2999,1777,1155,Active,2024-09-02,2026-02-16,Ivory Anarkali,Yes,673,62045200
+SK-PAL-168,Rust Cotton Palazzo Set,Palazzo Set,Cotton,Rust,XL,2999,2472,1335,Active,2024-01-22,2026-02-12,Beautiful rust palazzo set,No,777,62044200
+SK-SAR-169,Coral Crepe Saree,Saree,Crepe,Coral,42,2499,1945,967,Active,2024-09-14,2026-03-05,Beautiful coral saree,No,795,62044200
+SK-ANA-170,Rust Rayon Anarkali,Anarkali,Rayon,Rust,36,1799,1575,676,Active,2024-09-18,2026-01-14,,,739,62043100
+SK-LEH-171,Navy Linen Lehenga,Lehenga,Linen,Navy,XS,3199,2352,1355,Active,2024-10-19,2026-01-06,Navy Lehenga,,605,62045200
+SK-CRO-172,Sage Green Chiffon Crop Top,Crop Top,Chiffon,Sage Green,Free Size,2299,2129,611,Active,2024-08-18,2025-10-25,Chiffon crop top in sage green. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,549,62043100
+SK-TUN-173,Teal Chanderi Tunic,Tunic,Chanderi,Teal,36,2999,2039,1334,Active,2024-12-18,2026-03-24,Teal Tunic,,702,62043100
+SK-LEH-174,Mustard Crepe Lehenga,Lehenga,Crepe,Mustard,44,1599,1179,,Active,2024-01-25,2026-01-26,,,554,62044200
+SK-SHR-175,Mustard Georgette Shrug,Shrug,Georgette,Mustard,Free Size,4699,3871,1872,Active,2024-03-05,2026-03-15,Georgette shrug in mustard. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,,62041100
+SK-ANA-176,Teal Rayon Anarkali,Anarkali,Rayon,Teal,Free Size,1699,1799,530,Active,2024-01-11,2025-10-25,Beautiful teal anarkali,No,346,62044200
+SK-KUR-177,Olive Silk Kurta Set,Kurta Set,Silk,Olive,42,2299,1295,929,Active,2024-11-10,2026-03-02,Silk kurta set in olive. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,203,62041100
+,Blush Pink Crepe Saree,Saree,Crepe,Blush Pink,L,2299,2399,892,Active,2024-04-06,2026-02-25,Beautiful blush pink saree,,278,62045200
+SK-LEH-179,Coral Chiffon Lehenga,Lehenga,Chiffon,Coral,S,2399,1785,741,Active,2024-06-11,2026-03-28,Beautiful coral lehenga,Yes,419,62045200
+,Peach Chanderi Shrug,Shrug,Chanderi,Peach,S,2799,2276,916,Active,2024-10-10,2026-01-04,Beautiful peach shrug,No,356,
+SK-SAR-181,Indigo Silk Saree,Saree,Silk,Indigo,XL,4699,3065,1744,Discontinued,2024-04-21,2026-01-15,Beautiful indigo saree,,527,62045200
+SK-ANA-182,Indigo Khadi Anarkali,Anarkali,Khadi,Indigo,Free Size,2099,1235,747,Active,2024-11-06,2026-03-04,Indigo Anarkali,,334,62042200
+SK-CRO-183,Charcoal Viscose Crop Top,Crop Top,Viscose,Charcoal,M,3099,2489,975,Active,2024-09-24,2026-02-13,,Yes,166,62043100
+SK-KUR-184,Ivory Rayon Kurta Set,Kurta Set,Rayon,Ivory,40,4299,3345,1155,Active,2024-10-08,2026-01-19,Ivory Kurta Set,,740,62043100
+SK-KUR-185,Sage Green Viscose Kurta Set,Kurta Set,Viscose,Sage Green,40,2999,2170,822,Active,2024-01-21,2026-02-17,,No,376,62044200
+SK-TUN-186,Lavender Viscose Tunic,Tunic,Viscose,Lavender,40,3299,2258,1316,Active,2024-07-25,2026-02-18,,,686,62044200
+SK-LEH-187,Maroon Viscose Lehenga,Lehenga,Viscose,Maroon,S,2799,2273,794,Active,2024-10-05,2026-01-07,Beautiful maroon lehenga,No,398,62043100
+SK-KUR-188,Coral Linen Kurta Set,Kurta Set,Linen,Coral,42,899,760,322,Active,2024-03-23,,Linen kurta set in coral. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,782,62041100
+SK-DUP-189,Navy Crepe Dupatta,Dupatta,Crepe,Navy,Free Size,1399,1699,623,Active,2024-08-28,,,,190,62043100
+SK-TUN-190,Coral Crepe Tunic,Tunic,Crepe,Coral,40,2999,1932,1050,Active,2024-01-18,2026-02-13,Beautiful coral tunic,,790,62045200
+SK-PAL-191,Mustard Crepe Palazzo Set,Palazzo Set,Crepe,Mustard,44,1599,968,655,Active,2024-09-05,2026-01-21,Mustard Palazzo Set,,475,62041100
+SK-LEH-192,Sage Green Crepe Lehenga,Lehenga,Crepe,Sage Green,XXL,2499,1562,637,Active,2024-10-08,2026-01-12,,No,630,62044200
+SK-TUN-193,Teal Chiffon Tunic,Tunic,Chiffon,Teal,42,799,743,307,Active,2024-08-28,2026-02-08,Teal Tunic,,735,62041100
+SK-CRO-194,Charcoal Silk Crop Top,Crop Top,Silk,Charcoal,S,4099,3867,,Active,2024-04-10,2026-02-15,,Yes,679,62044200
+SK-DUP-195,Maroon Khadi Dupatta,Dupatta,Khadi,Maroon,XL,1599,1086,,Active,2024-08-03,2026-03-26,,No,799,62044200
+SK-CRO-196,Teal Viscose Crop Top,Crop Top,Viscose,Teal,38,2899,2359,1228,Active,2024-05-24,2026-03-06,,Yes,787,6204
+SK-TUN-197,Rust Chiffon Tunic,Tunic,Chiffon,Rust,S,4499,3290,1665,Discontinued,2024-09-09,2026-01-02,,Yes,298,62045200
+SK-ANA-198,Peach Linen Anarkali,Anarkali,Linen,Peach,38,1799,1429,663,Active,2024-10-12,,Peach Anarkali,Yes,713,
+SK-TUN-199,Maroon Chanderi Tunic,Tunic,Chanderi,Maroon,44,3399,2815,924,Active,2024-08-24,2026-03-10,Chanderi tunic in maroon. Hand wash only. Tunic with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,779,62044200
+SK-TUN-200,Peach Chanderi Tunic,Tunic,Chanderi,Peach,XS,1499,1799,595,Active,2024-01-11,2026-01-01,Chanderi tunic in peach. Hand wash only. Tunic with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,713,6204
+SK-LEH-201,Sage Green Linen Lehenga,Lehenga,Linen,Sage Green,Free Size,1899,1677,656,,2024-03-16,2026-03-11,Sage Green Lehenga,Yes,728,62045200
+SK-KUR-202,Lavender Georgette Kurta Set,Kurta Set,Georgette,Lavender,M,1199,793,,Active,2024-10-20,2026-02-23,Georgette kurta set in lavender. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,530,62042200
+SK-CRO-203,Teal Rayon Crop Top,Crop Top,Rayon,Teal,XS,3599,3129,1010,Active,2024-05-25,2026-01-27,Teal Crop Top,Yes,,62041100
+SK-KUR-204,Peach Rayon Kurta Set,Kurta Set,Rayon,Peach,M,3699,2187,1476,Discontinued,2024-05-21,2026-01-10,Peach Kurta Set,Yes,430,
+SK-SHA-205,Rust Khadi Sharara Set,Sharara Set,Khadi,Rust,M,1699,1480,482,Active,2024-01-05,2025-10-22,,No,760,62044200
+SK-SHA-206,Mustard Linen Sharara Set,Sharara Set,Linen,Mustard,44,1299,1107,358,Active,2024-08-10,2026-02-16,Beautiful mustard sharara set,,551,62043100
+SK-LEH-207,Charcoal Chiffon Lehenga,Lehenga,Chiffon,Charcoal,L,1799,1240,632,Active,2024-09-21,2025-10-10,Charcoal Lehenga,,543,
+SK-SAR-208,Sage Green Viscose Saree,Saree,Viscose,Sage Green,XL,2299,1880,902,Active,2024-06-18,2025-10-15,,No,760,62044200
+SK-KUR-209,Ivory Silk Kurta Set,Kurta Set,Silk,Ivory,XXL,799,650,246,Active,2024-06-10,2026-02-14,Ivory Kurta Set,,280,62045200
+SK-KUR-210,Coral Cotton Kurta Set,Kurta Set,Cotton,Coral,Free Size,2599,1674,854,Active,2024-09-07,2026-01-18,Coral Kurta Set,Yes,278,
+SK-DUP-211,Teal Cotton Dupatta,Dupatta,Cotton,Teal,S,1299,1133,556,Active,2024-08-17,2026-02-12,Cotton dupatta in teal. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,425,62043100
+SK-KUR-212,Lavender Cotton Kurta Set,Kurta Set,Cotton,Lavender,44,3799,2211,1349,Active,2024-09-03,2026-01-16,Lavender Kurta Set,,777,
+,Olive Khadi Lehenga,Lehenga,Khadi,Olive,XL,2899,2708,892,Discontinued,2024-10-24,2026-02-02,Olive Lehenga,No,177,62045200
+SK-DUP-214,Mustard Rayon Dupatta,Dupatta,Rayon,Mustard,40,799,632,317,Active,2024-12-08,2026-01-11,Mustard Dupatta,,572,62044200
+SK-PAL-215,Lavender Georgette Palazzo Set,Palazzo Set,Georgette,Lavender,40,1499,1102,517,Active,2024-11-23,2026-03-28,Beautiful lavender palazzo set,,692,6204
+SK-CRO-216,Wine Linen Crop Top,Crop Top,Linen,Wine,M,2499,1472,820,Active,2024-10-25,2026-03-06,Beautiful wine crop top,Yes,,62044200
+SK-LEH-217,Coral Georgette Lehenga,Lehenga,Georgette,Coral,36,4699,4348,1959,Active,2024-02-03,2026-03-25,Coral Lehenga,,628,62044200
+SK-ANA-218,Coral Crepe Anarkali,Anarkali,Crepe,Coral,S,1199,689,538,Active,2024-02-16,2026-02-06,Beautiful coral anarkali,,258,62041100
+SK-KUR-219,Maroon Silk Kurta Set,Kurta Set,Silk,Maroon,42,899,547,392,Active,2024-07-19,2025-10-23,Maroon Kurta Set,,703,62044200
+SK-DUP-220,Rust Viscose Dupatta,Dupatta,Viscose,Rust,40,3299,3130,1065,Active,2024-05-21,2026-02-22,,,517,62044200
+SK-SAR-221,Indigo Chanderi Saree,Saree,Chanderi,Indigo,L,3199,2451,1141,Active,2024-01-11,2025-10-26,Chanderi saree in indigo. Hand wash only. Saree with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,699,
+SK-SHA-222,Peach Georgette Sharara Set,Sharara Set,Georgette,Peach,XS,3799,3029,1442,Discontinued,2024-11-02,2026-01-15,Georgette sharara set in peach. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,780,62044200
+SK-LEH-223,Blush Pink Crepe Lehenga,Lehenga,Crepe,Blush Pink,M,2099,1652,575,Active,2024-09-06,2026-01-05,,,166,62041100
+SK-PAL-224,Coral Silk Palazzo Set,Palazzo Set,Silk,Coral,Free Size,3799,2402,1347,Active,2024-01-20,2026-01-21,Coral Palazzo Set,No,247,62045200
+SK-CRO-225,Charcoal Georgette Crop Top,Crop Top,Georgette,Charcoal,Free Size,1999,1218,864,Active,2024-01-21,2026-02-11,Charcoal Crop Top,Yes,,62041100
+SK-TUN-226,Maroon Khadi Tunic,Tunic,Khadi,Maroon,42,4499,3228,1933,Active,2024-04-24,2026-01-03,Maroon Tunic,Yes,615,62044200
+SK-SAR-227,Mustard Linen Saree,Saree,Linen,Mustard,44,1099,653,366,Active,2024-03-26,2026-01-19,Linen saree in mustard. Hand wash only. Saree with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,755,62041100
+SK-SHR-228,Ivory Georgette Shrug,Shrug,Georgette,Ivory,XL,1699,1544,439,Active,2024-07-17,2026-03-27,,No,566,62043100
+SK-SAR-229,Indigo Silk Saree,Saree,Silk,Indigo,42,4399,2462,1778,Active,2024-06-21,2026-03-03,Indigo Saree,Yes,777,62041100
+SK-SHA-230,Coral Linen Sharara Set,Sharara Set,Linen,Coral,M,1099,765,355,Active,2024-12-25,2026-01-18,,,364,62043100
+SK-LEH-231,Rust Rayon Lehenga,Lehenga,Rayon,Rust,36,3099,2307,850,Active,2024-05-15,2026-03-26,Rayon lehenga in rust. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,333,62041100
+SK-PAL-232,Maroon Rayon Palazzo Set,Palazzo Set,Rayon,Maroon,XL,4799,4999,1719,Active,2024-11-01,,Beautiful maroon palazzo set,,501,62044200
+SK-SHA-233,Wine Khadi Sharara Set,Sharara Set,Khadi,Wine,Free Size,2699,1765,1198,,2024-06-10,2026-01-23,Beautiful wine sharara set,Yes,307,62043100
+SK-SHA-234,Charcoal Chanderi Sharara Set,Sharara Set,Chanderi,Charcoal,44,999,940,339,Active,2024-01-13,2026-02-11,,,452,62045200
+SK-PAL-235,Coral Viscose Palazzo Set,Palazzo Set,Viscose,Coral,XXL,3799,2301,1183,Active,2024-02-11,2025-10-21,,,350,
+SK-CRO-236,Navy Chiffon Crop Top,Crop Top,Chiffon,Navy,44,3299,2233,1447,Active,2024-07-12,,Navy Crop Top,No,575,62044200
+SK-SHR-237,Wine Chanderi Shrug,Shrug,Chanderi,Wine,38,2699,2421,710,Active,2024-07-21,2026-03-15,Chanderi shrug in wine. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,717,62043100
+SK-SHA-238,Charcoal Rayon Sharara Set,Sharara Set,Rayon,Charcoal,Free Size,799,535,301,Active,2024-03-16,2026-01-04,Charcoal Sharara Set,,596,62044200
+SK-DUP-239,Rust Linen Dupatta,Dupatta,Linen,Rust,40,1799,1094,699,Active,2024-11-12,2025-10-10,Rust Dupatta,No,,62043100
+SK-ANA-240,Navy Rayon Anarkali,Anarkali,Rayon,Navy,44,4499,2733,1377,Active,2024-03-04,2026-01-26,Navy Anarkali,,266,62041100
+SK-PAL-241,Charcoal Cotton Palazzo Set,Palazzo Set,Cotton,Charcoal,Free Size,3599,2839,1145,,2024-02-08,2025-10-23,,Yes,283,62041100
+SK-DUP-242,Olive Cotton Dupatta,Dupatta,Cotton,Olive,Free Size,999,754,,Discontinued,2024-05-02,2025-10-22,,Yes,766,62042200
+SK-LEH-243,Maroon Cotton Lehenga,Lehenga,Cotton,Maroon,Free Size,4499,2763,1780,Active,2024-10-25,2025-10-07,Cotton lehenga in maroon. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,369,62044200
+SK-LEH-244,Teal Viscose Lehenga,Lehenga,Viscose,Teal,Free Size,2999,2158,994,Active,2024-09-05,2026-02-18,Beautiful teal lehenga,,469,62042200
+SK-CRO-245,Mustard Crepe Crop Top,Crop Top,Crepe,Mustard,Free Size,3799,2647,,Active,2024-09-22,2026-02-13,Mustard Crop Top,No,353,62044200
+SK-DUP-246,Wine Georgette Dupatta,Dupatta,Georgette,Wine,Free Size,4499,3835,1973,Active,2024-08-17,2026-01-04,Wine Dupatta,Yes,,
+,Navy Chiffon Dupatta,Dupatta,Chiffon,Navy,44,2799,2235,742,Active,2024-04-10,2026-02-18,Navy Dupatta,No,271,62044200
+SK-TUN-248,Indigo Chiffon Tunic,Tunic,Chiffon,Indigo,M,1799,1086,625,Discontinued,2024-11-16,2026-03-16,Indigo Tunic,,781,62043100
+SK-LEH-249,Indigo Cotton Lehenga,Lehenga,Cotton,Indigo,40,2999,2349,1124,Active,2024-07-12,2025-10-08,Indigo Lehenga,No,495,62041100
+SK-TUN-250,Lavender Crepe Tunic,Tunic,Crepe,Lavender,Free Size,3799,3587,1246,Active,2024-11-07,2026-03-11,,Yes,356,62041100
+SK-CRO-251,Mustard Georgette Crop Top,Crop Top,Georgette,Mustard,44,3299,2638,1298,Active,2024-10-26,2026-02-26,,,702,62043100
+SK-SHA-252,Charcoal Khadi Sharara Set,Sharara Set,Khadi,Charcoal,XXL,4099,3200,1813,Active,2024-09-26,2026-02-19,Beautiful charcoal sharara set,Yes,396,62043100
+SK-SHR-253,Blush Pink Crepe Shrug,Shrug,Crepe,Blush Pink,Free Size,3399,2259,1316,Active,2024-01-08,2026-02-18,Blush Pink Shrug,Yes,179,62045200
+SK-PAL-254,Coral Cotton Palazzo Set,Palazzo Set,Cotton,Coral,36,2799,2510,927,Active,2024-12-27,2025-10-04,Cotton palazzo set in coral. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,687,62042200
+SK-SHA-255,Olive Silk Sharara Set,Sharara Set,Silk,Olive,44,3199,2711,939,Discontinued,2024-04-09,2026-03-02,Olive Sharara Set,Yes,402,62042200
+SK-LEH-256,Coral Chiffon Lehenga,Lehenga,Chiffon,Coral,44,999,814,387,Active,2024-05-21,2026-03-04,Beautiful coral lehenga,No,411,62042200
+SK-ANA-257,Wine Georgette Anarkali,Anarkali,Georgette,Wine,Free Size,4899,2760,2031,Active,2024-06-23,2026-01-27,,Yes,,62045200
+,Coral Chiffon Lehenga,Lehenga,Chiffon,Coral,38,4799,3870,,Active,2024-02-06,2026-03-25,,,612,62043100
+SK-PAL-259,Wine Viscose Palazzo Set,Palazzo Set,Viscose,Wine,36,3399,2404,1417,,2024-01-18,2026-01-15,,No,589,62043100
+,Maroon Viscose Palazzo Set,Palazzo Set,Viscose,Maroon,L,3899,3257,1646,Active,2024-03-14,2026-02-24,Maroon Palazzo Set,Yes,418,62042200
+SK-LEH-261,Navy Viscose Lehenga,Lehenga,Viscose,Navy,42,1599,1502,467,Active,2024-02-04,,Navy Lehenga,,196,
+SK-CRO-262,Sage Green Viscose Crop Top,Crop Top,Viscose,Sage Green,40,1599,1237,482,Active,2024-03-03,2026-01-09,,Yes,437,62043100
+SK-ANA-263,Wine Viscose Anarkali,Anarkali,Viscose,Wine,40,3499,2366,1409,Active,2024-08-02,,,No,268,62041100
+SK-TUN-264,Coral Linen Tunic,Tunic,Linen,Coral,Free Size,1699,998,486,Active,2024-11-19,2026-01-17,Beautiful coral tunic,No,246,6204
+SK-DUP-265,Blush Pink Crepe Dupatta,Dupatta,Crepe,Blush Pink,S,899,793,306,discontinued,2024-01-21,2026-03-24,Crepe dupatta in blush pink. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,206,62045200
+SK-SHR-266,Sage Green Silk Shrug,Shrug,Silk,Sage Green,42,1299,1399,527,Active,2024-02-10,2026-02-22,Silk shrug in sage green. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,547,62044200
+SK-DUP-267,Olive Crepe Dupatta,Dupatta,Crepe,Olive,42,1299,1499,500,Active,2024-09-21,,Beautiful olive dupatta,,457,62043100
+SK-SHA-268,Rust Cotton Sharara Set,Sharara Set,Cotton,Rust,36,3999,2350,1454,Active,2024-09-01,2025-10-22,Rust Sharara Set,Yes,454,62044200
+SK-SHA-269,Blush Pink Rayon Sharara Set,Sharara Set,Rayon,Blush Pink,Free Size,1899,1790,730,,2024-07-04,2025-10-21,Blush Pink Sharara Set,,783,62044200
+SK-ANA-270,Teal Silk Anarkali,Anarkali,Silk,Teal,36,1999,1266,759,Active,2024-04-03,2026-02-14,,Yes,605,62044200
+SK-SHA-271,Ivory Georgette Sharara Set,Sharara Set,Georgette,Ivory,M,799,710,266,Active,2024-05-02,2026-03-24,Ivory Sharara Set,,582,62043100
+SK-SHR-272,Maroon Chiffon Shrug,Shrug,Chiffon,Maroon,XXL,3499,3699,1203,Active,2024-11-11,2026-03-22,Maroon Shrug,,518,62042200
+SK-SHA-273,Mustard Georgette Sharara Set,Sharara Set,Georgette,Mustard,42,1599,979,653,Active,2024-09-02,2026-02-12,Beautiful mustard sharara set,,495,62041100
+SK-CRO-274,Charcoal Georgette Crop Top,Crop Top,Georgette,Charcoal,40,999,772,420,Active,2024-01-15,2026-01-04,Charcoal Crop Top,Yes,669,
+SK-DUP-275,Peach Georgette Dupatta,Dupatta,Georgette,Peach,Free Size,3999,3591,1290,Active,2024-07-25,2026-02-11,Beautiful peach dupatta,Yes,574,62042200
+SK-CRO-276,Olive Crepe Crop Top,Crop Top,Crepe,Olive,L,3699,2798,1622,Active,2024-09-03,2025-10-11,Olive Crop Top,No,304,62045200
+SK-ANA-277,Sage Green Crepe Anarkali,Anarkali,Crepe,Sage Green,XXL,2799,1548,995,Active,2024-04-18,2026-02-23,Sage Green Anarkali,,,62042200
+SK-CRO-278,Mustard Khadi Crop Top,Crop Top,Khadi,Mustard,M,4799,2692,1768,Active,2024-09-04,2026-02-21,Beautiful mustard crop top,,736,62042200
+SK-SHA-279,Coral Viscose Sharara Set,Sharara Set,Viscose,Coral,XL,2199,1459,864,Active,2024-04-04,2026-02-15,,,,
+SK-PAL-280,Ivory Chiffon Palazzo Set,Palazzo Set,Chiffon,Ivory,44,3299,2499,998,Active,2024-08-24,2026-01-17,,No,691,
+SK-SAR-281,Charcoal Chiffon Saree,Saree,Chiffon,Charcoal,44,3099,1851,843,Active,2024-02-12,2026-02-16,,Yes,581,
+SK-ANA-282,Ivory Rayon Anarkali,Anarkali,Rayon,Ivory,Free Size,4299,3861,1567,Active,2024-08-27,2026-01-17,Ivory Anarkali,Yes,241,62044200
+SK-SHR-283,Peach Georgette Shrug,Shrug,Georgette,Peach,L,2499,2240,910,Active,2024-02-21,2026-03-18,Beautiful peach shrug,No,169,
+SK-CRO-284,Indigo Chanderi Crop Top,Crop Top,Chanderi,Indigo,44,3599,2747,1323,Active,2024-03-14,2025-10-17,Beautiful indigo crop top,Yes,,62043100
+SK-DUP-285,Mustard Chanderi Dupatta,Dupatta,Chanderi,Mustard,Free Size,2799,2338,755,Active,2024-02-02,2026-03-08,Mustard Dupatta,Yes,,62044200
+SK-KUR-286,Navy Crepe Kurta Set,Kurta Set,Crepe,Navy,Free Size,4499,2917,1831,Active,2024-11-17,2026-02-18,Navy Kurta Set,,151,62045200
+SK-ANA-287,Indigo Chanderi Anarkali,Anarkali,Chanderi,Indigo,Free Size,2399,1684,903,Active,2024-12-18,2026-02-23,,Yes,436,62045200
+SK-LEH-288,Navy Linen Lehenga,Lehenga,Linen,Navy,S,2799,2054,708,discontinued,2024-08-01,2026-02-18,Navy Lehenga,,229,62044200
+SK-DUP-289,Wine Linen Dupatta,Dupatta,Linen,Wine,Free Size,799,557,201,Active,2024-12-12,2026-03-10,Beautiful wine dupatta,,,62045200
+SK-SAR-290,Ivory Cotton Saree,Saree,Cotton,Ivory,Free Size,2499,1868,954,Active,2024-02-19,2025-10-03,,,430,62045200
+SK-SHA-291,Navy Rayon Sharara Set,Sharara Set,Rayon,Navy,XXL,4899,4534,2199,Active,2024-06-17,2026-01-02,Navy Sharara Set,Yes,233,62042200
+SK-SHR-292,Peach Silk Shrug,Shrug,Silk,Peach,40,1199,705,493,Active,2024-05-08,2025-10-08,Peach Shrug,No,,62041100
+SK-TUN-293,Maroon Viscose Tunic,Tunic,Viscose,Maroon,36,3199,2844,,Active,2024-05-20,,Viscose tunic in maroon. Hand wash only. Tunic with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,388,62045200
+SK-KUR-294,Sage Green Chiffon Kurta Set,Kurta Set,Chiffon,Sage Green,XS,2899,2378,,Active,2024-01-20,2026-01-19,,,785,62041100
+SK-KUR-295,Mustard Chanderi Kurta Set,Kurta Set,Chanderi,Mustard,M,2699,2068,928,Active,2024-09-19,2026-01-17,Chanderi kurta set in mustard. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,356,62044200
+SK-TUN-296,Coral Viscose Tunic,Tunic,Viscose,Coral,XL,2699,1659,1100,Discontinued,2024-04-01,2026-02-20,Coral Tunic,,559,62043100
+SK-KUR-297,Blush Pink Silk Kurta Set,Kurta Set,Silk,Blush Pink,40,3599,2822,931,Discontinued,2024-04-10,2026-03-06,Silk kurta set in blush pink. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,253,
+SK-PAL-298,Navy Crepe Palazzo Set,Palazzo Set,Crepe,Navy,38,2699,1883,767,Active,2024-07-23,2025-10-05,Beautiful navy palazzo set,Yes,533,62042200
+SK-KUR-299,Lavender Viscose Kurta Set,Kurta Set,Viscose,Lavender,M,2299,1996,966,Active,2024-02-26,2026-01-06,Lavender Kurta Set,,479,62044200
+SK-TUN-300,Mustard Chiffon Tunic,Tunic,Chiffon,Mustard,XXL,999,907,296,Active,2024-03-27,2026-01-25,,,626,62044200
+SK-TUN-301,Sage Green Crepe Tunic,Tunic,Crepe,Sage Green,Free Size,899,578,289,Discontinued,2024-09-17,,Beautiful sage green tunic,Yes,709,62043100
+SK-ANA-302,Coral Rayon Anarkali,Anarkali,Rayon,Coral,Free Size,4599,4366,1830,,2024-05-10,2026-02-13,Rayon anarkali in coral. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,557,62042200
+SK-TUN-303,Rust Georgette Tunic,Tunic,Georgette,Rust,Free Size,3699,2161,1241,Active,2024-09-01,2026-01-10,Beautiful rust tunic,,579,62045200
+,Lavender Linen Anarkali,Anarkali,Linen,Lavender,S,2899,2521,1057,Active,2024-02-18,2026-02-19,Lavender Anarkali,Yes,331,
+SK-SHA-305,Indigo Chiffon Sharara Set,Sharara Set,Chiffon,Indigo,42,2599,1732,886,,2024-06-28,2026-01-05,Chiffon sharara set in indigo. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,360,62044200
+SK-PAL-306,Lavender Viscose Palazzo Set,Palazzo Set,Viscose,Lavender,XXL,3699,2045,972,Active,2024-10-16,2026-03-03,Lavender Palazzo Set,,777,62044200
+SK-SAR-307,Peach Chanderi Saree,Saree,Chanderi,Peach,XXL,1899,1117,491,Active,2024-09-10,,Peach Saree,,527,
+SK-DUP-308,Olive Khadi Dupatta,Dupatta,Khadi,Olive,Free Size,2099,1542,,Active,2024-12-13,2026-01-09,,,646,62042200
+SK-TUN-309,Charcoal Chanderi Tunic,Tunic,Chanderi,Charcoal,Free Size,899,558,358,discontinued,2024-05-05,2026-03-02,Charcoal Tunic,Yes,685,62041100
+SK-SHR-310,Charcoal Rayon Shrug,Shrug,Rayon,Charcoal,42,1999,1399,536,Active,2024-04-22,2026-01-26,Charcoal Shrug,Yes,484,62045200
+SK-SAR-311,Sage Green Khadi Saree,Saree,Khadi,Sage Green,38,1399,866,438,Active,2024-05-21,,Sage Green Saree,,732,62045200
+SK-LEH-312,Navy Crepe Lehenga,Lehenga,Crepe,Navy,Free Size,1899,1715,798,Active,2024-10-15,2026-01-17,Crepe lehenga in navy. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,588,62041100
+SK-PAL-313,Charcoal Linen Palazzo Set,Palazzo Set,Linen,Charcoal,38,4899,5199,2151,Active,2024-11-26,2026-02-21,Linen palazzo set in charcoal. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,205,62042200
+SK-SAR-314,Wine Viscose Saree,Saree,Viscose,Wine,42,4799,4999,,Active,2024-04-05,2025-10-19,Viscose saree in wine. Hand wash only. Saree with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,318,62042200
+SK-SHA-315,Mustard Georgette Sharara Set,Sharara Set,Georgette,Mustard,M,3799,3567,1077,Active,2024-03-27,2026-02-14,Mustard Sharara Set,No,413,62043100
+SK-SHR-316,Lavender Khadi Shrug,Shrug,Khadi,Lavender,42,1999,1251,,Active,2024-07-13,2026-02-10,Lavender Shrug,Yes,544,62044200
+SK-ANA-317,Rust Linen Anarkali,Anarkali,Linen,Rust,XS,4899,3525,1692,Active,2024-01-23,2026-03-15,Beautiful rust anarkali,Yes,315,
+SK-DUP-318,Sage Green Crepe Dupatta,Dupatta,Crepe,Sage Green,Free Size,1999,1232,776,Active,2024-10-10,2026-03-28,,,296,62044200
+SK-ANA-319,Teal Cotton Anarkali,Anarkali,Cotton,Teal,36,3399,2759,965,Active,2024-03-17,2026-01-06,Teal Anarkali,Yes,568,62041100
+SK-PAL-320,Mustard Silk Palazzo Set,Palazzo Set,Silk,Mustard,36,2899,2999,1114,Discontinued,2024-01-09,,Silk palazzo set in mustard. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,422,62043100
+SK-SHA-321,Blush Pink Crepe Sharara Set,Sharara Set,Crepe,Blush Pink,Free Size,2299,1876,601,Active,2024-08-28,2026-01-01,Crepe sharara set in blush pink. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,783,62045200
+SK-SHR-322,Indigo Georgette Shrug,Shrug,Georgette,Indigo,XS,4799,2727,1512,Active,2024-10-26,2025-10-14,Indigo Shrug,,544,62042200
+SK-CRO-323,Olive Viscose Crop Top,Crop Top,Viscose,Olive,Free Size,1299,1064,552,Active,2024-11-18,2026-03-23,,,484,62042200
+SK-ANA-324,Peach Chiffon Anarkali,Anarkali,Chiffon,Peach,XXL,3899,3223,1701,Active,2024-07-23,2026-03-21,Peach Anarkali,Yes,447,
+SK-DUP-325,Coral Linen Dupatta,Dupatta,Linen,Coral,36,4399,3920,1607,Discontinued,2024-01-19,2026-02-11,Coral Dupatta,Yes,754,62045200
+SK-TUN-326,Teal Linen Tunic,Tunic,Linen,Teal,38,3899,2374,1557,Active,2024-06-10,2026-02-28,Teal Tunic,,491,62042200
+SK-KUR-327,Wine Chanderi Kurta Set,Kurta Set,Chanderi,Wine,38,899,615,402,Active,2024-05-10,2026-03-13,,Yes,205,62044200
+SK-PAL-328,Teal Viscose Palazzo Set,Palazzo Set,Viscose,Teal,S,2099,1318,676,Active,2024-03-13,2026-01-02,,No,,62045200
+SK-SHR-329,Navy Chanderi Shrug,Shrug,Chanderi,Navy,36,2299,1542,654,Active,2024-11-22,2025-10-15,Chanderi shrug in navy. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,234,
+SK-CRO-330,Indigo Georgette Crop Top,Crop Top,Georgette,Indigo,XXL,1399,870,530,Active,2024-02-23,2026-01-13,Beautiful indigo crop top,,650,
+SK-SHA-331,Coral Khadi Sharara Set,Sharara Set,Khadi,Coral,S,1499,1183,541,Active,2024-04-21,2026-01-03,Coral Sharara Set,,150,6204
+SK-CRO-332,Navy Rayon Crop Top,Crop Top,Rayon,Navy,42,2799,2643,1001,Active,2024-04-02,2026-01-05,Beautiful navy crop top,No,226,62042200
+SK-SHR-333,Maroon Chiffon Shrug,Shrug,Chiffon,Maroon,S,4199,3366,1581,Active,2024-11-27,2026-01-11,Chiffon shrug in maroon. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,262,62043100
+SK-DUP-334,Peach Linen Dupatta,Dupatta,Linen,Peach,38,2499,2699,735,Active,2024-09-24,2026-02-04,Peach Dupatta,,324,62042200
+SK-LEH-335,Rust Khadi Lehenga,Lehenga,Khadi,Rust,S,2399,2699,915,Active,2024-12-21,2026-01-22,Khadi lehenga in rust. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,432,62042200
+SK-ANA-336,Mustard Silk Anarkali,Anarkali,Silk,Mustard,36,4799,4040,1358,Discontinued,2024-12-10,2026-01-14,Silk anarkali in mustard. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,695,62045200
+SK-SAR-337,Coral Cotton Saree,Saree,Cotton,Coral,XXL,4099,2323,1162,Active,2024-03-03,2026-02-02,Coral Saree,Yes,405,62041100
+SK-ANA-338,Charcoal Rayon Anarkali,Anarkali,Rayon,Charcoal,44,3299,2216,1248,,2024-08-20,,,No,508,62043100
+SK-KUR-339,Sage Green Silk Kurta Set,Kurta Set,Silk,Sage Green,44,1699,1554,,Active,2024-06-10,2026-03-26,Sage Green Kurta Set,No,155,62042200
+SK-DUP-340,Mustard Georgette Dupatta,Dupatta,Georgette,Mustard,40,999,628,382,Active,2024-11-23,2025-10-25,Mustard Dupatta,,262,62042200
+,Rust Linen Palazzo Set,Palazzo Set,Linen,Rust,Free Size,2899,2286,,Active,2024-07-08,2026-01-08,Beautiful rust palazzo set,Yes,589,62041100
+SK-CRO-342,Teal Viscose Crop Top,Crop Top,Viscose,Teal,S,2199,1562,634,,2024-04-03,2026-03-10,Viscose crop top in teal. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,202,62043100
+SK-LEH-343,Ivory Crepe Lehenga,Lehenga,Crepe,Ivory,36,799,677,275,Active,2024-08-12,2026-03-01,Crepe lehenga in ivory. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,753,62043100
+SK-SAR-344,Sage Green Viscose Saree,Saree,Viscose,Sage Green,44,1499,1799,432,Active,2024-10-11,2026-01-18,Beautiful sage green saree,Yes,408,62045200
+SK-LEH-345,Charcoal Linen Lehenga,Lehenga,Linen,Charcoal,42,1199,910,489,Active,2024-05-02,,Beautiful charcoal lehenga,,675,62045200
+SK-SHR-346,Olive Khadi Shrug,Shrug,Khadi,Olive,Free Size,799,509,340,Active,2024-09-09,2026-03-09,Beautiful olive shrug,Yes,190,62043100
+SK-PAL-347,Wine Rayon Palazzo Set,Palazzo Set,Rayon,Wine,Free Size,2099,1155,778,Active,2024-09-09,2026-03-10,Beautiful wine palazzo set,,436,62045200
+SK-SHA-348,Coral Silk Sharara Set,Sharara Set,Silk,Coral,40,4799,3696,1411,Active,2024-07-05,2026-02-12,,,330,62042200
+SK-ANA-349,Mustard Cotton Anarkali,Anarkali,Cotton,Mustard,42,4599,2793,1568,Active,2024-03-24,,,No,,62042200
+SK-SAR-350,Mustard Silk Saree,Saree,Silk,Mustard,Free Size,799,473,253,Active,2024-10-15,2026-02-05,Silk saree in mustard. Hand wash only. Saree with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,,62044200
+SK-PAL-351,Peach Cotton Palazzo Set,Palazzo Set,Cotton,Peach,42,1699,1129,657,Active,2024-08-06,2026-02-12,,Yes,236,62042200
+SK-SHR-352,Blush Pink Khadi Shrug,Shrug,Khadi,Blush Pink,Free Size,2699,1794,821,Active,2024-12-26,2025-10-01,Blush Pink Shrug,Yes,607,62044200
+SK-DUP-353,Lavender Silk Dupatta,Dupatta,Silk,Lavender,Free Size,2799,1743,878,Active,2024-11-11,2025-10-21,Lavender Dupatta,,385,62044200
+SK-CRO-354,Olive Viscose Crop Top,Crop Top,Viscose,Olive,S,3099,3199,1068,Active,2024-06-28,2026-01-10,Olive Crop Top,,379,
+SK-PAL-355,Coral Silk Palazzo Set,Palazzo Set,Silk,Coral,36,3499,2906,926,Active,2024-06-05,2025-10-03,,,631,62043100
+SK-TUN-356,Coral Crepe Tunic,Tunic,Crepe,Coral,M,1499,1352,,discontinued,2024-07-22,2026-03-27,Coral Tunic,Yes,428,62042200
+SK-SAR-357,Lavender Crepe Saree,Saree,Crepe,Lavender,44,4599,4031,1437,Active,2024-06-21,2026-01-03,Lavender Saree,Yes,259,
+SK-SHA-358,Olive Cotton Sharara Set,Sharara Set,Cotton,Olive,38,4799,3100,1746,Discontinued,2024-08-02,2025-10-03,Beautiful olive sharara set,No,349,62043100
+SK-PAL-359,Blush Pink Silk Palazzo Set,Palazzo Set,Silk,Blush Pink,Free Size,1699,1899,719,Discontinued,2024-03-05,,Silk palazzo set in blush pink. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,294,62045200
+SK-CRO-360,Navy Viscose Crop Top,Crop Top,Viscose,Navy,S,2899,2317,747,Active,2024-10-20,2025-10-05,Viscose crop top in navy. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,466,62041100
+SK-TUN-361,Charcoal Silk Tunic,Tunic,Silk,Charcoal,Free Size,2499,1727,,Active,2024-05-25,2026-01-04,Charcoal Tunic,Yes,784,62043100
+SK-CRO-362,Blush Pink Viscose Crop Top,Crop Top,Viscose,Blush Pink,M,999,806,298,,2024-02-10,2026-01-08,Viscose crop top in blush pink. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,626,
+SK-PAL-363,Peach Silk Palazzo Set,Palazzo Set,Silk,Peach,42,1999,1151,741,Active,2024-08-02,2026-01-21,Peach Palazzo Set,No,590,62042200
+SK-KUR-364,Mustard Crepe Kurta Set,Kurta Set,Crepe,Mustard,38,1199,698,408,Active,2024-03-27,2025-10-14,Crepe kurta set in mustard. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,636,62044200
+SK-LEH-365,Sage Green Viscose Lehenga,Lehenga,Viscose,Sage Green,S,1199,936,458,Active,2024-12-11,2025-10-15,Sage Green Lehenga,,153,62042200
+SK-TUN-366,Maroon Viscose Tunic,Tunic,Viscose,Maroon,Free Size,4199,3318,1225,Active,2024-06-27,2026-02-17,Beautiful maroon tunic,,510,62045200
+SK-LEH-367,Peach Silk Lehenga,Lehenga,Silk,Peach,Free Size,4599,3331,1756,Active,2024-02-03,2026-03-01,Peach Lehenga,,,62041100
+SK-ANA-368,Ivory Crepe Anarkali,Anarkali,Crepe,Ivory,S,3799,2622,1302,Active,2024-07-01,2026-03-10,Ivory Anarkali,,154,62041100
+SK-KUR-369,Olive Chanderi Kurta Set,Kurta Set,Chanderi,Olive,XL,2799,2613,835,Active,2024-01-26,2026-03-13,Beautiful olive kurta set,,251,62041100
+SK-SHA-370,Wine Crepe Sharara Set,Sharara Set,Crepe,Wine,S,2799,1643,1051,,2024-12-18,,Crepe sharara set in wine. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,395,62042200
+SK-CRO-371,Coral Georgette Crop Top,Crop Top,Georgette,Coral,XXL,1099,1015,415,Active,2024-10-04,2025-10-10,Beautiful coral crop top,Yes,362,62041100
+SK-SHR-372,Charcoal Silk Shrug,Shrug,Silk,Charcoal,42,3199,2570,902,Active,2024-11-20,2026-02-12,Charcoal Shrug,Yes,274,6204
+SK-KUR-373,Rust Khadi Kurta Set,Kurta Set,Khadi,Rust,40,1499,842,399,Active,2024-04-03,2026-02-15,Rust Kurta Set,No,437,62045200
+SK-ANA-374,Olive Chanderi Anarkali,Anarkali,Chanderi,Olive,L,3499,2304,950,Active,2024-11-27,2025-10-06,Chanderi anarkali in olive. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,693,6204
+SK-PAL-375,Sage Green Linen Palazzo Set,Palazzo Set,Linen,Sage Green,36,2099,1466,576,,2024-06-07,2026-01-18,,Yes,372,
+SK-ANA-376,Peach Viscose Anarkali,Anarkali,Viscose,Peach,XXL,3399,2461,984,Discontinued,2024-08-16,2025-10-09,Beautiful peach anarkali,Yes,542,6204
+SK-KUR-377,Indigo Viscose Kurta Set,Kurta Set,Viscose,Indigo,42,999,916,,Active,2024-07-24,2026-02-13,,,,62044200
+SK-DUP-378,Lavender Linen Dupatta,Dupatta,Linen,Lavender,36,1599,1085,539,Active,2024-06-27,2026-03-28,,No,,62045200
+SK-SHR-379,Coral Rayon Shrug,Shrug,Rayon,Coral,42,1499,1341,640,Active,2024-02-17,2026-03-16,Coral Shrug,Yes,453,62042200
+SK-SAR-380,Maroon Silk Saree,Saree,Silk,Maroon,36,2099,1477,667,Active,2024-06-25,2026-03-05,Beautiful maroon saree,Yes,544,62045200
+SK-SAR-381,Ivory Crepe Saree,Saree,Crepe,Ivory,Free Size,4399,2678,1755,Active,2024-01-16,2026-02-04,Beautiful ivory saree,No,670,62043100
+SK-DUP-382,Navy Cotton Dupatta,Dupatta,Cotton,Navy,Free Size,1999,1574,697,Active,2024-02-08,2025-10-02,Beautiful navy dupatta,No,564,62043100
+SK-TUN-383,Teal Georgette Tunic,Tunic,Georgette,Teal,40,4599,2535,1984,Active,2024-12-08,2026-01-06,Teal Tunic,,,62042200
+SK-KUR-384,Blush Pink Viscose Kurta Set,Kurta Set,Viscose,Blush Pink,S,3799,3333,1702,Active,2024-03-25,2025-10-10,Blush Pink Kurta Set,,409,6204
+SK-LEH-385,Coral Rayon Lehenga,Lehenga,Rayon,Coral,Free Size,4599,3026,1738,Active,2024-03-12,2026-03-23,Coral Lehenga,Yes,260,62045200
+SK-TUN-386,Teal Khadi Tunic,Tunic,Khadi,Teal,L,4499,4263,1161,Active,2024-07-26,2026-02-10,,Yes,300,62043100
+SK-SHA-387,Navy Khadi Sharara Set,Sharara Set,Khadi,Navy,Free Size,2599,2699,1078,discontinued,2024-06-22,,,,724,62043100
+SK-PAL-388,Sage Green Georgette Palazzo Set,Palazzo Set,Georgette,Sage Green,38,999,691,377,Active,2024-05-10,2026-02-22,Georgette palazzo set in sage green. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,354,62045200
+SK-TUN-389,Teal Khadi Tunic,Tunic,Khadi,Teal,S,4099,2768,1608,Active,2024-07-15,2025-10-18,,No,459,62043100
+SK-PAL-390,Rust Viscose Palazzo Set,Palazzo Set,Viscose,Rust,Free Size,3299,2698,1328,Active,2024-05-27,2026-03-04,Rust Palazzo Set,No,673,62042200
+SK-CRO-391,Rust Chanderi Crop Top,Crop Top,Chanderi,Rust,Free Size,4799,3217,2149,Discontinued,2024-08-20,2026-01-05,Beautiful rust crop top,Yes,635,
+SK-CRO-392,Sage Green Chiffon Crop Top,Crop Top,Chiffon,Sage Green,42,3799,3335,1365,Active,2024-10-04,2026-01-05,Chiffon crop top in sage green. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,446,62045200
+SK-TUN-393,Navy Linen Tunic,Tunic,Linen,Navy,36,3699,2663,,discontinued,2024-05-02,2026-03-15,,,619,62043100
+SK-CRO-394,Ivory Khadi Crop Top,Crop Top,Khadi,Ivory,XS,1899,1311,603,Active,2024-11-10,,Ivory Crop Top,No,669,62042200
+SK-LEH-395,Lavender Viscose Lehenga,Lehenga,Viscose,Lavender,XS,899,551,243,Active,2024-12-26,2026-01-24,Lavender Lehenga,Yes,267,
+SK-DUP-396,Olive Chiffon Dupatta,Dupatta,Chiffon,Olive,Free Size,1899,1575,850,Active,2024-08-22,2026-01-14,Chiffon dupatta in olive. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,358,
+SK-PAL-397,Blush Pink Cotton Palazzo Set,Palazzo Set,Cotton,Blush Pink,M,1899,1771,675,Active,2024-09-12,2026-01-26,,,,
+SK-CRO-398,Maroon Rayon Crop Top,Crop Top,Rayon,Maroon,44,4199,2685,1824,Active,2024-03-10,2025-10-19,Maroon Crop Top,Yes,709,62044200
+SK-ANA-399,Indigo Cotton Anarkali,Anarkali,Cotton,Indigo,40,1099,844,477,Active,2024-02-26,2026-03-27,Beautiful indigo anarkali,,777,62044200
+SK-PAL-400,Coral Rayon Palazzo Set,Palazzo Set,Rayon,Coral,44,2199,1589,923,,2024-01-01,2026-03-20,Coral Palazzo Set,No,278,62042200
+SK-DUP-401,Maroon Chiffon Dupatta,Dupatta,Chiffon,Maroon,S,2899,1661,1066,Active,2025-09-19,2025-10-26,,,,
+SK-PAL-402,Indigo Rayon Palazzo Set,Palazzo Set,Rayon,Indigo,M,1599,1185,424,Active,2025-12-27,2026-01-15,Indigo Palazzo Set,Yes,689,62045200
+SK-CRO-403,Indigo Silk Crop Top,Crop Top,Silk,Indigo,L,2499,2286,885,Active,2025-12-27,,Indigo Crop Top,No,426,62041100
+SK-KUR-404,Wine Rayon Kurta Set,Kurta Set,Rayon,Wine,L,3599,3699,1374,Active,2025-06-01,2026-02-27,Wine Kurta Set,,594,62041100
+SK-DUP-405,Sage Green Khadi Dupatta,Dupatta,Khadi,Sage Green,Free Size,4199,3271,1485,Active,2025-04-05,2026-03-09,,Yes,495,6204
+SK-ANA-406,Mustard Linen Anarkali,Anarkali,Linen,Mustard,XL,799,621,242,Active,2025-08-02,2026-03-07,Linen anarkali in mustard. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,601,62043100
+SK-ANA-407,Teal Chiffon Anarkali,Anarkali,Chiffon,Teal,44,4899,4999,1405,Active,2025-09-23,2026-02-09,,,195,62041100
+SK-CRO-408,Maroon Chiffon Crop Top,Crop Top,Chiffon,Maroon,40,4399,3867,1664,Active,2025-06-11,2026-02-16,Beautiful maroon crop top,Yes,447,62041100
+SK-DUP-409,Ivory Viscose Dupatta,Dupatta,Viscose,Ivory,XL,4499,4165,1649,Active,2025-11-03,2026-01-19,Ivory Dupatta,,690,62045200
+SK-CRO-410,Blush Pink Chiffon Crop Top,Crop Top,Chiffon,Blush Pink,Free Size,2299,1999,680,Active,2025-08-24,2026-01-12,Beautiful blush pink crop top,,578,62042200
+SK-CRO-411,Olive Georgette Crop Top,Crop Top,Georgette,Olive,XL,2399,1647,795,Active,2025-04-06,,,Yes,631,62041100
+SK-SHR-412,Coral Cotton Shrug,Shrug,Cotton,Coral,44,4099,3737,1354,Active,2025-06-19,2026-03-02,,,795,62043100
+SK-TUN-413,Coral Chanderi Tunic,Tunic,Chanderi,Coral,XL,1299,718,499,Active,2025-12-19,2026-01-10,Beautiful coral tunic,,586,62042200
+SK-PAL-414,Wine Cotton Palazzo Set,Palazzo Set,Cotton,Wine,L,4099,3696,1309,Active,2025-04-06,2026-03-25,,Yes,248,62042200
+SK-KUR-415,Peach Viscose Kurta Set,Kurta Set,Viscose,Peach,S,799,702,244,Active,2025-03-27,2026-03-23,Beautiful peach kurta set,,,
+SK-ANA-416,Blush Pink Silk Anarkali,Anarkali,Silk,Blush Pink,Free Size,1199,902,450,Active,2025-06-02,2026-03-11,,,799,62045200
+SK-SHR-417,Navy Georgette Shrug,Shrug,Georgette,Navy,S,3899,2454,1716,discontinued,2025-02-16,2026-01-02,Beautiful navy shrug,,645,62043100
+SK-SAR-418,Navy Rayon Saree,Saree,Rayon,Navy,M,4199,2471,1789,Active,2025-06-08,2026-02-11,Navy Saree,Yes,650,62041100
+SK-ANA-419,Rust Rayon Anarkali,Anarkali,Rayon,Rust,XL,2799,1895,947,Active,2025-12-08,2026-02-15,Rayon anarkali in rust. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,778,62045200
+SK-KUR-420,Olive Cotton Kurta Set,Kurta Set,Cotton,Olive,M,4299,2449,1535,Active,2025-12-08,2026-02-11,Cotton kurta set in olive. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,689,
+SK-SHR-421,Indigo Chiffon Shrug,Shrug,Chiffon,Indigo,38,4799,3114,1318,Active,2025-12-09,,Indigo Shrug,Yes,704,62045200
+SK-SHR-422,Wine Georgette Shrug,Shrug,Georgette,Wine,40,3499,1957,1016,Active,2025-05-14,2025-10-14,Wine Shrug,No,,62043100
+SK-CRO-423,Charcoal Silk Crop Top,Crop Top,Silk,Charcoal,S,3599,2790,1139,Active,2025-03-07,2026-01-03,,,730,62044200
+SK-ANA-424,Mustard Crepe Anarkali,Anarkali,Crepe,Mustard,Free Size,4399,3952,1283,Active,2025-11-08,2026-03-18,Crepe anarkali in mustard. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,534,
+SK-KUR-425,Rust Chanderi Kurta Set,Kurta Set,Chanderi,Rust,42,1499,1699,562,Active,2025-07-13,2025-10-04,Beautiful rust kurta set,,779,62042200
+SK-PAL-426,Rust Rayon Palazzo Set,Palazzo Set,Rayon,Rust,M,4099,3028,1295,Active,2025-03-17,2026-02-14,,,,62041100
+SK-CRO-427,Blush Pink Chiffon Crop Top,Crop Top,Chiffon,Blush Pink,XS,2999,2709,758,Active,2025-07-19,2026-02-09,Chiffon crop top in blush pink. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,332,62045200
+SK-SHA-428,Blush Pink Crepe Sharara Set,Sharara Set,Crepe,Blush Pink,Free Size,4699,3474,1910,Active,2025-03-05,2026-02-03,Beautiful blush pink sharara set,,484,62042200
+SK-CRO-429,Sage Green Crepe Crop Top,Crop Top,Crepe,Sage Green,Free Size,4099,2382,1200,Active,2025-03-27,2026-03-26,Beautiful sage green crop top,,524,62043100
+SK-SHR-430,Lavender Georgette Shrug,Shrug,Georgette,Lavender,L,3099,2631,,discontinued,2025-05-11,2025-10-12,Georgette shrug in lavender. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,640,62043100
+SK-ANA-431,Lavender Cotton Anarkali,Anarkali,Cotton,Lavender,XL,4799,2973,1821,Active,2025-10-23,2026-01-03,Cotton anarkali in lavender. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,,62042200
+SK-SHA-432,Blush Pink Cotton Sharara Set,Sharara Set,Cotton,Blush Pink,XXL,1799,1411,635,Active,2025-11-02,2025-10-27,Beautiful blush pink sharara set,Yes,195,62045200
+SK-SHR-433,Navy Chanderi Shrug,Shrug,Chanderi,Navy,Free Size,2499,1492,1042,Discontinued,2025-08-03,2025-10-03,,Yes,791,62041100
+SK-SAR-434,Charcoal Linen Saree,Saree,Linen,Charcoal,Free Size,4899,4388,1947,Active,2025-05-05,2026-01-09,Beautiful charcoal saree,Yes,420,
+SK-LEH-435,Blush Pink Viscose Lehenga,Lehenga,Viscose,Blush Pink,XXL,1799,2099,643,Active,2025-11-26,2026-03-18,Viscose lehenga in blush pink. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,182,62042200
+SK-TUN-436,Charcoal Chanderi Tunic,Tunic,Chanderi,Charcoal,42,4499,3054,1447,Active,2025-06-21,2026-02-10,,,781,62044200
+SK-SHR-437,Wine Chiffon Shrug,Shrug,Chiffon,Wine,L,3299,3095,1328,Active,2025-05-19,,Wine Shrug,,731,62043100
+SK-KUR-438,Mustard Silk Kurta Set,Kurta Set,Silk,Mustard,40,3699,2715,1073,Active,2025-04-14,2025-10-08,,,,62045200
+SK-SHR-439,Peach Georgette Shrug,Shrug,Georgette,Peach,42,2299,1352,925,Active,2025-11-24,2026-03-03,Peach Shrug,Yes,332,62043100
+SK-CRO-440,Lavender Cotton Crop Top,Crop Top,Cotton,Lavender,36,4899,3674,,Active,2025-03-14,2026-03-27,Beautiful lavender crop top,No,679,62041100
+SK-LEH-441,Navy Silk Lehenga,Lehenga,Silk,Navy,Free Size,2799,2107,706,Active,2025-01-10,2026-01-20,Navy Lehenga,,523,
+SK-PAL-442,Rust Crepe Palazzo Set,Palazzo Set,Crepe,Rust,Free Size,799,738,231,Active,2025-01-15,2026-02-15,Rust Palazzo Set,Yes,453,6204
+SK-ANA-443,Mustard Chanderi Anarkali,Anarkali,Chanderi,Mustard,40,2699,2127,694,Active,2025-02-05,2026-02-09,Mustard Anarkali,,686,6204
+SK-LEH-444,Indigo Linen Lehenga,Lehenga,Linen,Indigo,XS,3199,2687,1207,Active,2025-12-09,2026-01-27,Indigo Lehenga,,702,62041100
+SK-LEH-445,Charcoal Viscose Lehenga,Lehenga,Viscose,Charcoal,Free Size,1899,1554,820,Active,2025-01-26,2026-02-15,Charcoal Lehenga,Yes,,62043100
+SK-SHA-446,Lavender Chiffon Sharara Set,Sharara Set,Chiffon,Lavender,L,4299,4499,1782,Active,2025-09-23,2026-02-02,Chiffon sharara set in lavender. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,,62043100
+SK-ANA-447,Charcoal Linen Anarkali,Anarkali,Linen,Charcoal,44,4499,3107,2020,Discontinued,2025-05-18,2026-02-18,,,,62045200
+SK-ANA-448,Wine Chanderi Anarkali,Anarkali,Chanderi,Wine,L,4299,3656,1589,Active,2025-11-21,2026-03-18,Wine Anarkali,,331,6204
+SK-LEH-449,Navy Chiffon Lehenga,Lehenga,Chiffon,Navy,XXL,3399,2427,1270,Active,2025-10-19,2026-02-20,Navy Lehenga,Yes,765,62045200
+SK-CRO-450,Wine Georgette Crop Top,Crop Top,Georgette,Wine,S,1899,1585,525,Discontinued,2025-01-07,2026-03-20,Beautiful wine crop top,Yes,263,62042200
+SK-SAR-451,Coral Chiffon Saree,Saree,Chiffon,Coral,36,3399,3222,897,Active,2025-02-23,2026-03-23,,,557,62041100
+SK-LEH-452,Coral Crepe Lehenga,Lehenga,Crepe,Coral,Free Size,1499,1332,548,Active,2025-11-11,2025-10-08,Beautiful coral lehenga,Yes,225,62042200
+SK-ANA-453,Mustard Linen Anarkali,Anarkali,Linen,Mustard,42,2399,1889,670,Active,2025-06-23,2026-01-19,Mustard Anarkali,Yes,281,
+SK-ANA-454,Mustard Crepe Anarkali,Anarkali,Crepe,Mustard,38,4499,3525,1773,Active,2025-10-06,2026-03-28,Mustard Anarkali,,643,62041100
+SK-DUP-455,Ivory Linen Dupatta,Dupatta,Linen,Ivory,40,4599,3981,1477,Active,2025-12-28,2026-01-24,Ivory Dupatta,Yes,218,62045200
+SK-DUP-456,Charcoal Cotton Dupatta,Dupatta,Cotton,Charcoal,40,1899,1538,736,,2025-10-09,,,No,685,62042200
+SK-SHA-457,Charcoal Viscose Sharara Set,Sharara Set,Viscose,Charcoal,M,4799,3557,1656,Discontinued,2025-10-07,2026-01-19,Charcoal Sharara Set,,800,62041100
+SK-ANA-458,Lavender Crepe Anarkali,Anarkali,Crepe,Lavender,L,3999,3231,1425,Active,2025-11-15,2025-10-25,Lavender Anarkali,,217,62041100
+SK-TUN-459,Navy Linen Tunic,Tunic,Linen,Navy,Free Size,1399,888,439,Active,2025-10-07,2026-01-07,Navy Tunic,No,635,62043100
+SK-SAR-460,Charcoal Rayon Saree,Saree,Rayon,Charcoal,M,2899,2556,903,discontinued,2025-07-02,2026-01-15,Beautiful charcoal saree,No,451,6204
+SK-SHR-461,Blush Pink Crepe Shrug,Shrug,Crepe,Blush Pink,XL,3999,2637,,Active,2025-10-16,2026-03-13,Blush Pink Shrug,Yes,534,
+SK-KUR-462,Mustard Linen Kurta Set,Kurta Set,Linen,Mustard,Free Size,3799,3228,1538,Active,2025-05-19,,Mustard Kurta Set,Yes,448,62041100
+SK-LEH-463,Peach Linen Lehenga,Lehenga,Linen,Peach,Free Size,2799,2055,1079,Active,2025-01-05,2025-10-14,Peach Lehenga,No,532,
+SK-SHR-464,Rust Cotton Shrug,Shrug,Cotton,Rust,44,3899,2664,,Discontinued,2025-02-18,2026-03-28,Rust Shrug,No,,62044200
+SK-TUN-465,Navy Chanderi Tunic,Tunic,Chanderi,Navy,44,2899,2500,1274,Active,2025-10-27,,Beautiful navy tunic,,695,62045200
+SK-LEH-466,Teal Viscose Lehenga,Lehenga,Viscose,Teal,40,1899,1449,489,Active,2025-06-08,2026-01-14,Beautiful teal lehenga,,,62041100
+SK-SHR-467,Charcoal Cotton Shrug,Shrug,Cotton,Charcoal,Free Size,1099,779,358,Active,2025-10-24,2026-01-04,Charcoal Shrug,,242,62043100
+,Charcoal Silk Crop Top,Crop Top,Silk,Charcoal,42,3299,1946,1029,Discontinued,2025-11-10,2026-03-21,Silk crop top in charcoal. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,196,
+,Lavender Chanderi Saree,Saree,Chanderi,Lavender,Free Size,3799,2182,1607,Active,2025-03-14,2026-01-24,Lavender Saree,,,62043100
+,Blush Pink Viscose Anarkali,Anarkali,Viscose,Blush Pink,36,3799,3899,985,Active,2025-03-04,2025-10-08,,No,575,62042200
+SK-SHA-471,Mustard Cotton Sharara Set,Sharara Set,Cotton,Mustard,Free Size,2799,1948,1100,Active,2025-04-05,2026-01-08,Mustard Sharara Set,Yes,405,62043100
+SK-LEH-472,Navy Chiffon Lehenga,Lehenga,Chiffon,Navy,M,1599,1119,635,Active,2025-11-02,2026-01-05,Chiffon lehenga in navy. Hand wash only. Lehenga with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,502,62045200
+SK-SHR-473,Ivory Chiffon Shrug,Shrug,Chiffon,Ivory,42,1499,1217,475,Active,2025-08-25,2026-03-28,Chiffon shrug in ivory. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,279,
+SK-TUN-474,Maroon Silk Tunic,Tunic,Silk,Maroon,40,2699,2081,1196,Active,2025-09-07,2025-10-22,Beautiful maroon tunic,,305,62041100
+SK-CRO-475,Rust Linen Crop Top,Crop Top,Linen,Rust,M,1799,1108,672,Active,2025-10-14,2026-02-10,Rust Crop Top,,457,
+SK-ANA-476,Navy Khadi Anarkali,Anarkali,Khadi,Navy,XS,1099,666,309,Active,2025-07-26,2026-03-07,Khadi anarkali in navy. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,749,62044200
+SK-PAL-477,Olive Rayon Palazzo Set,Palazzo Set,Rayon,Olive,XL,1399,1104,472,Active,2025-03-03,2026-03-11,Rayon palazzo set in olive. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,586,62044200
+SK-ANA-478,Rust Georgette Anarkali,Anarkali,Georgette,Rust,XL,3099,2758,1209,Active,2025-05-27,2026-02-21,Rust Anarkali,No,647,62045200
+SK-SHR-479,Maroon Rayon Shrug,Shrug,Rayon,Maroon,XL,4399,3332,1436,Active,2025-02-19,2025-10-25,Maroon Shrug,,190,62044200
+SK-SHA-480,Indigo Khadi Sharara Set,Sharara Set,Khadi,Indigo,Free Size,3499,1960,891,Active,2025-01-24,2026-02-27,Indigo Sharara Set,Yes,482,62043100
+SK-PAL-481,Rust Georgette Palazzo Set,Palazzo Set,Georgette,Rust,L,2999,1855,803,Active,2025-04-11,2026-03-03,Rust Palazzo Set,Yes,421,62043100
+SK-TUN-482,Olive Linen Tunic,Tunic,Linen,Olive,36,1499,1010,567,Active,2025-10-23,2025-10-03,,,419,
+SK-LEH-483,Blush Pink Khadi Lehenga,Lehenga,Khadi,Blush Pink,Free Size,2599,2438,766,Active,2025-05-01,2026-01-08,Blush Pink Lehenga,Yes,171,62044200
+SK-SHR-484,Rust Khadi Shrug,Shrug,Khadi,Rust,38,4099,3282,1827,Active,2025-05-14,2026-01-11,Beautiful rust shrug,,402,62041100
+SK-CRO-485,Rust Chiffon Crop Top,Crop Top,Chiffon,Rust,XXL,2999,2423,1340,Active,2025-10-15,2026-01-01,Chiffon crop top in rust. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,301,
+SK-LEH-486,Coral Silk Lehenga,Lehenga,Silk,Coral,36,4599,3824,2056,Active,2025-11-10,2026-03-14,,,156,62043100
+SK-SHA-487,Olive Silk Sharara Set,Sharara Set,Silk,Olive,XXL,1799,1168,722,Active,2025-08-24,2025-10-03,,,567,62043100
+SK-PAL-488,Mustard Silk Palazzo Set,Palazzo Set,Silk,Mustard,L,1299,923,580,Active,2025-09-09,2025-10-20,,,,
+SK-CRO-489,Indigo Cotton Crop Top,Crop Top,Cotton,Indigo,44,4399,2541,1659,Active,2025-02-28,2026-02-19,,,669,
+SK-TUN-490,Lavender Cotton Tunic,Tunic,Cotton,Lavender,XS,2699,1600,993,Active,2025-03-20,2026-03-18,Lavender Tunic,No,294,62042200
+SK-SHR-491,Blush Pink Cotton Shrug,Shrug,Cotton,Blush Pink,Free Size,4499,3409,1413,Active,2025-07-25,2026-02-05,Beautiful blush pink shrug,,234,62043100
+SK-CRO-492,Lavender Chiffon Crop Top,Crop Top,Chiffon,Lavender,M,1099,622,342,Active,2025-11-11,2026-01-10,Lavender Crop Top,,670,62043100
+SK-KUR-493,Maroon Georgette Kurta Set,Kurta Set,Georgette,Maroon,38,2799,1767,1058,Discontinued,2025-07-07,2026-02-01,Maroon Kurta Set,Yes,549,62044200
+SK-KUR-494,Teal Chanderi Kurta Set,Kurta Set,Chanderi,Teal,Free Size,3499,2918,1091,Active,2025-07-23,2025-10-27,Beautiful teal kurta set,,764,
+SK-SHR-495,Coral Cotton Shrug,Shrug,Cotton,Coral,38,1199,714,416,Active,2025-05-22,2026-02-18,Cotton shrug in coral. Hand wash only. Shrug with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,356,62044200
+SK-SAR-496,Rust Chanderi Saree,Saree,Chanderi,Rust,Free Size,2199,2399,885,Active,2025-08-24,2025-10-20,Rust Saree,,194,62043100
+SK-ANA-497,Blush Pink Chanderi Anarkali,Anarkali,Chanderi,Blush Pink,Free Size,3199,2132,,Active,2025-08-01,,Blush Pink Anarkali,Yes,208,
+SK-DUP-498,Rust Crepe Dupatta,Dupatta,Crepe,Rust,Free Size,2799,1700,830,Active,2025-10-04,2026-01-19,Beautiful rust dupatta,,545,62044200
+SK-SAR-499,Lavender Chiffon Saree,Saree,Chiffon,Lavender,L,1699,1532,522,Active,2025-05-06,,Beautiful lavender saree,,382,62043100
+SK-SAR-500,Sage Green Crepe Saree,Saree,Crepe,Sage Green,L,3699,2516,1459,Active,2025-04-28,2026-02-15,Sage Green Saree,No,261,62045200
+SK-SHR-501,Ivory Cotton Shrug,Shrug,Cotton,Ivory,Free Size,3199,2311,814,Active,2025-12-22,2026-02-19,Beautiful ivory shrug,,283,62045200
+SK-SHA-502,Coral Khadi Sharara Set,Sharara Set,Khadi,Coral,36,1199,663,312,Active,2025-04-24,2026-01-12,Coral Sharara Set,,460,
+SK-CRO-503,Peach Chanderi Crop Top,Crop Top,Chanderi,Peach,36,4199,2997,1577,Active,2025-04-04,2026-02-04,Beautiful peach crop top,,170,62043100
+SK-TUN-504,Lavender Viscose Tunic,Tunic,Viscose,Lavender,XXL,4399,3017,1425,Active,2025-03-04,2026-03-07,Lavender Tunic,No,656,
+SK-SHA-505,Teal Crepe Sharara Set,Sharara Set,Crepe,Teal,44,2499,2278,,Active,2025-12-10,2026-02-02,Teal Sharara Set,,,62041100
+SK-SHA-506,Mustard Cotton Sharara Set,Sharara Set,Cotton,Mustard,XS,2499,1709,1051,Active,2025-06-24,2026-02-09,,,476,62041100
+SK-PAL-507,Ivory Silk Palazzo Set,Palazzo Set,Silk,Ivory,38,4399,3789,1108,Discontinued,2025-06-28,,Ivory Palazzo Set,,777,
+SK-PAL-508,Peach Georgette Palazzo Set,Palazzo Set,Georgette,Peach,36,1299,1599,337,Discontinued,2025-06-21,2026-01-23,Georgette palazzo set in peach. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,212,62041100
+SK-PAL-509,Mustard Georgette Palazzo Set,Palazzo Set,Georgette,Mustard,XXL,1499,869,471,Active,2025-10-10,2026-02-07,Mustard Palazzo Set,,407,62041100
+SK-DUP-510,Blush Pink Chiffon Dupatta,Dupatta,Chiffon,Blush Pink,42,1299,1181,578,Active,2025-06-23,2026-01-19,Blush Pink Dupatta,,650,62042200
+SK-SAR-511,Teal Viscose Saree,Saree,Viscose,Teal,42,3699,3212,1223,Active,2025-12-25,2026-01-26,Teal Saree,No,326,62042200
+SK-DUP-512,Sage Green Cotton Dupatta,Dupatta,Cotton,Sage Green,38,899,551,378,Active,2025-08-14,2026-02-22,,No,638,62045200
+SK-TUN-513,Sage Green Georgette Tunic,Tunic,Georgette,Sage Green,M,4799,3826,1774,Active,2025-12-28,2025-10-19,Beautiful sage green tunic,,484,62043100
+SK-TUN-514,Rust Rayon Tunic,Tunic,Rayon,Rust,S,2799,2180,1096,Active,2025-10-16,2026-01-13,Rayon tunic in rust. Hand wash only. Tunic with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,422,
+SK-SHR-515,Olive Georgette Shrug,Shrug,Georgette,Olive,Free Size,1099,702,,Active,2025-05-11,2026-03-07,Olive Shrug,No,349,62042200
+SK-SHR-516,Coral Crepe Shrug,Shrug,Crepe,Coral,40,2099,1175,844,Discontinued,2025-08-25,2026-03-13,Coral Shrug,Yes,432,62043100
+SK-PAL-517,Teal Viscose Palazzo Set,Palazzo Set,Viscose,Teal,36,2799,1952,1103,Active,2025-07-06,2026-01-21,Teal Palazzo Set,No,285,62042200
+SK-PAL-518,Rust Silk Palazzo Set,Palazzo Set,Silk,Rust,Free Size,3099,2123,1240,Active,2025-11-26,2026-01-27,Beautiful rust palazzo set,,207,62041100
+SK-SAR-519,Indigo Chiffon Saree,Saree,Chiffon,Indigo,Free Size,1599,1086,614,Discontinued,2025-05-16,2025-10-23,Chiffon saree in indigo. Hand wash only. Saree with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,157,62043100
+SK-CRO-520,Sage Green Chanderi Crop Top,Crop Top,Chanderi,Sage Green,XXL,4699,3630,1324,Active,2025-06-09,2026-02-01,Sage Green Crop Top,No,546,62042200
+SK-SAR-521,Coral Viscose Saree,Saree,Viscose,Coral,XL,2699,1543,980,Active,2025-05-01,2026-02-07,Coral Saree,,653,62042200
+SK-DUP-522,Maroon Viscose Dupatta,Dupatta,Viscose,Maroon,Free Size,799,736,260,Active,2025-04-21,2026-02-03,Viscose dupatta in maroon. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,295,62042200
+SK-DUP-523,Peach Cotton Dupatta,Dupatta,Cotton,Peach,Free Size,1299,950,505,,2025-10-16,2025-10-23,,Yes,180,
+SK-SHR-524,Sage Green Chiffon Shrug,Shrug,Chiffon,Sage Green,36,1199,1079,472,Active,2025-04-08,2026-03-02,Sage Green Shrug,,198,62043100
+SK-TUN-525,Rust Chiffon Tunic,Tunic,Chiffon,Rust,XL,4199,3544,1195,Active,2025-05-05,2026-02-22,Rust Tunic,,517,62045200
+SK-PAL-526,Blush Pink Cotton Palazzo Set,Palazzo Set,Cotton,Blush Pink,XL,2899,2559,1187,Active,2025-12-13,2025-10-14,Blush Pink Palazzo Set,,713,62042200
+SK-LEH-527,Maroon Chiffon Lehenga,Lehenga,Chiffon,Maroon,L,4099,2898,1639,Active,2025-11-15,2026-01-23,,,297,62043100
+SK-SAR-528,Mustard Crepe Saree,Saree,Crepe,Mustard,Free Size,1999,2099,582,Active,2025-08-04,2026-02-01,Mustard Saree,Yes,753,62045200
+SK-KUR-529,Indigo Chiffon Kurta Set,Kurta Set,Chiffon,Indigo,40,3799,2672,1024,Active,2025-11-16,2026-02-25,Indigo Kurta Set,Yes,796,62043100
+SK-SAR-530,Charcoal Viscose Saree,Saree,Viscose,Charcoal,42,2099,1234,773,,2025-09-15,2025-10-06,Charcoal Saree,,,62044200
+SK-PAL-531,Mustard Chiffon Palazzo Set,Palazzo Set,Chiffon,Mustard,44,2899,2390,769,Active,2025-12-26,2026-02-02,Beautiful mustard palazzo set,,605,62041100
+SK-DUP-532,Teal Chanderi Dupatta,Dupatta,Chanderi,Teal,XS,3599,3122,1409,Active,2025-07-16,2025-10-14,Chanderi dupatta in teal. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,516,62042200
+SK-PAL-533,Indigo Silk Palazzo Set,Palazzo Set,Silk,Indigo,L,4199,2751,,Active,2025-09-02,2026-01-24,Beautiful indigo palazzo set,Yes,265,62045200
+SK-KUR-534,Peach Rayon Kurta Set,Kurta Set,Rayon,Peach,38,3799,2376,1313,Discontinued,2025-07-18,2026-01-05,Rayon kurta set in peach. Hand wash only. Kurta Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,224,62044200
+SK-LEH-535,Wine Georgette Lehenga,Lehenga,Georgette,Wine,42,999,861,,Active,2025-10-27,2026-01-16,Wine Lehenga,,763,62041100
+SK-SHR-536,Indigo Viscose Shrug,Shrug,Viscose,Indigo,Free Size,1699,961,520,Active,2026-03-20,2026-02-17,Indigo Shrug,,763,62044200
+SK-LEH-537,Coral Silk Lehenga,Lehenga,Silk,Coral,44,4699,3057,1429,Active,2026-02-08,2026-02-07,Coral Lehenga,Yes,342,62042200
+SK-ANA-538,Navy Georgette Anarkali,Anarkali,Georgette,Navy,S,3699,2291,1572,Active,2026-02-06,2026-02-08,Navy Anarkali,,223,62045200
+SK-SHR-539,Maroon Cotton Shrug,Shrug,Cotton,Maroon,L,4299,2840,1246,Discontinued,2026-02-21,2026-02-14,Beautiful maroon shrug,Yes,205,
+SK-DUP-540,Maroon Rayon Dupatta,Dupatta,Rayon,Maroon,36,3499,3171,881,Active,2026-02-08,2026-03-25,Maroon Dupatta,Yes,474,62044200
+,Lavender Khadi Saree,Saree,Khadi,Lavender,44,4699,3091,1264,Active,2026-01-06,2026-01-08,Lavender Saree,,233,62042200
+SK-SHR-542,Olive Viscose Shrug,Shrug,Viscose,Olive,Free Size,3899,3509,990,Active,2026-01-12,2025-10-03,Olive Shrug,No,564,62042200
+SK-SHR-543,Peach Viscose Shrug,Shrug,Viscose,Peach,44,2299,1323,584,discontinued,2026-02-24,2026-02-09,Beautiful peach shrug,No,374,62045200
+SK-CRO-544,Wine Georgette Crop Top,Crop Top,Georgette,Wine,36,2199,2015,855,Discontinued,2026-01-17,2026-02-05,Beautiful wine crop top,No,683,
+SK-DUP-545,Indigo Viscose Dupatta,Dupatta,Viscose,Indigo,Free Size,1899,1401,538,Discontinued,2026-01-20,,,No,623,62042200
+SK-PAL-546,Peach Khadi Palazzo Set,Palazzo Set,Khadi,Peach,S,2499,1395,653,,2026-01-28,2025-10-28,Peach Palazzo Set,,404,62041100
+,Teal Crepe Dupatta,Dupatta,Crepe,Teal,XXL,3299,2772,1132,Active,2026-03-23,2026-02-17,Beautiful teal dupatta,No,,
+SK-LEH-548,Maroon Rayon Lehenga,Lehenga,Rayon,Maroon,M,899,565,,Active,2026-03-26,2026-02-13,Beautiful maroon lehenga,Yes,648,62043100
+SK-SAR-549,Teal Chiffon Saree,Saree,Chiffon,Teal,38,4799,3206,,Active,2026-02-03,2026-03-18,Teal Saree,,668,62042200
+,Indigo Rayon Crop Top,Crop Top,Rayon,Indigo,44,3099,3299,1154,Active,2026-03-19,2025-10-15,Indigo Crop Top,,668,
+SK-PAL-551,Blush Pink Crepe Palazzo Set,Palazzo Set,Crepe,Blush Pink,M,1699,1556,555,,2026-02-01,2026-03-07,Crepe palazzo set in blush pink. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,150,62041100
+SK-ANA-552,Olive Chiffon Anarkali,Anarkali,Chiffon,Olive,XXL,3899,3188,1242,Active,2026-02-19,2026-03-11,Chiffon anarkali in olive. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,435,62042200
+SK-SAR-553,Sage Green Cotton Saree,Saree,Cotton,Sage Green,44,2699,2266,1188,Active,2026-01-18,2026-01-15,Sage Green Saree,,730,62042200
+SK-SHA-554,Peach Chiffon Sharara Set,Sharara Set,Chiffon,Peach,XS,3499,2529,1559,Active,2026-02-16,2026-01-13,Beautiful peach sharara set,Yes,494,62044200
+SK-DUP-555,Maroon Silk Dupatta,Dupatta,Silk,Maroon,Free Size,3499,2053,1440,discontinued,2026-01-02,2025-10-27,Maroon Dupatta,,,62041100
+SK-SHA-556,Indigo Silk Sharara Set,Sharara Set,Silk,Indigo,Free Size,1799,1582,545,Active,2026-03-10,2025-10-15,Beautiful indigo sharara set,,,62041100
+SK-SHR-557,Navy Linen Shrug,Shrug,Linen,Navy,XL,2699,2246,1110,Active,2026-02-07,2026-01-02,,No,609,
+SK-DUP-558,Olive Rayon Dupatta,Dupatta,Rayon,Olive,38,3799,2275,1665,Active,2026-01-16,2026-02-07,Beautiful olive dupatta,,659,62043100
+SK-TUN-559,Wine Chanderi Tunic,Tunic,Chanderi,Wine,M,4399,2743,1244,Active,2026-02-05,2025-10-05,Wine Tunic,,159,62045200
+SK-LEH-560,Indigo Linen Lehenga,Lehenga,Linen,Indigo,S,2099,1725,837,Active,2026-03-20,2026-03-26,,,617,
+SK-LEH-561,Sage Green Cotton Lehenga,Lehenga,Cotton,Sage Green,Free Size,3399,3112,1006,Active,2026-02-21,2026-03-19,Beautiful sage green lehenga,No,610,6204
+SK-KUR-562,Olive Silk Kurta Set,Kurta Set,Silk,Olive,L,899,837,339,Active,2026-03-07,2026-01-28,Olive Kurta Set,Yes,355,
+SK-SHR-563,Blush Pink Silk Shrug,Shrug,Silk,Blush Pink,Free Size,1599,1347,493,Active,2026-03-06,2026-02-10,Blush Pink Shrug,Yes,274,6204
+SK-SAR-564,Olive Silk Saree,Saree,Silk,Olive,Free Size,1899,1387,765,Active,2026-03-20,,Olive Saree,Yes,168,62041100
+SK-DUP-565,Teal Chanderi Dupatta,Dupatta,Chanderi,Teal,S,3799,3240,1208,Active,2026-03-25,2026-01-20,Teal Dupatta,Yes,382,62044200
+SK-CRO-566,Sage Green Chiffon Crop Top,Crop Top,Chiffon,Sage Green,36,999,550,447,Active,2026-01-11,,Sage Green Crop Top,Yes,656,62043100
+SK-DUP-567,Olive Viscose Dupatta,Dupatta,Viscose,Olive,M,4199,2802,1095,Active,2026-02-27,2026-02-28,Beautiful olive dupatta,No,457,6204
+SK-ANA-568,Teal Linen Anarkali,Anarkali,Linen,Teal,XL,4599,3196,1392,Active,2026-01-19,2026-02-10,Teal Anarkali,,741,62045200
+SK-ANA-569,Peach Silk Anarkali,Anarkali,Silk,Peach,L,1299,854,,Discontinued,2026-03-01,2025-10-16,,,312,62042200
+SK-DUP-570,Teal Linen Dupatta,Dupatta,Linen,Teal,XS,4799,3542,1321,Active,2026-01-14,2025-10-17,Teal Dupatta,,590,62042200
+SK-CRO-571,Blush Pink Rayon Crop Top,Crop Top,Rayon,Blush Pink,XL,2599,2070,1017,discontinued,2026-01-13,2026-03-05,Blush Pink Crop Top,No,386,62041100
+SK-SHR-572,Ivory Chanderi Shrug,Shrug,Chanderi,Ivory,36,4899,2911,1629,Active,2026-03-26,2025-10-12,Ivory Shrug,,800,
+SK-SHR-573,Ivory Linen Shrug,Shrug,Linen,Ivory,L,3899,2826,1312,Active,2026-03-15,2026-01-10,,Yes,164,62041100
+SK-SHA-574,Blush Pink Chiffon Sharara Set,Sharara Set,Chiffon,Blush Pink,38,2499,2337,864,Active,2026-03-16,2026-03-17,Beautiful blush pink sharara set,Yes,410,62045200
+SK-ANA-575,Indigo Crepe Anarkali,Anarkali,Crepe,Indigo,Free Size,2599,1683,1133,Active,2026-01-21,2026-01-01,Indigo Anarkali,No,261,62044200
+SK-ANA-576,Lavender Rayon Anarkali,Anarkali,Rayon,Lavender,XL,4399,2588,1272,,2026-02-12,2026-02-16,Rayon anarkali in lavender. Hand wash only. Anarkali with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,290,62042200
+SK-TUN-577,Rust Crepe Tunic,Tunic,Crepe,Rust,44,3599,2297,1166,Discontinued,2026-01-19,2026-03-19,Crepe tunic in rust. Hand wash only. Tunic with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,,62042200
+SK-KUR-578,Coral Chiffon Kurta Set,Kurta Set,Chiffon,Coral,36,3899,2481,1232,Discontinued,2026-03-08,2026-02-23,Coral Kurta Set,No,,6204
+SK-ANA-579,Teal Georgette Anarkali,Anarkali,Georgette,Teal,36,1899,1203,649,Active,2026-01-24,2026-03-25,Beautiful teal anarkali,No,,62041100
+SK-PAL-580,Indigo Linen Palazzo Set,Palazzo Set,Linen,Indigo,XS,1299,824,352,Active,2026-03-23,2026-03-19,Linen palazzo set in indigo. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,609,62044200
+SK-ANA-581,Mustard Linen Anarkali,Anarkali,Linen,Mustard,Free Size,899,600,308,Discontinued,2026-03-04,2026-01-08,Mustard Anarkali,,288,
+SK-PAL-582,Peach Khadi Palazzo Set,Palazzo Set,Khadi,Peach,36,3999,3069,,Active,2026-01-09,2026-01-02,Khadi palazzo set in peach. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,No,680,
+SK-TUN-583,Sage Green Silk Tunic,Tunic,Silk,Sage Green,M,3699,2443,946,Active,2026-03-01,2026-01-11,,,,62041100
+SK-TUN-584,Navy Khadi Tunic,Tunic,Khadi,Navy,XL,899,849,345,Active,2026-02-09,2026-01-20,Khadi tunic in navy. Hand wash only. Tunic with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,445,62043100
+SK-SHR-585,Indigo Chiffon Shrug,Shrug,Chiffon,Indigo,Free Size,1099,1299,357,Active,2026-02-17,2025-10-13,Beautiful indigo shrug,Yes,383,62041100
+SK-LEH-586,Wine Rayon Lehenga,Lehenga,Rayon,Wine,XL,999,570,331,Active,2026-01-25,2026-03-06,,Yes,275,62045200
+SK-DUP-587,Peach Khadi Dupatta,Dupatta,Khadi,Peach,40,4899,4553,2136,Active,2026-03-21,2025-10-09,Khadi dupatta in peach. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,684,62043100
+,Teal Rayon Shrug,Shrug,Rayon,Teal,S,3099,2751,839,Active,2026-01-27,2026-03-13,,,193,62043100
+SK-LEH-589,Navy Khadi Lehenga,Lehenga,Khadi,Navy,36,1299,874,548,Active,2026-01-25,2026-01-18,Navy Lehenga,Yes,287,62041100
+SK-LEH-590,Mustard Cotton Lehenga,Lehenga,Cotton,Mustard,40,2299,1463,953,Active,2026-03-04,2026-01-26,,Yes,688,62041100
+SK-CRO-591,Lavender Cotton Crop Top,Crop Top,Cotton,Lavender,36,4799,3585,1817,,2026-02-28,2025-10-03,Lavender Crop Top,,548,
+SK-CRO-592,Olive Crepe Crop Top,Crop Top,Crepe,Olive,XS,1899,1064,697,Active,2026-03-17,2026-02-11,Crepe crop top in olive. Hand wash only. Crop Top with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,272,62041100
+SK-SHA-593,Sage Green Georgette Sharara Set,Sharara Set,Georgette,Sage Green,Free Size,1099,869,466,Active,2026-02-08,2026-02-27,,Yes,349,62042200
+SK-SHA-594,Rust Viscose Sharara Set,Sharara Set,Viscose,Rust,40,2899,1683,745,Active,2026-03-14,,Beautiful rust sharara set,No,588,62041100
+SK-CRO-595,Maroon Silk Crop Top,Crop Top,Silk,Maroon,XS,1999,1143,644,Active,2026-01-13,2026-02-24,Maroon Crop Top,Yes,203,62042200
+SK-SHR-596,Maroon Viscose Shrug,Shrug,Viscose,Maroon,XL,4899,3911,2039,Active,2026-02-18,2025-10-17,Maroon Shrug,Yes,713,62044200
+SK-KUR-597,Ivory Georgette Kurta Set,Kurta Set,Georgette,Ivory,Free Size,1399,1022,519,Discontinued,2026-02-19,,Ivory Kurta Set,,319,62045200
+SK-SHA-598,Olive Crepe Sharara Set,Sharara Set,Crepe,Olive,XXL,2599,2096,1037,Active,2026-01-17,2026-02-19,Crepe sharara set in olive. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,171,62045200
+SK-SHA-599,Teal Georgette Sharara Set,Sharara Set,Georgette,Teal,38,2599,2236,942,Active,2026-01-18,2026-01-15,Georgette sharara set in teal. Hand wash only. Sharara Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,383,62045200
+SK-LEH-600,Peach Georgette Lehenga,Lehenga,Georgette,Peach,44,899,847,386,Active,2026-01-23,2026-01-18,Peach Lehenga,,422,
+SK-CRO-601,Lavender Crepe Crop Top,Crop Top,Crepe,Lavender,Free Size,2099,2299,565,Active,2026-03-11,2026-01-09,Lavender Crop Top,Yes,468,62041100
+SK-KUR-602,Charcoal Chanderi Kurta Set,Kurta Set,Chanderi,Charcoal,44,3499,3194,1573,Discontinued,2026-02-17,,,,176,
+SK-DUP-603,Rust Crepe Dupatta,Dupatta,Crepe,Rust,Free Size,4799,4286,1634,Active,2026-03-15,2026-01-24,Crepe dupatta in rust. Hand wash only. Dupatta with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,,550,62044200
+SK-PAL-604,Olive Crepe Palazzo Set,Palazzo Set,Crepe,Olive,M,899,527,355,Active,2026-01-19,2026-02-01,Olive Palazzo Set,Yes,357,62042200
+SK-LEH-605,Coral Linen Lehenga,Lehenga,Linen,Coral,42,1399,1288,407,Active,2026-01-20,2026-01-25,Coral Lehenga,Yes,709,62041100
+SK-SAR-606,Charcoal Georgette Saree,Saree,Georgette,Charcoal,Free Size,2399,2016,877,Discontinued,2026-02-10,2026-01-14,Georgette saree in charcoal. Hand wash only. Saree with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,254,62042200
+SK-TUN-607,Navy Chiffon Tunic,Tunic,Chiffon,Navy,Free Size,1799,1621,661,Active,2026-03-14,2026-03-27,Navy Tunic,Yes,387,62041100
+SK-CRO-608,Rust Chanderi Crop Top,Crop Top,Chanderi,Rust,36,2899,2464,738,Active,2026-02-13,2026-02-16,Rust Crop Top,Yes,300,6204
+SK-KUR-609,Rust Crepe Kurta Set,Kurta Set,Crepe,Rust,Free Size,2199,1497,986,discontinued,2026-02-18,2026-03-09,Beautiful rust kurta set,Yes,328,
+SK-SHA-610,Blush Pink Chanderi Sharara Set,Sharara Set,Chanderi,Blush Pink,XS,4299,3692,1444,Active,2026-01-06,2025-10-02,Blush Pink Sharara Set,No,593,62043100
+SK-CRO-611,Navy Rayon Crop Top,Crop Top,Rayon,Navy,XXL,4699,3767,1441,Active,2026-01-23,,Beautiful navy crop top,,702,62041100
+SK-SHA-612,Mustard Chiffon Sharara Set,Sharara Set,Chiffon,Mustard,44,1199,977,446,Active,2026-03-14,2026-01-27,Mustard Sharara Set,,694,62044200
+SK-PAL-613,Blush Pink Georgette Palazzo Set,Palazzo Set,Georgette,Blush Pink,36,3099,2188,980,,2026-03-04,2026-01-25,Georgette palazzo set in blush pink. Hand wash only. Palazzo Set with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,621,62043100
+SK-SHA-614,Teal Rayon Sharara Set,Sharara Set,Rayon,Teal,Free Size,4199,3731,1747,Active,2026-03-04,2026-01-22,Teal Sharara Set,Yes,644,62044200
+SK-PAL-615,Teal Viscose Palazzo Set,Palazzo Set,Viscose,Teal,S,2899,2500,854,Active,2026-02-12,2026-02-17,Teal Palazzo Set,Yes,649,62043100
+SK-SAR-616,Ivory Cotton Saree,Saree,Cotton,Ivory,XL,4399,3884,1626,Active,2026-02-19,2026-01-27,Cotton saree in ivory. Hand wash only. Saree with detailed embroidery work. Ideal for festive and casual wear. Available in multiple sizes.,Yes,485,62042200
+SK-LEH-617,Peach Viscose Lehenga,Lehenga,Viscose,Peach,XL,1399,1007,362,Active,2026-03-28,2026-01-02,Beautiful peach lehenga,,755,62045200
+SK-PAL-618,Indigo Chiffon Palazzo Set,Palazzo Set,Chiffon,Indigo,44,4099,3512,1754,Active,2026-02-14,2025-10-11,Indigo Palazzo Set,,321,
+SK-LEH-619,Blush Pink Khadi Lehenga,Lehenga,Khadi,Blush Pink,Free Size,4799,3768,1964,Active,2026-01-17,2025-10-20,Blush Pink Lehenga,,156,6204
+SK-ANA-620,Navy Linen Anarkali,Anarkali,Linen,Navy,Free Size,2299,2071,955,Active,2026-01-11,,Navy Anarkali,Yes,460,62045200

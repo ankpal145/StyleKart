@@ -3,22 +3,23 @@ package config
 import (
 	"fmt"
 	"strconv"
+	"strings"
 	"time"
 
 	"github.com/spf13/viper"
 )
 
 type Configuration struct {
-	Name                string
-	Port                int64
-	LogLevel            string
-	DataDir             string
-	StaleSyncDays       int
-	CriticalOversellQty int
-	ReadTimeoutMs       int64
-	WriteTimeoutMs      int64
-	IdleTimeoutMs       int64
-	ShutdownTimeoutMs   int64
+	Name                 string
+	Port                 int64
+	LogLevel             string
+	DataDir              string
+	StaleSyncDays        int
+	CriticalOversellQty  int
+	ReadTimeoutMs        int64
+	WriteTimeoutMs       int64
+	IdleTimeoutMs        int64
+	ShutdownTimeoutMs    int64
 	ReconcilerIntervalMs int64
 	AlertWebhookURL      string
 	AlertMinSeverity     string
@@ -138,31 +139,38 @@ func Load(commandArgs []string) {
 	viper.AddConfigPath("../profiles")
 	viper.SetConfigType("yaml")
 
+	profile := "static"
 	if len(commandArgs) > 2 {
-		viper.SetConfigName(commandArgs[2])
-		if err := viper.ReadInConfig(); err != nil {
-			fmt.Printf("warning: could not read config file %s: %v (using defaults + env)\n", commandArgs[2], err)
+		for _, arg := range commandArgs[2:] {
+			if strings.HasPrefix(arg, "-") {
+				continue
+			}
+			profile = arg
+			break
 		}
-	} else {
-		viper.SetConfigName("static")
-		if err := viper.ReadInConfig(); err != nil {
+	}
+	viper.SetConfigName(profile)
+	if err := viper.ReadInConfig(); err != nil {
+		if profile != "static" {
+			fmt.Printf("warning: could not read config file %s: %v (using defaults + env)\n", profile, err)
+		} else {
 			fmt.Println("info: no config file found, using defaults + env vars")
 		}
 	}
 
 	cfg = &Configuration{
-		Name:                viper.GetString("name"),
-		Port:                GetInt64OrPanic("port"),
-		LogLevel:            GetStringOrPanic("log_level"),
-		DataDir:             GetStringOrPanic("data_dir"),
-		StaleSyncDays:       GetIntOrPanic("stale_sync_days"),
-		CriticalOversellQty: GetIntOrPanic("critical_oversell_qty"),
-		ReadTimeoutMs:       GetInt64OrPanic("read_timeout_ms"),
-		WriteTimeoutMs:      GetInt64OrPanic("write_timeout_ms"),
-		IdleTimeoutMs:       GetInt64OrPanic("idle_timeout_ms"),
-		ShutdownTimeoutMs:   GetInt64OrPanic("shutdown_timeout_ms"),
+		Name:                 viper.GetString("name"),
+		Port:                 GetInt64OrPanic("port"),
+		LogLevel:             GetStringOrPanic("log_level"),
+		DataDir:              GetStringOrPanic("data_dir"),
+		StaleSyncDays:        GetIntOrPanic("stale_sync_days"),
+		CriticalOversellQty:  GetIntOrPanic("critical_oversell_qty"),
+		ReadTimeoutMs:        GetInt64OrPanic("read_timeout_ms"),
+		WriteTimeoutMs:       GetInt64OrPanic("write_timeout_ms"),
+		IdleTimeoutMs:        GetInt64OrPanic("idle_timeout_ms"),
+		ShutdownTimeoutMs:    GetInt64OrPanic("shutdown_timeout_ms"),
 		ReconcilerIntervalMs: GetInt64OrPanic("reconciler_interval_ms"),
-		AlertWebhookURL:     viper.GetString("alert_webhook_url"),
-		AlertMinSeverity:    viper.GetString("alert_min_severity"),
+		AlertWebhookURL:      viper.GetString("alert_webhook_url"),
+		AlertMinSeverity:     viper.GetString("alert_min_severity"),
 	}
 }

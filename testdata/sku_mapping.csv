@@ -1,22 +1,603 @@
-sk_code,wh_code,myntra_code,ajio_code,status,last_updated
-SK-DUP-001,WH-DUP-001,MYN-40012,AJ-DUP-8801,Mapped,2026-02-01
-SK-DUP-002,WH-DUP-002,,,Partial,2026-01-15
-SK-DUP-005,WH-DUP-005,MYN-40015,AJ-DUP-8805,Mapped,2026-02-01
-SK-DUP-035,WH-DUP-035,,,Partial,2026-01-10
-SK-KUR-006,WH-KUR-006,MYN-50006,,Partial,2026-01-20
-SK-KUR-010,WH-KUR-010,MYN-50010,AJ-KUR-9010,Mapped,2026-02-05
-SK-PAL-003,WH-PAL-003,MYN-60003,,Partial,2026-01-22
-SK-PAL-012,WH-PAL-012,MYN-60012,AJ-PAL-9112,Mapped,2026-02-01
-SK-PAL-028,WH-PAL-028,,,Partial,2026-01-08
-SK-ANA-019,WH-ANA-019,,,Partial,2026-01-05
-SK-TUN-018,,,,Unmapped,
-SK-TUN-029,WH-TUN-029,MYN-70029,,Partial,2026-01-25
-SK-TUN-034,WH-TUN-034,MYN-70034,AJ-TUN-9234,Mapped,2026-02-10
-SK-LEH-015,WH-LEH-015,MYN-80015,,Partial,2026-01-18
-SK-LEH-021,,,,,
-SK-LEH-022,WH-LEH-022,,,Partial,2026-01-12
-SK-SAR-004,,,,Unmapped,
-SK-SHA-039,WH-SHA-039,MYN-90039,,Partial,2026-02-01
-SK-SHR-008,WH-SHR-008,MYN-91008,AJ-SHR-9508,Mapped,2026-02-05
-SK-SHR-033,WH-SHR-033,,,Partial,2025-12-20
-SK-CRO-013,WH-CRO-013,MYN-92013,AJ-CRO-9613,Mapped,2026-02-10
+SK_Code (Internal),WH_Code (Warehouse),Myntra Code,Ajio Code,Product Name,Status
+SK-DUP-001,WH-DUP-0001,MYN-958933,,Coral Cotton Dupatta,Mapped
+SK-DUP-002,WH-DUP-0002,,,Maroon Crepe Dupatta,Partial
+SK-LEH-003,WH-LEH-0003,,,Navy Georgette Lehenga,Partial
+SK-SAR-004,,,,Sage Green Chiffon Saree,Unmapped
+SK-DUP-005,WH-DUP-0005,MYN-736938,,Olive Khadi Dupatta,Mapped
+SK-KUR-006,WH-KUR-0006,MYN-154693,,Peach Silk Kurta Set,Mapped
+SK-SHR-007,WH-SHR-0007,MYN-870306,,Charcoal Linen Shrug,Mapped
+SK-SHR-008,,,,Maroon Georgette Shrug,Unmapped
+SK-SAR-009,WH-SAR-0009,MYN-561929,,Sage Green Chanderi Saree,Mapped
+SK-PAL-010,WH-PAL-0010,MYN-402224,,Rust Cotton Palazzo Set,Mapped
+SK-KUR-011,WH-KUR-0011,MYN-405853,,Lavender Chiffon Kurta Set,Mapped
+SK-PAL-012,WH-PAL-0012,,,Mustard Rayon Palazzo Set,Partial
+SK-CRO-013,WH-CRO-0013,,,Wine Cotton Crop Top,Partial
+SK-LEH-014,WH-LEH-0014,,,Olive Crepe Lehenga,Partial
+SK-LEH-015,WH-LEH-0015,MYN-996492,,Maroon Cotton Lehenga,Mapped
+SK-SHA-016,,,,Navy Linen Sharara Set,Unmapped
+SK-DUP-017,,,,Rust Rayon Dupatta,Unmapped
+SK-TUN-018,,,,Rust Cotton Tunic,Unmapped
+SK-ANA-019,,,,Mustard Georgette Anarkali,Unmapped
+SK-CRO-020,,,,Olive Khadi Crop Top,Unmapped
+SK-LEH-021,,,,Mustard Crepe Lehenga,Unmapped
+SK-LEH-022,WH-LEH-0022,MYN-208926,,Lavender Chanderi Lehenga,Mapped
+SK-LEH-023,WH-LEH-0023,MYN-280447,,Sage Green Khadi Lehenga,Mapped
+SK-SAR-024,WH-SAR-0024,MYN-292348,,Lavender Chiffon Saree,Mapped
+SK-DUP-025,WH-DUP-0025,MYN-824201,,Ivory Rayon Dupatta,Mapped
+SK-SHA-026,WH-SHA-0026,MYN-926402,,Maroon Rayon Sharara Set,Mapped
+SK-SHR-027,WH-SHR-0027,MYN-978889,,Maroon Chiffon Shrug,Mapped
+SK-PAL-028,WH-PAL-0028,,,Maroon Khadi Palazzo Set,Partial
+SK-TUN-029,WH-TUN-0029,,,Charcoal Silk Tunic,Partial
+SK-ANA-030,,,,Lavender Chanderi Anarkali,Unmapped
+SK-CRO-031,WH-CRO-0031,MYN-629830,,Sage Green Chiffon Crop Top,Mapped
+SK-CRO-032,,,,Sage Green Rayon Crop Top,Unmapped
+SK-SHR-033,WH-SHR-0033,MYN-698565,,Peach Chiffon Shrug,Mapped
+SK-TUN-034,WH-TUN-0034,MYN-263981,,Coral Cotton Tunic,Mapped
+SK-DUP-035,,,,Maroon Crepe Dupatta,Unmapped
+SK-ANA-036,WH-ANA-0036,MYN-149387,,Mustard Chiffon Anarkali,Mapped
+SK-SHA-037,WH-SHA-0037,MYN-278510,,Wine Chiffon Sharara Set,Mapped
+SK-SAR-038,WH-SAR-0038,MYN-268605,,Olive Chanderi Saree,Mapped
+SK-SHA-039,,MYN-855679,,Wine Crepe Sharara Set,Partial
+SK-SHR-040,,,,Wine Silk Shrug,Unmapped
+SK-SAR-041,,,,Indigo Viscose Saree,Unmapped
+SK-KUR-042,,MYN-758889,,Mustard Chanderi Kurta Set,Partial
+SK-DUP-043,,,,Lavender Linen Dupatta,Unmapped
+SK-LEH-044,WH-LEH-0044,MYN-468299,,Navy Chanderi Lehenga,Mapped
+SK-CRO-045,WH-CRO-0045,,,Teal Georgette Crop Top,Partial
+SK-PAL-046,WH-PAL-0046,,,Navy Viscose Palazzo Set,Partial
+SK-TUN-047,,,,Mustard Crepe Tunic,Unmapped
+SK-DUP-048,,,,Wine Crepe Dupatta,Unmapped
+SK-LEH-049,WH-LEH-0049,,,Blush Pink Georgette Lehenga,Partial
+SK-SHA-050,,MYN-480189,,Wine Linen Sharara Set,Partial
+SK-LEH-051,,MYN-230661,,Charcoal Viscose Lehenga,Partial
+SK-PAL-052,WH-PAL-0052,,,Maroon Linen Palazzo Set,Partial
+SK-ANA-053,WH-ANA-0053,MYN-551317,,Ivory Chanderi Anarkali,Mapped
+SK-KUR-054,WH-KUR-0054,MYN-935271,,Blush Pink Crepe Kurta Set,Mapped
+SK-ANA-055,,MYN-619320,,Navy Cotton Anarkali,Partial
+SK-LEH-056,,MYN-928404,,Teal Chanderi Lehenga,Partial
+SK-DUP-057,,MYN-274031,,Wine Silk Dupatta,Partial
+SK-DUP-058,WH-DUP-0058,,,Ivory Linen Dupatta,Partial
+SK-CRO-059,,,,Mustard Chiffon Crop Top,Unmapped
+SK-LEH-060,,MYN-407292,,Mustard Rayon Lehenga,Partial
+SK-DUP-061,,MYN-609760,,Olive Georgette Dupatta,Partial
+SK-SAR-062,,,,Teal Silk Saree,Unmapped
+SK-CRO-063,,MYN-323792,,Blush Pink Viscose Crop Top,Partial
+SK-CRO-064,,MYN-223820,,Mustard Chanderi Crop Top,Partial
+SK-KUR-065,,MYN-467076,,Indigo Silk Kurta Set,Partial
+SK-LEH-066,,MYN-317975,,Coral Linen Lehenga,Partial
+SK-ANA-067,WH-ANA-0067,,,Indigo Chiffon Anarkali,Partial
+SK-CRO-068,WH-CRO-0068,MYN-382863,,Olive Chiffon Crop Top,Mapped
+SK-SHA-069,WH-SHA-0069,MYN-784705,,Teal Linen Sharara Set,Mapped
+SK-TUN-070,WH-TUN-0070,MYN-814357,,Rust Chanderi Tunic,Mapped
+SK-LEH-071,WH-LEH-0071,MYN-392280,,Charcoal Chanderi Lehenga,Mapped
+SK-PAL-072,,,,Indigo Rayon Palazzo Set,Unmapped
+SK-PAL-073,WH-PAL-0073,,,Rust Cotton Palazzo Set,Partial
+SK-KUR-074,WH-KUR-0074,MYN-359660,,Mustard Cotton Kurta Set,Mapped
+SK-SHR-075,WH-SHR-0075,MYN-238700,,Blush Pink Khadi Shrug,Mapped
+SK-DUP-076,,,,Blush Pink Rayon Dupatta,Unmapped
+SK-PAL-077,WH-PAL-0077,,,Blush Pink Chanderi Palazzo Set,Partial
+SK-KUR-078,,,,Peach Silk Kurta Set,Unmapped
+SK-KUR-079,WH-KUR-0079,,,Mustard Cotton Kurta Set,Partial
+SK-TUN-080,,,,Rust Georgette Tunic,Unmapped
+SK-KUR-081,,,,Navy Linen Kurta Set,Unmapped
+SK-CRO-082,,MYN-587502,,Indigo Georgette Crop Top,Partial
+SK-CRO-083,WH-CRO-0083,,,Mustard Linen Crop Top,Partial
+SK-CRO-084,,MYN-315571,,Mustard Linen Crop Top,Partial
+SK-SHA-085,,,,Peach Viscose Sharara Set,Unmapped
+SK-SHR-086,WH-SHR-0086,MYN-889587,,Lavender Chiffon Shrug,Mapped
+SK-TUN-087,WH-TUN-0087,,,Indigo Rayon Tunic,Partial
+SK-PAL-088,,MYN-663392,,Rust Silk Palazzo Set,Partial
+SK-ANA-089,,,,Sage Green Chanderi Anarkali,Unmapped
+SK-SAR-090,WH-SAR-0090,,,Rust Viscose Saree,Partial
+SK-TUN-091,WH-TUN-0091,MYN-295177,,Sage Green Linen Tunic,Mapped
+SK-KUR-092,,,,Coral Chiffon Kurta Set,Unmapped
+SK-SAR-093,WH-SAR-0093,MYN-288435,,Teal Linen Saree,Mapped
+SK-SHR-094,,,,Maroon Silk Shrug,Unmapped
+SK-SHR-095,,MYN-725847,,Ivory Chiffon Shrug,Partial
+SK-TUN-096,WH-TUN-0096,MYN-989283,,Navy Khadi Tunic,Mapped
+SK-SHR-097,,,,Teal Crepe Shrug,Unmapped
+SK-SAR-098,WH-SAR-0098,,,Indigo Rayon Saree,Partial
+SK-ANA-099,,MYN-524898,,Wine Linen Anarkali,Partial
+SK-DUP-100,WH-DUP-0100,MYN-370903,,Olive Chanderi Dupatta,Mapped
+SK-TUN-102,,,,Maroon Cotton Tunic,Unmapped
+SK-KUR-103,WH-KUR-0103,,,Charcoal Georgette Kurta Set,Partial
+SK-SHA-104,WH-SHA-0104,MYN-686810,,Lavender Cotton Sharara Set,Mapped
+SK-SAR-105,,MYN-638733,,Lavender Khadi Saree,Partial
+SK-ANA-106,,MYN-636078,,Indigo Georgette Anarkali,Partial
+SK-KUR-107,,MYN-973677,,Maroon Georgette Kurta Set,Partial
+SK-LEH-108,WH-LEH-0108,MYN-647826,,Mustard Crepe Lehenga,Mapped
+SK-KUR-109,WH-KUR-0109,MYN-123205,,Olive Khadi Kurta Set,Mapped
+SK-SHA-110,,,,Coral Rayon Sharara Set,Unmapped
+SK-TUN-111,,,,Teal Cotton Tunic,Unmapped
+SK-TUN-112,,,,Ivory Rayon Tunic,Unmapped
+SK-SAR-113,WH-SAR-0113,MYN-262936,,Sage Green Linen Saree,Mapped
+SK-ANA-114,,,,Indigo Silk Anarkali,Unmapped
+SK-SHA-115,WH-SHA-0115,MYN-943554,,Ivory Viscose Sharara Set,Mapped
+SK-SHA-116,WH-SHA-0116,MYN-968045,,Indigo Georgette Sharara Set,Mapped
+SK-SHA-117,WH-SHA-0117,,,Coral Cotton Sharara Set,Partial
+SK-PAL-118,,,,Coral Viscose Palazzo Set,Unmapped
+SK-SAR-119,,MYN-265468,,Wine Viscose Saree,Partial
+SK-LEH-120,WH-LEH-0120,,,Indigo Chiffon Lehenga,Partial
+SK-DUP-121,,,,Teal Linen Dupatta,Unmapped
+SK-SHA-122,,,,Wine Khadi Sharara Set,Unmapped
+SK-CRO-123,WH-CRO-0123,MYN-812031,,Teal Crepe Crop Top,Mapped
+SK-TUN-124,,MYN-919965,,Peach Viscose Tunic,Partial
+SK-DUP-125,,,,Rust Crepe Dupatta,Unmapped
+SK-SHA-126,,MYN-178963,,Charcoal Viscose Sharara Set,Partial
+SK-LEH-127,WH-LEH-0127,,,Coral Rayon Lehenga,Partial
+SK-SAR-128,,,,Blush Pink Rayon Saree,Unmapped
+SK-CRO-130,WH-CRO-0130,MYN-513177,,Lavender Viscose Crop Top,Mapped
+SK-SHA-131,WH-SHA-0131,,,Blush Pink Georgette Sharara Set,Partial
+SK-SHR-132,WH-SHR-0132,MYN-607410,,Blush Pink Linen Shrug,Mapped
+SK-LEH-133,WH-LEH-0133,MYN-343866,,Indigo Cotton Lehenga,Mapped
+SK-SAR-134,WH-SAR-0134,,,Mustard Linen Saree,Partial
+SK-KUR-135,WH-KUR-0135,MYN-939346,,Rust Viscose Kurta Set,Mapped
+SK-PAL-136,WH-PAL-0136,MYN-152622,,Wine Crepe Palazzo Set,Mapped
+SK-DUP-137,WH-DUP-0137,,,Maroon Khadi Dupatta,Partial
+SK-PAL-138,,,,Blush Pink Chanderi Palazzo Set,Unmapped
+SK-TUN-139,WH-TUN-0139,MYN-838849,,Lavender Chanderi Tunic,Mapped
+SK-DUP-140,WH-DUP-0140,,,Navy Crepe Dupatta,Partial
+SK-DUP-141,WH-DUP-0141,MYN-518361,,Charcoal Chiffon Dupatta,Mapped
+SK-SHA-142,,,,Coral Chiffon Sharara Set,Unmapped
+SK-LEH-143,,MYN-709287,,Olive Silk Lehenga,Partial
+SK-CRO-144,,MYN-871171,,Sage Green Crepe Crop Top,Partial
+SK-CRO-145,,MYN-256175,,Coral Khadi Crop Top,Partial
+SK-ANA-146,WH-ANA-0146,,,Wine Chanderi Anarkali,Partial
+SK-SAR-147,,,,Wine Viscose Saree,Unmapped
+SK-TUN-148,WH-TUN-0148,,,Indigo Chanderi Tunic,Partial
+SK-TUN-149,WH-TUN-0149,MYN-872610,,Wine Khadi Tunic,Mapped
+SK-ANA-151,WH-ANA-0151,MYN-375868,,Sage Green Crepe Anarkali,Mapped
+SK-SHR-152,WH-SHR-0152,MYN-156852,,Mustard Khadi Shrug,Mapped
+SK-KUR-153,,MYN-828823,,Charcoal Khadi Kurta Set,Partial
+SK-SHR-154,WH-SHR-0154,,,Wine Rayon Shrug,Partial
+SK-ANA-155,,MYN-873235,,Peach Khadi Anarkali,Partial
+SK-LEH-156,WH-LEH-0156,MYN-750171,,Ivory Cotton Lehenga,Mapped
+SK-CRO-157,,MYN-725942,,Sage Green Rayon Crop Top,Partial
+SK-DUP-158,,,,Navy Chiffon Dupatta,Unmapped
+SK-DUP-159,,MYN-496612,,Charcoal Georgette Dupatta,Partial
+SK-DUP-160,WH-DUP-0160,,,Charcoal Chanderi Dupatta,Partial
+SK-DUP-161,WH-DUP-0161,MYN-403370,,Teal Crepe Dupatta,Mapped
+SK-SHR-162,WH-SHR-0162,,,Sage Green Georgette Shrug,Partial
+SK-SHR-163,WH-SHR-0163,,,Olive Cotton Shrug,Partial
+SK-SHA-164,WH-SHA-0164,MYN-550704,,Rust Khadi Sharara Set,Mapped
+SK-SAR-165,WH-SAR-0165,MYN-384769,,Ivory Viscose Saree,Mapped
+SK-DUP-166,WH-DUP-0166,MYN-203562,,Maroon Rayon Dupatta,Mapped
+SK-ANA-167,WH-ANA-0167,MYN-777074,,Ivory Georgette Anarkali,Mapped
+SK-PAL-168,,,,Rust Cotton Palazzo Set,Unmapped
+SK-SAR-169,,MYN-868166,,Coral Crepe Saree,Partial
+SK-ANA-170,WH-ANA-0170,MYN-343872,,Rust Rayon Anarkali,Mapped
+SK-LEH-171,,,,Navy Linen Lehenga,Unmapped
+SK-CRO-172,WH-CRO-0172,,,Sage Green Chiffon Crop Top,Partial
+SK-TUN-173,,MYN-630701,,Teal Chanderi Tunic,Partial
+SK-LEH-174,WH-LEH-0174,MYN-125580,,Mustard Crepe Lehenga,Mapped
+SK-SHR-175,,,,Mustard Georgette Shrug,Unmapped
+SK-ANA-176,WH-ANA-0176,,,Teal Rayon Anarkali,Partial
+SK-KUR-177,,,,Olive Silk Kurta Set,Unmapped
+SK-LEH-179,WH-LEH-0179,MYN-181630,,Coral Chiffon Lehenga,Mapped
+SK-SAR-181,,,,Indigo Silk Saree,Unmapped
+SK-ANA-182,WH-ANA-0182,,,Indigo Khadi Anarkali,Partial
+SK-CRO-183,WH-CRO-0183,MYN-189248,,Charcoal Viscose Crop Top,Mapped
+SK-KUR-184,,,,Ivory Rayon Kurta Set,Unmapped
+SK-KUR-185,,,,Sage Green Viscose Kurta Set,Unmapped
+SK-TUN-186,WH-TUN-0186,MYN-608312,,Lavender Viscose Tunic,Mapped
+SK-LEH-187,WH-LEH-0187,,,Maroon Viscose Lehenga,Partial
+SK-KUR-188,WH-KUR-0188,MYN-665605,,Coral Linen Kurta Set,Mapped
+SK-DUP-189,,,,Navy Crepe Dupatta,Unmapped
+SK-TUN-190,,,,Coral Crepe Tunic,Unmapped
+SK-PAL-191,,,,Mustard Crepe Palazzo Set,Unmapped
+SK-LEH-192,WH-LEH-0192,,,Sage Green Crepe Lehenga,Partial
+SK-TUN-193,WH-TUN-0193,MYN-691595,,Teal Chiffon Tunic,Mapped
+SK-CRO-194,WH-CRO-0194,MYN-879670,,Charcoal Silk Crop Top,Mapped
+SK-DUP-195,,,,Maroon Khadi Dupatta,Unmapped
+SK-CRO-196,,MYN-865094,,Teal Viscose Crop Top,Partial
+SK-TUN-197,WH-TUN-0197,MYN-642423,,Rust Chiffon Tunic,Mapped
+SK-ANA-198,WH-ANA-0198,MYN-588579,,Peach Linen Anarkali,Mapped
+SK-TUN-199,,MYN-205347,,Maroon Chanderi Tunic,Partial
+SK-TUN-200,WH-TUN-0200,MYN-337520,,Peach Chanderi Tunic,Mapped
+SK-LEH-201,WH-LEH-0201,,,Sage Green Linen Lehenga,Partial
+SK-KUR-202,,MYN-182027,,Lavender Georgette Kurta Set,Partial
+SK-CRO-203,,MYN-537889,,Teal Rayon Crop Top,Partial
+SK-KUR-204,,MYN-350966,,Peach Rayon Kurta Set,Partial
+SK-SHA-205,WH-SHA-0205,MYN-654327,,Rust Khadi Sharara Set,Mapped
+SK-SHA-206,WH-SHA-0206,,,Mustard Linen Sharara Set,Partial
+SK-LEH-207,WH-LEH-0207,,,Charcoal Chiffon Lehenga,Partial
+SK-SAR-208,WH-SAR-0208,MYN-247649,,Sage Green Viscose Saree,Mapped
+SK-KUR-209,WH-KUR-0209,,,Ivory Silk Kurta Set,Partial
+SK-KUR-210,WH-KUR-0210,,,Coral Cotton Kurta Set,Partial
+SK-DUP-211,WH-DUP-0211,,,Teal Cotton Dupatta,Partial
+SK-KUR-212,,MYN-879499,,Lavender Cotton Kurta Set,Partial
+SK-DUP-214,WH-DUP-0214,,,Mustard Rayon Dupatta,Partial
+SK-PAL-215,WH-PAL-0215,,,Lavender Georgette Palazzo Set,Partial
+SK-CRO-216,WH-CRO-0216,MYN-481285,,Wine Linen Crop Top,Mapped
+SK-LEH-217,,MYN-451141,,Coral Georgette Lehenga,Partial
+SK-ANA-218,WH-ANA-0218,MYN-207800,,Coral Crepe Anarkali,Mapped
+SK-KUR-219,WH-KUR-0219,MYN-986756,,Maroon Silk Kurta Set,Mapped
+SK-DUP-220,,MYN-732297,,Rust Viscose Dupatta,Partial
+SK-SAR-221,WH-SAR-0221,MYN-452635,,Indigo Chanderi Saree,Mapped
+SK-SHA-222,WH-SHA-0222,,,Peach Georgette Sharara Set,Partial
+SK-LEH-223,WH-LEH-0223,MYN-235820,,Blush Pink Crepe Lehenga,Mapped
+SK-PAL-224,WH-PAL-0224,MYN-469763,,Coral Silk Palazzo Set,Mapped
+SK-CRO-225,WH-CRO-0225,,,Charcoal Georgette Crop Top,Partial
+SK-TUN-226,WH-TUN-0226,MYN-631723,,Maroon Khadi Tunic,Mapped
+SK-SAR-227,WH-SAR-0227,MYN-320330,,Mustard Linen Saree,Mapped
+SK-SHR-228,WH-SHR-0228,MYN-636600,,Ivory Georgette Shrug,Mapped
+SK-SAR-229,,MYN-476368,,Indigo Silk Saree,Partial
+SK-SHA-230,WH-SHA-0230,MYN-707072,,Coral Linen Sharara Set,Mapped
+SK-LEH-231,WH-LEH-0231,,,Rust Rayon Lehenga,Partial
+SK-PAL-232,WH-PAL-0232,MYN-510841,,Maroon Rayon Palazzo Set,Mapped
+SK-SHA-233,WH-SHA-0233,MYN-450333,,Wine Khadi Sharara Set,Mapped
+SK-SHA-234,WH-SHA-0234,MYN-611430,,Charcoal Chanderi Sharara Set,Mapped
+SK-PAL-235,WH-PAL-0235,MYN-627003,,Coral Viscose Palazzo Set,Mapped
+SK-CRO-236,WH-CRO-0236,,,Navy Chiffon Crop Top,Partial
+SK-SHR-237,WH-SHR-0237,,,Wine Chanderi Shrug,Partial
+SK-SHA-238,WH-SHA-0238,,,Charcoal Rayon Sharara Set,Partial
+SK-DUP-239,WH-DUP-0239,MYN-487241,,Rust Linen Dupatta,Mapped
+SK-ANA-240,WH-ANA-0240,,,Navy Rayon Anarkali,Partial
+SK-PAL-241,WH-PAL-0241,,,Charcoal Cotton Palazzo Set,Partial
+SK-DUP-242,,,,Olive Cotton Dupatta,Unmapped
+SK-LEH-243,WH-LEH-0243,MYN-257778,,Maroon Cotton Lehenga,Mapped
+SK-LEH-244,WH-LEH-0244,,,Teal Viscose Lehenga,Partial
+SK-CRO-245,WH-CRO-0245,,,Mustard Crepe Crop Top,Partial
+SK-DUP-246,WH-DUP-0246,MYN-427398,,Wine Georgette Dupatta,Mapped
+SK-TUN-248,,MYN-174687,,Indigo Chiffon Tunic,Partial
+SK-LEH-249,WH-LEH-0249,,,Indigo Cotton Lehenga,Partial
+SK-TUN-250,WH-TUN-0250,MYN-508290,,Lavender Crepe Tunic,Mapped
+SK-CRO-251,,,,Mustard Georgette Crop Top,Unmapped
+SK-SHA-252,WH-SHA-0252,MYN-123687,,Charcoal Khadi Sharara Set,Mapped
+SK-SHR-253,WH-SHR-0253,,,Blush Pink Crepe Shrug,Partial
+SK-PAL-254,,,,Coral Cotton Palazzo Set,Unmapped
+SK-SHA-255,WH-SHA-0255,,,Olive Silk Sharara Set,Partial
+SK-LEH-256,,,,Coral Chiffon Lehenga,Unmapped
+SK-ANA-257,,,,Wine Georgette Anarkali,Unmapped
+SK-PAL-259,WH-PAL-0259,,,Wine Viscose Palazzo Set,Partial
+SK-LEH-261,WH-LEH-0261,,,Navy Viscose Lehenga,Partial
+SK-CRO-262,WH-CRO-0262,,,Sage Green Viscose Crop Top,Partial
+SK-ANA-263,,MYN-992160,,Wine Viscose Anarkali,Partial
+SK-TUN-264,WH-TUN-0264,,,Coral Linen Tunic,Partial
+SK-DUP-265,WH-DUP-0265,,,Blush Pink Crepe Dupatta,Partial
+SK-SHR-266,,MYN-846735,,Sage Green Silk Shrug,Partial
+SK-DUP-267,WH-DUP-0267,MYN-690966,,Olive Crepe Dupatta,Mapped
+SK-SHA-268,,,,Rust Cotton Sharara Set,Unmapped
+SK-SHA-269,,,,Blush Pink Rayon Sharara Set,Unmapped
+SK-ANA-270,WH-ANA-0270,MYN-167135,,Teal Silk Anarkali,Mapped
+SK-SHA-271,WH-SHA-0271,MYN-807203,,Ivory Georgette Sharara Set,Mapped
+SK-SHR-272,,,,Maroon Chiffon Shrug,Unmapped
+SK-SHA-273,WH-SHA-0273,MYN-232695,,Mustard Georgette Sharara Set,Mapped
+SK-CRO-274,,,,Charcoal Georgette Crop Top,Unmapped
+SK-DUP-275,WH-DUP-0275,,,Peach Georgette Dupatta,Partial
+SK-CRO-276,,MYN-495044,,Olive Crepe Crop Top,Partial
+SK-ANA-277,WH-ANA-0277,MYN-500740,,Sage Green Crepe Anarkali,Mapped
+SK-CRO-278,WH-CRO-0278,,,Mustard Khadi Crop Top,Partial
+SK-SHA-279,,,,Coral Viscose Sharara Set,Unmapped
+SK-PAL-280,,,,Ivory Chiffon Palazzo Set,Unmapped
+SK-SAR-281,WH-SAR-0281,MYN-847576,,Charcoal Chiffon Saree,Mapped
+SK-ANA-282,WH-ANA-0282,MYN-244575,,Ivory Rayon Anarkali,Mapped
+SK-SHR-283,,,,Peach Georgette Shrug,Unmapped
+SK-CRO-284,WH-CRO-0284,,,Indigo Chanderi Crop Top,Partial
+SK-DUP-285,,,,Mustard Chanderi Dupatta,Unmapped
+SK-KUR-286,WH-KUR-0286,,,Navy Crepe Kurta Set,Partial
+SK-ANA-287,,,,Indigo Chanderi Anarkali,Unmapped
+SK-LEH-288,WH-LEH-0288,MYN-755630,,Navy Linen Lehenga,Mapped
+SK-DUP-289,WH-DUP-0289,,,Wine Linen Dupatta,Partial
+SK-SAR-290,,,,Ivory Cotton Saree,Unmapped
+SK-SHA-291,,,,Navy Rayon Sharara Set,Unmapped
+SK-SHR-292,WH-SHR-0292,,,Peach Silk Shrug,Partial
+SK-TUN-293,,,,Maroon Viscose Tunic,Unmapped
+SK-KUR-294,WH-KUR-0294,MYN-117691,,Sage Green Chiffon Kurta Set,Mapped
+SK-KUR-295,WH-KUR-0295,,,Mustard Chanderi Kurta Set,Partial
+SK-TUN-296,WH-TUN-0296,,,Coral Viscose Tunic,Partial
+SK-KUR-297,,,,Blush Pink Silk Kurta Set,Unmapped
+SK-PAL-298,,MYN-941400,,Navy Crepe Palazzo Set,Partial
+SK-KUR-299,WH-KUR-0299,,,Lavender Viscose Kurta Set,Partial
+SK-TUN-300,WH-TUN-0300,MYN-518504,,Mustard Chiffon Tunic,Mapped
+SK-TUN-301,WH-TUN-0301,,,Sage Green Crepe Tunic,Partial
+SK-ANA-302,WH-ANA-0302,,,Coral Rayon Anarkali,Partial
+SK-TUN-303,WH-TUN-0303,,,Rust Georgette Tunic,Partial
+SK-SHA-305,,,,Indigo Chiffon Sharara Set,Unmapped
+SK-PAL-306,WH-PAL-0306,,,Lavender Viscose Palazzo Set,Partial
+SK-SAR-307,WH-SAR-0307,,,Peach Chanderi Saree,Partial
+SK-DUP-308,WH-DUP-0308,MYN-693037,,Olive Khadi Dupatta,Mapped
+SK-TUN-309,WH-TUN-0309,,,Charcoal Chanderi Tunic,Partial
+SK-SHR-310,WH-SHR-0310,,,Charcoal Rayon Shrug,Partial
+SK-SAR-311,WH-SAR-0311,MYN-597952,,Sage Green Khadi Saree,Mapped
+SK-LEH-312,WH-LEH-0312,MYN-110506,,Navy Crepe Lehenga,Mapped
+SK-PAL-313,WH-PAL-0313,MYN-300537,,Charcoal Linen Palazzo Set,Mapped
+SK-SAR-314,WH-SAR-0314,MYN-646509,,Wine Viscose Saree,Mapped
+SK-SHA-315,WH-SHA-0315,,,Mustard Georgette Sharara Set,Partial
+SK-SHR-316,,,,Lavender Khadi Shrug,Unmapped
+SK-ANA-317,WH-ANA-0317,MYN-852797,,Rust Linen Anarkali,Mapped
+SK-DUP-318,WH-DUP-0318,,,Sage Green Crepe Dupatta,Partial
+SK-ANA-319,WH-ANA-0319,,,Teal Cotton Anarkali,Partial
+SK-PAL-320,,,,Mustard Silk Palazzo Set,Unmapped
+SK-SHA-321,WH-SHA-0321,MYN-508109,,Blush Pink Crepe Sharara Set,Mapped
+SK-SHR-322,WH-SHR-0322,,,Indigo Georgette Shrug,Partial
+SK-CRO-323,WH-CRO-0323,MYN-859749,,Olive Viscose Crop Top,Mapped
+SK-ANA-324,WH-ANA-0324,MYN-813132,,Peach Chiffon Anarkali,Mapped
+SK-DUP-325,,,,Coral Linen Dupatta,Unmapped
+SK-TUN-326,,,,Teal Linen Tunic,Unmapped
+SK-KUR-327,WH-KUR-0327,MYN-990469,,Wine Chanderi Kurta Set,Mapped
+SK-PAL-328,,,,Teal Viscose Palazzo Set,Unmapped
+SK-SHR-329,WH-SHR-0329,,,Navy Chanderi Shrug,Partial
+SK-CRO-330,,MYN-297950,,Indigo Georgette Crop Top,Partial
+SK-SHA-331,WH-SHA-0331,,,Coral Khadi Sharara Set,Partial
+SK-CRO-332,WH-CRO-0332,,,Navy Rayon Crop Top,Partial
+SK-SHR-333,,,,Maroon Chiffon Shrug,Unmapped
+SK-DUP-334,,,,Peach Linen Dupatta,Unmapped
+SK-LEH-335,,MYN-106539,,Rust Khadi Lehenga,Partial
+SK-ANA-336,WH-ANA-0336,MYN-770988,,Mustard Silk Anarkali,Mapped
+SK-SAR-337,WH-SAR-0337,MYN-257476,,Coral Cotton Saree,Mapped
+SK-ANA-338,,MYN-724363,,Charcoal Rayon Anarkali,Partial
+SK-KUR-339,,MYN-474549,,Sage Green Silk Kurta Set,Partial
+SK-DUP-340,,,,Mustard Georgette Dupatta,Unmapped
+SK-CRO-342,WH-CRO-0342,,,Teal Viscose Crop Top,Partial
+SK-LEH-343,,,,Ivory Crepe Lehenga,Unmapped
+SK-SAR-344,,,,Sage Green Viscose Saree,Unmapped
+SK-LEH-345,WH-LEH-0345,MYN-558128,,Charcoal Linen Lehenga,Mapped
+SK-SHR-346,WH-SHR-0346,MYN-272210,,Olive Khadi Shrug,Mapped
+SK-PAL-347,WH-PAL-0347,MYN-318002,,Wine Rayon Palazzo Set,Mapped
+SK-SHA-348,WH-SHA-0348,,,Coral Silk Sharara Set,Partial
+SK-ANA-349,WH-ANA-0349,,,Mustard Cotton Anarkali,Partial
+SK-SAR-350,,,,Mustard Silk Saree,Unmapped
+SK-PAL-351,,,,Peach Cotton Palazzo Set,Unmapped
+SK-SHR-352,,MYN-869617,,Blush Pink Khadi Shrug,Partial
+SK-DUP-353,,MYN-413054,,Lavender Silk Dupatta,Partial
+SK-CRO-354,,,,Olive Viscose Crop Top,Unmapped
+SK-PAL-355,WH-PAL-0355,MYN-682631,,Coral Silk Palazzo Set,Mapped
+SK-TUN-356,,MYN-537697,,Coral Crepe Tunic,Partial
+SK-SAR-357,,MYN-549221,,Lavender Crepe Saree,Partial
+SK-SHA-358,,MYN-711903,,Olive Cotton Sharara Set,Partial
+SK-PAL-359,WH-PAL-0359,,,Blush Pink Silk Palazzo Set,Partial
+SK-CRO-360,WH-CRO-0360,MYN-526595,,Navy Viscose Crop Top,Mapped
+SK-TUN-361,,MYN-586496,,Charcoal Silk Tunic,Partial
+SK-CRO-362,,MYN-393654,,Blush Pink Viscose Crop Top,Partial
+SK-PAL-363,,,,Peach Silk Palazzo Set,Unmapped
+SK-KUR-364,WH-KUR-0364,,,Mustard Crepe Kurta Set,Partial
+SK-LEH-365,WH-LEH-0365,MYN-425484,,Sage Green Viscose Lehenga,Mapped
+SK-TUN-366,WH-TUN-0366,MYN-740004,,Maroon Viscose Tunic,Mapped
+SK-LEH-367,WH-LEH-0367,,,Peach Silk Lehenga,Partial
+SK-ANA-368,,MYN-516734,,Ivory Crepe Anarkali,Partial
+SK-KUR-369,WH-KUR-0369,,,Olive Chanderi Kurta Set,Partial
+SK-SHA-370,WH-SHA-0370,,,Wine Crepe Sharara Set,Partial
+SK-CRO-371,WH-CRO-0371,MYN-410116,,Coral Georgette Crop Top,Mapped
+SK-SHR-372,WH-SHR-0372,MYN-100061,,Charcoal Silk Shrug,Mapped
+SK-KUR-373,WH-KUR-0373,MYN-770457,,Rust Khadi Kurta Set,Mapped
+SK-ANA-374,WH-ANA-0374,MYN-293402,,Olive Chanderi Anarkali,Mapped
+SK-PAL-375,,,,Sage Green Linen Palazzo Set,Unmapped
+SK-ANA-376,,,,Peach Viscose Anarkali,Unmapped
+SK-KUR-377,,,,Indigo Viscose Kurta Set,Unmapped
+SK-DUP-378,WH-DUP-0378,MYN-355308,,Lavender Linen Dupatta,Mapped
+SK-SHR-379,,,,Coral Rayon Shrug,Unmapped
+SK-SAR-380,WH-SAR-0380,,,Maroon Silk Saree,Partial
+SK-SAR-381,WH-SAR-0381,,,Ivory Crepe Saree,Partial
+SK-DUP-382,WH-DUP-0382,MYN-487661,,Navy Cotton Dupatta,Mapped
+SK-TUN-383,WH-TUN-0383,MYN-672718,,Teal Georgette Tunic,Mapped
+SK-KUR-384,,,,Blush Pink Viscose Kurta Set,Unmapped
+SK-LEH-385,WH-LEH-0385,,,Coral Rayon Lehenga,Partial
+SK-TUN-386,WH-TUN-0386,,,Teal Khadi Tunic,Partial
+SK-SHA-387,,MYN-464325,,Navy Khadi Sharara Set,Partial
+SK-PAL-388,WH-PAL-0388,,,Sage Green Georgette Palazzo Set,Partial
+SK-TUN-389,,MYN-676847,,Teal Khadi Tunic,Partial
+SK-PAL-390,WH-PAL-0390,MYN-236052,,Rust Viscose Palazzo Set,Mapped
+SK-CRO-391,,,,Rust Chanderi Crop Top,Unmapped
+SK-CRO-392,WH-CRO-0392,,,Sage Green Chiffon Crop Top,Partial
+SK-TUN-393,,MYN-401078,,Navy Linen Tunic,Partial
+SK-CRO-394,,,,Ivory Khadi Crop Top,Unmapped
+SK-LEH-395,WH-LEH-0395,,,Lavender Viscose Lehenga,Partial
+SK-DUP-396,WH-DUP-0396,,,Olive Chiffon Dupatta,Partial
+SK-PAL-397,,MYN-888441,,Blush Pink Cotton Palazzo Set,Partial
+SK-CRO-398,,,,Maroon Rayon Crop Top,Unmapped
+SK-ANA-399,WH-ANA-0399,MYN-129358,,Indigo Cotton Anarkali,Mapped
+SK-PAL-400,WH-PAL-0400,MYN-914263,,Coral Rayon Palazzo Set,Mapped
+SK-DUP-401,WH-DUP-0401,,,Maroon Chiffon Dupatta,Partial
+SK-PAL-402,,,,Indigo Rayon Palazzo Set,Unmapped
+SK-CRO-403,WH-CRO-0403,MYN-633645,,Indigo Silk Crop Top,Mapped
+SK-KUR-404,,,,Wine Rayon Kurta Set,Unmapped
+SK-DUP-405,WH-DUP-0405,,,Sage Green Khadi Dupatta,Partial
+SK-ANA-406,WH-ANA-0406,,,Mustard Linen Anarkali,Partial
+SK-ANA-407,WH-ANA-0407,MYN-840391,,Teal Chiffon Anarkali,Mapped
+SK-CRO-408,WH-CRO-0408,,,Maroon Chiffon Crop Top,Partial
+SK-DUP-409,WH-DUP-0409,MYN-487627,,Ivory Viscose Dupatta,Mapped
+SK-CRO-410,,,,Blush Pink Chiffon Crop Top,Unmapped
+SK-CRO-411,,,,Olive Georgette Crop Top,Unmapped
+SK-SHR-412,WH-SHR-0412,,,Coral Cotton Shrug,Partial
+SK-TUN-413,WH-TUN-0413,MYN-802988,,Coral Chanderi Tunic,Mapped
+SK-PAL-414,WH-PAL-0414,MYN-482783,,Wine Cotton Palazzo Set,Mapped
+SK-KUR-415,WH-KUR-0415,MYN-926466,,Peach Viscose Kurta Set,Mapped
+SK-ANA-416,WH-ANA-0416,,,Blush Pink Silk Anarkali,Partial
+SK-SHR-417,,MYN-970078,,Navy Georgette Shrug,Partial
+SK-SAR-418,,,,Navy Rayon Saree,Unmapped
+SK-ANA-419,WH-ANA-0419,,,Rust Rayon Anarkali,Partial
+SK-KUR-420,WH-KUR-0420,,,Olive Cotton Kurta Set,Partial
+SK-SHR-421,,MYN-805503,,Indigo Chiffon Shrug,Partial
+SK-SHR-422,WH-SHR-0422,MYN-121856,,Wine Georgette Shrug,Mapped
+SK-CRO-423,,,,Charcoal Silk Crop Top,Unmapped
+SK-ANA-424,,,,Mustard Crepe Anarkali,Unmapped
+SK-KUR-425,WH-KUR-0425,,,Rust Chanderi Kurta Set,Partial
+SK-PAL-426,WH-PAL-0426,,,Rust Rayon Palazzo Set,Partial
+SK-CRO-427,WH-CRO-0427,MYN-919059,,Blush Pink Chiffon Crop Top,Mapped
+SK-SHA-428,,,,Blush Pink Crepe Sharara Set,Unmapped
+SK-CRO-429,WH-CRO-0429,,,Sage Green Crepe Crop Top,Partial
+SK-SHR-430,WH-SHR-0430,MYN-694635,,Lavender Georgette Shrug,Mapped
+SK-ANA-431,,,,Lavender Cotton Anarkali,Unmapped
+SK-SHA-432,,,,Blush Pink Cotton Sharara Set,Unmapped
+SK-SHR-433,WH-SHR-0433,,,Navy Chanderi Shrug,Partial
+SK-SAR-434,WH-SAR-0434,,,Charcoal Linen Saree,Partial
+SK-LEH-435,,,,Blush Pink Viscose Lehenga,Unmapped
+SK-TUN-436,WH-TUN-0436,,,Charcoal Chanderi Tunic,Partial
+SK-SHR-437,,,,Wine Chiffon Shrug,Unmapped
+SK-KUR-438,,,,Mustard Silk Kurta Set,Unmapped
+SK-SHR-439,,MYN-587914,,Peach Georgette Shrug,Partial
+SK-CRO-440,,MYN-627668,,Lavender Cotton Crop Top,Partial
+SK-LEH-441,WH-LEH-0441,MYN-881901,,Navy Silk Lehenga,Mapped
+SK-PAL-442,,,,Rust Crepe Palazzo Set,Unmapped
+SK-ANA-443,WH-ANA-0443,MYN-807857,,Mustard Chanderi Anarkali,Mapped
+SK-LEH-444,WH-LEH-0444,MYN-632142,,Indigo Linen Lehenga,Mapped
+SK-LEH-445,WH-LEH-0445,MYN-395620,,Charcoal Viscose Lehenga,Mapped
+SK-SHA-446,WH-SHA-0446,,,Lavender Chiffon Sharara Set,Partial
+SK-ANA-447,WH-ANA-0447,MYN-914017,,Charcoal Linen Anarkali,Mapped
+SK-ANA-448,WH-ANA-0448,MYN-367817,,Wine Chanderi Anarkali,Mapped
+SK-LEH-449,,,,Navy Chiffon Lehenga,Unmapped
+SK-CRO-450,WH-CRO-0450,MYN-457260,,Wine Georgette Crop Top,Mapped
+SK-SAR-451,WH-SAR-0451,MYN-919714,,Coral Chiffon Saree,Mapped
+SK-LEH-452,WH-LEH-0452,MYN-239577,,Coral Crepe Lehenga,Mapped
+SK-ANA-453,WH-ANA-0453,MYN-230445,,Mustard Linen Anarkali,Mapped
+SK-ANA-454,,,,Mustard Crepe Anarkali,Unmapped
+SK-DUP-455,,,,Ivory Linen Dupatta,Unmapped
+SK-DUP-456,,,,Charcoal Cotton Dupatta,Unmapped
+SK-SHA-457,,,,Charcoal Viscose Sharara Set,Unmapped
+SK-ANA-458,,MYN-278852,,Lavender Crepe Anarkali,Partial
+SK-TUN-459,,MYN-334074,,Navy Linen Tunic,Partial
+SK-SAR-460,,MYN-343943,,Charcoal Rayon Saree,Partial
+SK-SHR-461,WH-SHR-0461,MYN-185666,,Blush Pink Crepe Shrug,Mapped
+SK-KUR-462,WH-KUR-0462,MYN-822343,,Mustard Linen Kurta Set,Mapped
+SK-LEH-463,WH-LEH-0463,MYN-401730,,Peach Linen Lehenga,Mapped
+SK-SHR-464,,,,Rust Cotton Shrug,Unmapped
+SK-TUN-465,WH-TUN-0465,MYN-639132,,Navy Chanderi Tunic,Mapped
+SK-LEH-466,WH-LEH-0466,MYN-110336,,Teal Viscose Lehenga,Mapped
+SK-SHR-467,,MYN-398297,,Charcoal Cotton Shrug,Partial
+SK-SHA-471,WH-SHA-0471,,,Mustard Cotton Sharara Set,Partial
+SK-LEH-472,WH-LEH-0472,,,Navy Chiffon Lehenga,Partial
+SK-SHR-473,WH-SHR-0473,,,Ivory Chiffon Shrug,Partial
+SK-TUN-474,WH-TUN-0474,MYN-351471,,Maroon Silk Tunic,Mapped
+SK-CRO-475,,MYN-822143,,Rust Linen Crop Top,Partial
+SK-ANA-476,,,,Navy Khadi Anarkali,Unmapped
+SK-PAL-477,WH-PAL-0477,,,Olive Rayon Palazzo Set,Partial
+SK-ANA-478,WH-ANA-0478,MYN-713894,,Rust Georgette Anarkali,Mapped
+SK-SHR-479,WH-SHR-0479,MYN-856520,,Maroon Rayon Shrug,Mapped
+SK-SHA-480,,MYN-468889,,Indigo Khadi Sharara Set,Partial
+SK-PAL-481,,,,Rust Georgette Palazzo Set,Unmapped
+SK-TUN-482,WH-TUN-0482,MYN-974902,,Olive Linen Tunic,Mapped
+SK-LEH-483,WH-LEH-0483,MYN-977273,,Blush Pink Khadi Lehenga,Mapped
+SK-SHR-484,WH-SHR-0484,MYN-101987,,Rust Khadi Shrug,Mapped
+SK-CRO-485,,MYN-397273,,Rust Chiffon Crop Top,Partial
+SK-LEH-486,WH-LEH-0486,,,Coral Silk Lehenga,Partial
+SK-SHA-487,WH-SHA-0487,MYN-406612,,Olive Silk Sharara Set,Mapped
+SK-PAL-488,WH-PAL-0488,MYN-636470,,Mustard Silk Palazzo Set,Mapped
+SK-CRO-489,WH-CRO-0489,,,Indigo Cotton Crop Top,Partial
+SK-TUN-490,WH-TUN-0490,MYN-687474,,Lavender Cotton Tunic,Mapped
+SK-SHR-491,,MYN-186207,,Blush Pink Cotton Shrug,Partial
+SK-CRO-492,WH-CRO-0492,MYN-349136,,Lavender Chiffon Crop Top,Mapped
+SK-KUR-493,WH-KUR-0493,,,Maroon Georgette Kurta Set,Partial
+SK-KUR-494,WH-KUR-0494,MYN-373293,,Teal Chanderi Kurta Set,Mapped
+SK-SHR-495,WH-SHR-0495,MYN-607209,,Coral Cotton Shrug,Mapped
+SK-SAR-496,WH-SAR-0496,,,Rust Chanderi Saree,Partial
+SK-ANA-497,WH-ANA-0497,MYN-976452,,Blush Pink Chanderi Anarkali,Mapped
+SK-DUP-498,WH-DUP-0498,MYN-432752,,Rust Crepe Dupatta,Mapped
+SK-SAR-499,,MYN-313450,,Lavender Chiffon Saree,Partial
+SK-SAR-500,WH-SAR-0500,MYN-202698,,Sage Green Crepe Saree,Mapped
+SK-SHR-501,WH-SHR-0501,MYN-997032,,Ivory Cotton Shrug,Mapped
+SK-SHA-502,WH-SHA-0502,MYN-172183,,Coral Khadi Sharara Set,Mapped
+SK-CRO-503,,,,Peach Chanderi Crop Top,Unmapped
+SK-TUN-504,WH-TUN-0504,,,Lavender Viscose Tunic,Partial
+SK-SHA-505,WH-SHA-0505,,,Teal Crepe Sharara Set,Partial
+SK-SHA-506,WH-SHA-0506,,,Mustard Cotton Sharara Set,Partial
+SK-PAL-507,WH-PAL-0507,MYN-490934,,Ivory Silk Palazzo Set,Mapped
+SK-PAL-508,,MYN-655161,,Peach Georgette Palazzo Set,Partial
+SK-PAL-509,WH-PAL-0509,MYN-815533,,Mustard Georgette Palazzo Set,Mapped
+SK-DUP-510,,,,Blush Pink Chiffon Dupatta,Unmapped
+SK-SAR-511,,MYN-191865,,Teal Viscose Saree,Partial
+SK-DUP-512,WH-DUP-0512,,,Sage Green Cotton Dupatta,Partial
+SK-TUN-513,,,,Sage Green Georgette Tunic,Unmapped
+SK-TUN-514,WH-TUN-0514,MYN-840117,,Rust Rayon Tunic,Mapped
+SK-SHR-515,,,,Olive Georgette Shrug,Unmapped
+SK-SHR-516,WH-SHR-0516,MYN-730865,,Coral Crepe Shrug,Mapped
+SK-PAL-517,WH-PAL-0517,MYN-957633,,Teal Viscose Palazzo Set,Mapped
+SK-PAL-518,WH-PAL-0518,MYN-917918,,Rust Silk Palazzo Set,Mapped
+SK-SAR-519,WH-SAR-0519,MYN-789987,,Indigo Chiffon Saree,Mapped
+SK-CRO-520,,,,Sage Green Chanderi Crop Top,Unmapped
+SK-SAR-521,WH-SAR-0521,MYN-296699,,Coral Viscose Saree,Mapped
+SK-DUP-522,WH-DUP-0522,,,Maroon Viscose Dupatta,Partial
+SK-DUP-523,WH-DUP-0523,,,Peach Cotton Dupatta,Partial
+SK-SHR-524,,,,Sage Green Chiffon Shrug,Unmapped
+SK-TUN-525,WH-TUN-0525,MYN-390487,,Rust Chiffon Tunic,Mapped
+SK-PAL-526,,,,Blush Pink Cotton Palazzo Set,Unmapped
+SK-LEH-527,,,,Maroon Chiffon Lehenga,Unmapped
+SK-SAR-528,,,,Mustard Crepe Saree,Unmapped
+SK-KUR-529,WH-KUR-0529,MYN-407641,,Indigo Chiffon Kurta Set,Mapped
+SK-SAR-530,WH-SAR-0530,MYN-935032,,Charcoal Viscose Saree,Mapped
+SK-PAL-531,,MYN-366854,,Mustard Chiffon Palazzo Set,Partial
+SK-DUP-532,,,,Teal Chanderi Dupatta,Unmapped
+SK-PAL-533,,,,Indigo Silk Palazzo Set,Unmapped
+SK-KUR-534,,MYN-749512,,Peach Rayon Kurta Set,Partial
+SK-LEH-535,,MYN-729286,,Wine Georgette Lehenga,Partial
+SK-SHR-536,WH-SHR-0536,MYN-216902,,Indigo Viscose Shrug,Mapped
+SK-LEH-537,WH-LEH-0537,,,Coral Silk Lehenga,Partial
+SK-ANA-538,,,,Navy Georgette Anarkali,Unmapped
+SK-SHR-539,WH-SHR-0539,MYN-139129,,Maroon Cotton Shrug,Mapped
+SK-DUP-540,,,,Maroon Rayon Dupatta,Unmapped
+SK-SHR-542,WH-SHR-0542,,,Olive Viscose Shrug,Partial
+SK-SHR-543,WH-SHR-0543,,,Peach Viscose Shrug,Partial
+SK-CRO-544,WH-CRO-0544,MYN-546932,,Wine Georgette Crop Top,Mapped
+SK-DUP-545,,MYN-211760,,Indigo Viscose Dupatta,Partial
+SK-PAL-546,WH-PAL-0546,MYN-411173,,Peach Khadi Palazzo Set,Mapped
+SK-LEH-548,,,,Maroon Rayon Lehenga,Unmapped
+SK-SAR-549,WH-SAR-0549,MYN-202030,,Teal Chiffon Saree,Mapped
+SK-PAL-551,,,,Blush Pink Crepe Palazzo Set,Unmapped
+SK-ANA-552,WH-ANA-0552,MYN-530966,,Olive Chiffon Anarkali,Mapped
+SK-SAR-553,WH-SAR-0553,,,Sage Green Cotton Saree,Partial
+SK-SHA-554,,,,Peach Chiffon Sharara Set,Unmapped
+SK-DUP-555,WH-DUP-0555,MYN-936724,,Maroon Silk Dupatta,Mapped
+SK-SHA-556,WH-SHA-0556,,,Indigo Silk Sharara Set,Partial
+SK-SHR-557,WH-SHR-0557,,,Navy Linen Shrug,Partial
+SK-DUP-558,WH-DUP-0558,MYN-149763,,Olive Rayon Dupatta,Mapped
+SK-TUN-559,,,,Wine Chanderi Tunic,Unmapped
+SK-LEH-560,WH-LEH-0560,MYN-994722,,Indigo Linen Lehenga,Mapped
+SK-LEH-561,,,,Sage Green Cotton Lehenga,Unmapped
+SK-KUR-562,WH-KUR-0562,MYN-132805,,Olive Silk Kurta Set,Mapped
+SK-SHR-563,,,,Blush Pink Silk Shrug,Unmapped
+SK-SAR-564,,,,Olive Silk Saree,Unmapped
+SK-DUP-565,WH-DUP-0565,,,Teal Chanderi Dupatta,Partial
+SK-CRO-566,WH-CRO-0566,,,Sage Green Chiffon Crop Top,Partial
+SK-DUP-567,WH-DUP-0567,,,Olive Viscose Dupatta,Partial
+SK-ANA-568,WH-ANA-0568,,,Teal Linen Anarkali,Partial
+SK-ANA-569,WH-ANA-0569,,,Peach Silk Anarkali,Partial
+SK-DUP-570,,,,Teal Linen Dupatta,Unmapped
+SK-CRO-571,WH-CRO-0571,MYN-471091,,Blush Pink Rayon Crop Top,Mapped
+SK-SHR-572,,MYN-503573,,Ivory Chanderi Shrug,Partial
+SK-SHR-573,WH-SHR-0573,,,Ivory Linen Shrug,Partial
+SK-SHA-574,WH-SHA-0574,,,Blush Pink Chiffon Sharara Set,Partial
+SK-ANA-575,WH-ANA-0575,,,Indigo Crepe Anarkali,Partial
+SK-ANA-576,WH-ANA-0576,MYN-986060,,Lavender Rayon Anarkali,Mapped
+SK-TUN-577,WH-TUN-0577,,,Rust Crepe Tunic,Partial
+SK-KUR-578,WH-KUR-0578,,,Coral Chiffon Kurta Set,Partial
+SK-ANA-579,WH-ANA-0579,MYN-888114,,Teal Georgette Anarkali,Mapped
+SK-PAL-580,WH-PAL-0580,MYN-859233,,Indigo Linen Palazzo Set,Mapped
+SK-ANA-581,WH-ANA-0581,MYN-919704,,Mustard Linen Anarkali,Mapped
+SK-PAL-582,,MYN-403011,,Peach Khadi Palazzo Set,Partial
+SK-TUN-583,WH-TUN-0583,MYN-340555,,Sage Green Silk Tunic,Mapped
+SK-TUN-584,WH-TUN-0584,,,Navy Khadi Tunic,Partial
+SK-SHR-585,WH-SHR-0585,,,Indigo Chiffon Shrug,Partial
+SK-LEH-586,,,,Wine Rayon Lehenga,Unmapped
+SK-DUP-587,,MYN-213798,,Peach Khadi Dupatta,Partial
+SK-LEH-589,WH-LEH-0589,MYN-459895,,Navy Khadi Lehenga,Mapped
+SK-LEH-590,,,,Mustard Cotton Lehenga,Unmapped
+SK-CRO-591,WH-CRO-0591,,,Lavender Cotton Crop Top,Partial
+SK-CRO-592,,MYN-951206,,Olive Crepe Crop Top,Partial
+SK-SHA-593,WH-SHA-0593,MYN-809457,,Sage Green Georgette Sharara Set,Mapped
+SK-SHA-594,WH-SHA-0594,,,Rust Viscose Sharara Set,Partial
+SK-CRO-595,,,,Maroon Silk Crop Top,Unmapped
+SK-SHR-596,WH-SHR-0596,MYN-636582,,Maroon Viscose Shrug,Mapped
+SK-KUR-597,WH-KUR-0597,,,Ivory Georgette Kurta Set,Partial
+SK-SHA-598,,,,Olive Crepe Sharara Set,Unmapped
+SK-SHA-599,WH-SHA-0599,MYN-764427,,Teal Georgette Sharara Set,Mapped
+SK-LEH-600,WH-LEH-0600,,,Peach Georgette Lehenga,Partial
+SK-CRO-601,,,,Lavender Crepe Crop Top,Unmapped
+SK-KUR-602,WH-KUR-0602,MYN-269894,,Charcoal Chanderi Kurta Set,Mapped
+SK-DUP-603,WH-DUP-0603,MYN-905994,,Rust Crepe Dupatta,Mapped
+SK-PAL-604,WH-PAL-0604,MYN-935990,,Olive Crepe Palazzo Set,Mapped
+SK-LEH-605,WH-LEH-0605,MYN-618778,,Coral Linen Lehenga,Mapped
+SK-SAR-606,WH-SAR-0606,MYN-826434,,Charcoal Georgette Saree,Mapped
+SK-TUN-607,WH-TUN-0607,,,Navy Chiffon Tunic,Partial
+SK-CRO-608,,MYN-290119,,Rust Chanderi Crop Top,Partial
+SK-KUR-609,WH-KUR-0609,,,Rust Crepe Kurta Set,Partial
+SK-SHA-610,WH-SHA-0610,MYN-523680,,Blush Pink Chanderi Sharara Set,Mapped
+SK-CRO-611,WH-CRO-0611,,,Navy Rayon Crop Top,Partial
+SK-SHA-612,WH-SHA-0612,MYN-987216,,Mustard Chiffon Sharara Set,Mapped
+SK-PAL-613,WH-PAL-0613,MYN-997937,,Blush Pink Georgette Palazzo Set,Mapped
+SK-SHA-614,WH-SHA-0614,MYN-777071,,Teal Rayon Sharara Set,Mapped
+SK-PAL-615,WH-PAL-0615,,,Teal Viscose Palazzo Set,Partial
+SK-SAR-616,,,,Ivory Cotton Saree,Unmapped
+SK-LEH-617,WH-LEH-0617,MYN-935500,,Peach Viscose Lehenga,Mapped
+SK-PAL-618,,,,Indigo Chiffon Palazzo Set,Unmapped
+SK-LEH-619,WH-LEH-0619,MYN-903600,,Blush Pink Khadi Lehenga,Mapped
+SK-ANA-620,WH-ANA-0620,MYN-484026,,Navy Linen Anarkali,Mapped
